@@ -1,0 +1,57 @@
+\section{Signal MC and Efficiency Corrections}
+\label{sec:mc-efficiency}
+
+The nominal signal-MC correction source is the 2024 official forced-\(\Dzero\) MC listed on the HiForest Twiki.  This section defines only the MC selection and acceptance correction inputs.  The raw yields, trigger and luminosity normalization, prompt-fraction correction, ZDC/EMD uncertainty, and final cross-section arithmetic are treated in their own sections.  Keeping these pieces separate is important because the MC auxiliary table is not a final cross section by itself; it supplies the event efficiency and \(\Dzero\) acceptance-times-efficiency entries used by the correction-input table.
+
+The generator setup follows the photonuclear PYTHIA8 configuration used in the original analysis note.  The hard-process configuration is based on the \texttt{main70} photonuclear mode with \texttt{PhotonParton:all = on} and \texttt{HardQCD:all = on}.  Low-\(\pt\) and event-property cross-checks retain SoftQCD alternatives only as validation inputs, not as nominal correction samples.  The direct photoproduction process IDs are 281--284 for one photon direction and 271--274 for the opposite direction.  Process ID 113 is kept as the resolved-process proxy used by the original studies, with the same caveat that the process ID alone is not a pure resolved selection.  Forced \(\Dzero\to K\pi\) decays use the EvtGen 2.0.0 convention in the D-filtered samples.
+
+The official signal sample set contains the Twiki-listed GNucleusToD0 PhotonBeamA and PhotonBeamB productions in the \(p_{\mathrm{That}}\) 0, 2, 5, and 8 GeV categories.  PhotonBeamA is mapped to the \xngamman{} topology, and PhotonBeamB is mapped to the \ngammagamma{} topology.  The final efficiency denominator uses the official \(p_{\mathrm{That}}\)-stitched generated signal-\(\Dzero\) table rather than a single inclusive scalar efficiency.  Local capped \(p_{\mathrm{That}}=0\) files are used only for shape, closure, and reweighting diagnostics; they do not define the nominal MC central value.
+
+The event efficiency \(\epsilon_{\mathrm{evt}}\) is evaluated from generated leading signal-\(\Dzero\) events in the same generated \(\pt\) and \(|y|\) bin.  The selected numerator is the primary-cluster, nominal-HF-gap, recommended selected-event stage with the reconstructed candidate matched back to the same generated bin.  All numerator rows used for the efficiency table have the beam-matched nominal HF-gap requirement applied with \texttt{hiHFPlus\_pfle1} and \texttt{hiHFMinus\_pfle1}.  The statistical uncertainty is the binomial uncertainty \(\sqrt{\epsilon_{\mathrm{evt}}(1-\epsilon_{\mathrm{evt}})/N_{\mathrm{gen}}}\).  The \(\left(A\epsilon\right)_{\Dzero}\) term is then carried in the same final \(\pt,y\), topology bins as the data result and represents the reconstructed \(\Dzero\) acceptance and selection response after the nominal \texttt{DpassCutNominal} candidate selection.
+
+The generated denominator contains \(250{,}843{,}039\) generated signal-\(\Dzero\) events in total, of which \(38{,}554{,}764\) are in the analysis \(\pt\) and \(|y|\) bins.  The denominator table has \(188{,}926{,}712\) input entries and no denominator-key mismatches against the selected-numerator table.  The numerator table has 2750 result rows after the HF-gap application.  The nominal prompt rows reduce this to the 12 topology and \(\pt,|y|\) rows in Table~\ref{tab:official-mc-event-efficiency}.  These 12 rows are mapped to the 18 final \(\pt,y\) bins using the \(|y|\) symmetry of the correction source.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Nominal official-MC event-efficiency rows used as the source of the final bin-by-bin event correction.  The two \(|y|\) intervals are reflected into the signed-rapidity bins of the final result.}
+\label{tab:official-mc-event-efficiency}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Topology/source & Generated bin & \(N_{\mathrm{gen}}\) & \(N_{\mathrm{sel}}\) & \(\epsilon_{\mathrm{evt}}\) & Stat. unc. \\
+\midrule
+\xngamman{} & \(2<\pt<5,\ |y|<1\) & 2,536,845 & 251,021 & 0.09895 & 0.00019 \\
+\xngamman{} & \(5<\pt<8,\ |y|<1\) & 239,240 & 47,591 & 0.19893 & 0.00082 \\
+\xngamman{} & \(8<\pt<12,\ |y|<1\) & 44,473 & 13,195 & 0.29670 & 0.00217 \\
+\xngamman{} & \(2<\pt<5,\ 1<|y|<2\) & 2,308,775 & 106,194 & 0.04600 & 0.00014 \\
+\xngamman{} & \(5<\pt<8,\ 1<|y|<2\) & 200,207 & 45,270 & 0.22612 & 0.00093 \\
+\xngamman{} & \(8<\pt<12,\ 1<|y|<2\) & 35,564 & 8,581 & 0.24128 & 0.00227 \\
+\ngammagamma{} & \(2<\pt<5,\ |y|<1\) & 2,683,834 & 267,715 & 0.09975 & 0.00018 \\
+\ngammagamma{} & \(5<\pt<8,\ |y|<1\) & 251,811 & 50,112 & 0.19901 & 0.00080 \\
+\ngammagamma{} & \(8<\pt<12,\ |y|<1\) & 47,129 & 14,043 & 0.29797 & 0.00211 \\
+\ngammagamma{} & \(2<\pt<5,\ 1<|y|<2\) & 2,436,887 & 113,872 & 0.04673 & 0.00014 \\
+\ngammagamma{} & \(5<\pt<8,\ 1<|y|<2\) & 210,768 & 48,224 & 0.22880 & 0.00091 \\
+\ngammagamma{} & \(8<\pt<12,\ 1<|y|<2\) & 38,106 & 9,502 & 0.24936 & 0.00222 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The event-efficiency validation is carried in Appendix~\ref{sec:app-event-mc}.  In addition to the final correction maps, the appendix shows the official-MC generated-\(\Dzero\) stage efficiencies, denominator populations, and \(\pt\)/\(|y|\) projections for the full HF-gap efficiency table.  Nonprompt rows, beam-combined rows, promptness-combined rows, and all-source rows are retained there as diagnostics and as inputs to prompt-fraction studies.  Local \(p_{\mathrm{That}}=0\) \(\pt,y\) and track-multiplicity reweighting studies are also kept as diagnostics only, because those samples do not replace the official Twiki prompt-MC efficiency rows.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figure_03_correction_factor_maps.pdf}
+\caption{Correction factors used in the final cross-section calculation.  The trigger efficiency panel is shown on a logarithmic color scale because the high-\(\pt\) trigger correction is small.}
+\label{fig:correction-maps}
+\end{figure}
+
+The MC-efficiency closure check compares the nominal official efficiency against the contract-alternative selected-event rows.  Sixteen of the 18 final bins are covered by the existing systematic uncertainty, while two low-\(\pt\) bins are raised to the MC-closure envelope.  The largest closure shift is \(36.3\%\), the largest assigned MC-efficiency systematic is \(60.4\%\), and the largest increase over the baseline systematic assignment is 8.70 percentage points.  This treatment is included in the systematic-uncertainty assignment rather than applied as an additional central correction.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.86\linewidth]{figure_09_mc_efficiency_closure.pdf}
+\caption{Official-MC efficiency closure check.  The uncertainty is the larger of the baseline and closure-driven envelope where required.}
+\label{fig:mc-efficiency-closure}
+\end{figure}
+
+The bin-by-bin efficiencies and closure treatment are summarized in Section~\ref{sec:systematics}.

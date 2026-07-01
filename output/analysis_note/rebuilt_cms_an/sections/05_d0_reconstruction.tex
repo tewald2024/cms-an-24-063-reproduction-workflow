@@ -1,0 +1,46 @@
+\section{\texorpdfstring{\(\Dzero\)}{D0} Reconstruction and Candidate Selection}
+\label{sec:d0-reconstruction}
+
+\(\Dzero\) candidates are reconstructed in the \(\Dzero\to K^{-}\pi^{+}\) channel, with the charge-conjugate decay included.  The reported object is the sum of \(\Dzero\) and \(\Dzerobar\) candidates; no charge-separated cross section is extracted in this note.  The reconstructed candidate variables used downstream are the invariant mass \(m_{K\pi}\), candidate \(\pt\), candidate rapidity \(y\), the daughter-track kinematics, and the topological quantities summarized in Table~\ref{tab:d0-selection-compact}.
+
+The authoritative candidate-selection input is the skim branch \texttt{DpassCutNominal}.  This branch is used for the final raw-yield mass histograms, the DLS3D prompt-fraction inputs, and the efficiency numerator definition.  Candidate masses are retained in the range \(1.70<m_{K\pi}<2.00~\mathrm{GeV}\), and Section~\ref{sec:raw-yields} describes the final RooFit extraction performed in this mass window.  When an event contains more than one selected candidate, each candidate satisfying the topology, trigger, mass-window, and \(\pt,y\) bin requirements contributes to the corresponding mass histogram; the analysis does not use an additional diagnostic candidate-ranking rule to replace \texttt{DpassCutNominal}.
+
+The single-track selection follows the original high-purity-track convention: high-purity tracks with \(|\eta|<2.4\), \(\pt>1.0~\mathrm{GeV}\), relative \(\pt\) uncertainty below 0.1, and the associated hit-quality requirements used by the forest producer.  The candidate-level variables are the pointing angle \(\alpha\), the 3D decay-length significance \(\mathrm{DLS3D}=D_{\mathrm{svpv}}/\sigma(D_{\mathrm{svpv}})\), the secondary-vertex probability represented by \texttt{Dchi2cl}, the pointing-consistency variable \(\Delta\theta\), and the two daughter-track \(\pt\) values.  The DLS3D requirement is \(2.5\) in the \(2<\pt<5~\mathrm{GeV}\) bin and \(3.5\) for \(\pt>5~\mathrm{GeV}\), while the angular requirements are tightened in the forward \(|y|\) region as listed in the table.
+
+Appendix~\ref{sec:app-d0-selection} keeps the \(\Dzero\)-cut validation material used for this note: cut-quality metrics, selection-ranking tables, and mass-stability panels comparing the paper-style rectangular selections with independent diagnostic alternatives.  Those plots are validation and provenance checks.  They do not promote an alternate optimized cut set into the final correction chain.  This keeps the reconstruction definition reproducible from one named branch and avoids mixing diagnostic sideband-score optimizations with the efficiency, prompt-fraction, and raw-yield inputs.
+
+\begin{table}[htbp]
+\centering
+\caption{Compact summary of the rectangular \(\Dzero\)-candidate selection encoded by \texttt{DpassCutNominal}.  The minimum daughter-track threshold applies to both daughter tracks.}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ccccccc}
+\toprule
+\(|y|\) range & \(\pt\) range [GeV] & \(\alpha_{\max}\) & DLS3D min. & SV prob. min. & \(\Delta\theta_{\max}\) & min. daughter \(\pt\) [GeV] \\
+\midrule
+0--1 & 2--5  & 0.40 & 2.5 & 0.10 & 0.50 & 1.0 \\
+0--1 & 5--8  & 0.35 & 3.5 & 0.10 & 0.30 & 1.0 \\
+0--1 & 8--12 & 0.40 & 3.5 & 0.10 & 0.30 & 1.0 \\
+1--2 & 2--5  & 0.20 & 2.5 & 0.10 & 0.30 & 1.0 \\
+1--2 & 5--8  & 0.25 & 3.5 & 0.10 & 0.30 & 1.0 \\
+1--2 & 8--12 & 0.25 & 3.5 & 0.10 & 0.30 & 1.0 \\
+\bottomrule
+\end{tabular}
+}
+\label{tab:d0-selection-compact}
+\end{table}
+
+The final binning contains 18 bins: nine for \xngamman{} and nine for \ngammagamma{}.  The \(2<\pt<5~\mathrm{GeV}\) interval is integrated over \(-1<y<1\), while the \(5<\pt<8~\mathrm{GeV}\) and \(8<\pt<12~\mathrm{GeV}\) intervals use four rapidity bins in \(-2<y<2\).  The same bin boundaries are used for the mass fits, efficiency tables, prompt-fraction propagation, systematic matrix, and final cross-section table.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.86\linewidth]{figure_04_final_binning_map.pdf}
+\caption{Final \(\pt\)-rapidity bin map for the two topology categories.}
+\label{fig:final-binning}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Final binning used for each topology.}
+\input{tables/binning_table.tex}
+\label{tab:binning}
+\end{table}

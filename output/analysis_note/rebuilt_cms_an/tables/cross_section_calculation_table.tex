@@ -1,0 +1,13 @@
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.68\linewidth}}
+\toprule
+Check & Final calculation state \\
+\midrule
+Input completeness & 18/18 final rows have all required fields; numerical checks pass for 18 rows. \\
+Input and output files & Input table \texttt{final\_correction\_inputs\_template.csv}; output table \texttt{final\_cross\_sections.csv}; note table has 18 rows with 9 \xngamman{} and 9 \ngammagamma{} rows. \\
+Formula constants & \(\mathcal{B}(\Dzero\to K\pi)=0.0395\), relative branching uncertainty 0.76\%, and \(C_{\Dzero+\Dzerobar}=2\). \\
+Bin widths and units & \(\Delta\pt=3, 4~\mathrm{GeV}\), \(\Delta y=1, 2\); output units are nb/GeV because luminosity is supplied in \(\mathrm{nb}^{-1}\). \\
+Denominator scale & Final denominator spans 0.0001332--0.0003539 after luminosity, bin widths, trigger, event, \(\Dzero\), branching, particle-antiparticle, and EMD terms. \\
+Uncertainty propagation & Relative statistical uncertainty spans 3.384--17.061\%; assigned systematic uncertainty spans 26.214--60.401\%; total uncertainty is stat--accepted-syst quadrature.  The DLS3D prompt-profile envelope is evaluated separately with the physical lower/upper \(f_{\mathrm{prompt}}\) interval. \\
+Result range & 18/18 nonzero rows; \(d^2\sigma/d\pt dy\) spans \(4.151\times 10^{4}\)--\(1.1349\times 10^{7}\) nb/GeV, from \texttt{gammaN\_pt5\_8\_ypos1\_pos2} to \texttt{Ngamma\_pt5\_8\_y0\_pos1}. \\
+\bottomrule
+\end{tabular}

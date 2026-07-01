@@ -1,0 +1,11 @@
+{
+  "nominal_stage": "primary_cluster_hf_gap_recommended_selected_same_genbin_event",
+  "projection_png": "plots/figure_020/figure020_022_official_event_efficiency_projections.png",
+  "projection_sha256": "316c0e99da7d2e21666dfe6372e71e4744139474c752967c31b28b0c6f54384d",
+  "rows_used": 12,
+  "scope": "Official Twiki 2024 prompt-MC event-efficiency appendix figures for original Figures 20-22 coverage.",
+  "source_csv": "master_agent/real_cern_derivation_run_2026-06-15/derived_datasets/twiki_2024_mc_efficiency/twiki_2024_mc_efficiency_prompt_final_bins_full_hf_gap_20260623.csv",
+  "source_sha256": "72dcd29a27e209ea25030a7f4b25540ed1372be2c8d5c9523d271adde6b9345a",
+  "stage_matrix_png": "plots/figure_020/figure020_022_official_event_efficiency_stage_matrix.png",
+  "stage_matrix_sha256": "ce93fc58b9ab8e085e6df9ec337b23da156e029582011f2959e3f38c88cae7f9"
+}

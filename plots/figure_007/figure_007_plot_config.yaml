@@ -1,0 +1,26 @@
+figure: figure_007
+input:
+  sample:
+    key: "emptybx"
+    root_url: "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_HiForest_260218_HIEmptyBX_HIRun2023A_PromptReco_v2.root"
+    label: "HIEmptyBX PromptReco-v2 control skim"
+  tree: "Tree"
+  branches: ['ZDCsumPlus', 'ZDCsumMinus']
+histogram:
+  x_min_GeV: -1000.0
+  x_max_GeV: 3000.0
+  bin_width_GeV: 50.0
+correlation:
+  x_branch: "ZDCsumPlus"
+  y_branch: "ZDCsumMinus"
+  x_min_GeV: -1000.0
+  x_max_GeV: 3000.0
+  y_min_GeV: -1000.0
+  y_max_GeV: 3000.0
+  bin_width_GeV: 50.0
+thresholds_from_contract:
+  zdc_plus_xn_threshold_GeV: 1100
+  zdc_minus_xn_threshold_GeV: 1000
+outputs:
+  png: "plots/figure_007/figure_007_emptybx_zdc_noise.png"
+  pdf: "plots/figure_007/figure_007_emptybx_zdc_noise.pdf"

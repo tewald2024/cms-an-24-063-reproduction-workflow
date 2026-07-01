@@ -1,0 +1,22 @@
+figure: figure_001
+input:
+  root_url: "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2024PbPb/Dzero_260212-hfle_HiForest_260218_prompt_GNucleusToD0-PhotonBeamA_Bin-Pthat0_Kpi_t2.root"
+  das_name: "/prompt-GNucleusToD0-PhotonBeamA_Bin-Pthat0_Fil-Kpi_UPC_5p36TeV_pythia8-evtgen/HINPbPbWinter24MiniAOD-NoPU_UPC_UPC_141X_mcRun3_2024_realistic_HI_v14-v2/MINIAODSIM"
+  sample_label: "prompt-GNucleusToD0-PhotonBeamA_Bin-Pthat0_Kpi_t2"
+  generator_campaign: "HINPbPbWinter24MiniAOD-NoPU_UPC_UPC_141X_mcRun3_2024_realistic_HI_v14-v2"
+  tree: "Tree"
+  process_id_branch: "ProcessID"
+  pthatmin_GeV: 0
+  photon_beam: "A"
+histogram:
+  x_min: 270
+  x_max: 300
+  bin_width_process_id_units: 1
+process_id_definitions:
+  source: "master_agent/contracts/analysis_contract.yaml"
+  direct_beam_a: [281, 282, 283, 284]
+  direct_beam_b: [271, 272, 273, 274]
+  resolved_nominal: 113
+outputs:
+  png: "plots/figure_001/figure_001_direct_photoproduction_process_id.png"
+  pdf: "plots/figure_001/figure_001_direct_photoproduction_process_id.pdf"

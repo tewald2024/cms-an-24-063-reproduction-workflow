@@ -1,0 +1,326 @@
+metadata:
+  contract_name: forest_to_skim_contract
+  version: 1
+  purpose: "Define the accepted reduction path from CMS HiForest inputs to analysis-owned D0 skims."
+  source_policy:
+    use_source_pdf_during_execution: false
+    use_extracted_text_during_execution: false
+    allowed_requirement_sources:
+      - master_agent/contracts/analysis_contract.yaml
+      - master_agent/TWIKI_DATASET_INVENTORY.md
+      - master_agent/FOREST_TO_SKIM_WORKFLOW.md
+      - master_agent/checklists/gate_checklist.md
+
+source_families:
+  primary_data:
+    required: true
+    expected_members: "HIForward0 through HIForward19"
+    campaign: "2023 PbPb UPC Jan 2024 ReReco 2025 reforest"
+    reject_patterns:
+      - "20260201Forest"
+      - "Trig-2"
+    required_status_before_skim: verified
+  emptybx_control:
+    required: true
+    role: "HF and ZDC detector-noise validation"
+    required_status_before_skim: verified_or_explicitly_unavailable
+  zerobias_control:
+    required: true
+    role: "trigger, ZDC, and control-sample validation"
+    required_status_before_skim: verified_or_explicitly_unavailable
+  signal_mc:
+    required: true
+    role: "event efficiency, D0 efficiency, process-ID checks, reweighting"
+    required_labels:
+      - photon_beam
+      - pthat_min_GeV
+      - prompt_status
+      - cross_section
+      - filter_efficiency
+    required_status_before_skim: verified_or_open_question_logged
+  hydjet:
+    required: true
+    role: "hadronic contamination estimate"
+    required_status_before_skim: verified_or_open_question_logged
+
+run_directory_layout:
+  root_pattern: "master_agent/forest_to_skim_run_YYYY-MM-DD"
+  required_files:
+    - README.md
+    - command_log.md
+    - access_report.md
+    - source_forest_manifest.yaml
+    - skim_configuration.yaml
+    - per_file_job_manifest.csv
+    - branch_schema_report.md
+    - skim_validation_report.md
+    - merge_validation_report.md
+    - output_skim_manifest.yaml
+    - reviewer_gate_checklist.md
+    - open_questions.md
+  required_directories:
+    - logs
+    - sidecars
+
+skim_modes:
+  data_canonical:
+    feeds:
+      - event_selection
+      - trigger_correction
+      - d0_raw_yields
+      - hf_gap_validation
+      - charged_hadron_validation
+    must_be_derived_from: primary_data
+  data_micro_candidate:
+    feeds:
+      - smoke_plots
+      - fast_candidate_mass_checks
+    must_be_derived_from: data_canonical
+    cannot_feed:
+      - charged_hadron_validation
+      - trigger_turn_on
+      - event_efficiency
+      - final_cross_section_without_parent_manifest
+  emptybx_control:
+    feeds:
+      - zdc_noise
+      - hf_noise
+    must_be_derived_from: emptybx_control
+  zerobias_control:
+    feeds:
+      - trigger_turn_on
+      - online_offline_zdc_checks
+    must_be_derived_from: zerobias_control
+  signal_mc_canonical:
+    feeds:
+      - process_id_validation
+      - pthat_stitching
+      - event_efficiency
+      - d0_efficiency
+      - prompt_nonprompt_comparison
+      - direct_resolved_comparison
+      - charged_hadron_validation
+    must_be_derived_from: signal_mc
+  hydjet_canonical:
+    feeds:
+      - hadronic_contamination
+    must_be_derived_from: hydjet
+
+required_branch_groups:
+  provenance:
+    required_for:
+      - all_modes
+    fields_or_equivalents:
+      - run
+      - lumi
+      - event
+      - source_file
+      - source_entry
+      - skim_version
+      - skim_config_hash
+  event_quality:
+    required_for:
+      - data_canonical
+      - signal_mc_canonical
+      - hydjet_canonical
+    fields_or_equivalents:
+      - primary_vertex_position
+      - nVtx
+      - selectedVtxFilter
+      - ClusterCompatibilityFilter
+      - cscTightHalo2015Filter
+      - selectedBkgFilter_or_equivalent
+  trigger:
+    required_for:
+      - data_canonical
+      - zerobias_control
+    fields_or_equivalents:
+      - HLT_HIUPC_ZDC1nOR_SinglePixelTrackLowPt_MaxPixelCluster400_v8
+      - HLT_HIUPC_ZDC1nOR_MinPixelCluster400_MaxPixelCluster10000_v8
+      - HLT_HIUPC_SingleJet8_ZDC1nXOR_MaxPixelCluster50000_v2
+      - HLT_HIUPC_SingleJet8_ZDC1nAsymXOR_MaxPixelCluster50000_v1
+      - isL1ZDCOr
+      - isL1ZDCXORJet8
+      - isZeroBias
+  online_zdc_diagnostics:
+    required_for:
+      - zerobias_control
+      - trigger_turn_on_sidecars
+    fields_or_equivalents:
+      - zdc_plus_online_count
+      - zdc_minus_online_count
+      - zdc_plus_monitoring_bit
+      - zdc_minus_monitoring_bit
+      - online_ootpu_definition
+    missing_allowed_only_with: "explicit trigger-turn-on open question"
+  offline_zdc:
+    required_for:
+      - data_canonical
+      - signal_mc_canonical
+      - hydjet_canonical
+      - emptybx_control
+    fields_or_equivalents:
+      - ZDCsumPlus
+      - ZDCsumMinus
+      - zdc_plus_em_sum_or_component_inputs
+      - zdc_plus_had_sum_or_component_inputs
+      - zdc_minus_em_sum_or_component_inputs
+      - zdc_minus_had_sum_or_component_inputs
+      - ZDCgammaN
+      - ZDCNgamma
+  hf_gap:
+    required_for:
+      - data_canonical
+      - signal_mc_canonical
+      - hydjet_canonical
+      - emptybx_control
+    fields_or_equivalents:
+      - HFEMaxPlus
+      - HFEMaxMinus
+      - HFEMaxPlus_forest_or_equivalent
+      - HFEMaxMinus_forest_or_equivalent
+      - gapgammaN
+      - gapNgamma
+      - gap_side
+  charged_particle_validation:
+    required_for:
+      - data_canonical
+      - signal_mc_canonical
+    fields_or_equivalents:
+      - nTrackInAcceptanceHP
+      - leading_high_purity_track_pt
+      - leading_high_purity_track_eta
+      - selected_charged_hadron_pt_vector_or_histogram
+      - selected_charged_hadron_eta_vector_or_histogram
+    missing_allowed_only_with: "Figures 017-018 explicitly blocked"
+  d0_candidates:
+    required_for:
+      - data_canonical
+      - data_micro_candidate
+      - signal_mc_canonical
+    fields_or_equivalents:
+      - Dsize
+      - Dpt
+      - Dy
+      - Dmass
+      - Dtrk1Pt
+      - Dtrk1Eta
+      - Dtrk1PtErr
+      - Dtrk2Pt
+      - Dtrk2Eta
+      - Dtrk2PtErr
+      - Dchi2cl
+      - DsvpvDistance
+      - DsvpvDisErr
+      - Dalpha
+      - Ddtheta
+      - DpassCutNominal
+      - DpassCutSystDsvpvSig
+      - DpassCutSystDtrkPt
+      - DpassCutSystDalpha
+      - DpassCutSystDchi2cl
+  mc_truth:
+    required_for:
+      - signal_mc_canonical
+    fields_or_equivalents:
+      - generated_d0_pt
+      - generated_d0_y
+      - generated_d0_denominator_flag
+      - reco_to_gen_match_flag
+      - prompt_or_feeddown_label
+      - ProcessID
+      - pthat
+      - generator_weight
+      - sample_weight_inputs
+  hydjet_truth:
+    required_for:
+      - hydjet_canonical
+    fields_or_equivalents:
+      - impact_parameter_or_equivalent
+      - Ncoll_or_equivalent
+      - generator_event_weight
+
+selection_definitions:
+  data_preselection:
+    run_range: [374804, 375746]
+    require_good_zdc_json: true
+    baseline_expression_components:
+      - selectedVtxFilter
+      - cscTightHalo2015Filter
+      - nVtx <= 3
+  d0_candidate_baseline:
+    mass_window_GeV: [1.7, 2.0]
+    pT_range_GeV: [2.0, 12.0]
+    abs_y_max: 2.0
+  nominal_gap:
+    HF_plus_threshold_GeV: 9.2
+    HF_minus_threshold_GeV: 8.6
+  systematic_gap_thresholds_GeV:
+    - 5.5
+    - 15.0
+
+job_manifest_required_columns:
+  - job_id
+  - source_family
+  - source_path
+  - source_file_index
+  - output_path
+  - skim_mode
+  - command
+  - return_code
+  - input_entries
+  - output_entries
+  - output_candidates
+  - stdout_log
+  - stderr_log
+  - status
+
+validation_required:
+  per_file:
+    - representative_root_open
+    - branch_schema_check
+    - input_output_count_check
+    - duplicate_event_check
+    - d0_vector_length_check
+  merged:
+    - sum_of_inputs_equals_merged_entries
+    - parent_file_list_recorded
+    - branch_schema_rechecked_after_merge
+    - smoke_histograms_recomputed
+  physics_smoke_histograms:
+    - Dmass
+    - Dpt
+    - Dy
+    - ZDCsumPlus
+    - ZDCsumMinus
+    - HFEMaxPlus
+    - HFEMaxMinus
+    - nVtx
+    - nTrackInAcceptanceHP
+  mc_only:
+    - generated_d0_denominator_exists
+    - pthat_distribution
+    - process_id_distribution
+    - prompt_feeddown_label_counts
+
+promotion:
+  statuses:
+    - accepted_canonical
+    - accepted_limited
+    - candidate
+    - rejected
+  accepted_canonical_requires:
+    - source_forest_manifest.yaml
+    - skim_configuration.yaml
+    - per_file_job_manifest.csv
+    - branch_schema_report.md
+    - skim_validation_report.md
+    - merge_validation_report.md
+    - output_skim_manifest.yaml
+    - reviewer_gate_checklist.md
+  accepted_limited_requires:
+    - limitation_list
+    - downstream_tasks_allowed
+    - downstream_tasks_blocked
+    - reviewer_approval
+  downstream_rule: "A downstream agent may use a skim only for tasks listed as allowed in output_skim_manifest.yaml."

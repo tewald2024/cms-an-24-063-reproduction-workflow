@@ -1,0 +1,86 @@
+\section{Prompt Fraction and DLS3D Treatment}
+\label{sec:prompt-fraction}
+
+The prompt-feeddown correction uses DLS3D as the final observable.  The final data skims expose \texttt{DsvpvDistance} and \texttt{DsvpvDisErr}, but not the direct \texttt{Dip3D}/\texttt{Dip3derr} branch pair, so the correction is expressed as
+\[
+\mathrm{DLS3D} = \frac{\texttt{DsvpvDistance}}{\texttt{DsvpvDisErr}},
+\]
+and fitted in \(\log_{10}(\mathrm{DLS3D})\).  This choice is not an ad hoc branch substitution: all 12 probed Twiki-primary data files are DLS3D-ready, and all seven official prompt/feeddown MC source rows used for the template construction are DLS3D-ready.
+
+Signal-region DLS3D distributions are built from candidates within the nominal mass signal window.  The combinatorial contribution is taken from the mass sidebands beginning at approximately three fitted mass widths and scaled by the signal-window to sideband-width ratio, 0.357.  Prompt and feeddown signal shapes are taken from the official 2024 MC generated-\(\Dzero\) templates and self-normalized in each analysis bin.  The binned Poisson expectation in DLS3D bin \(i\) is
+\[
+\nu_i =
+b^{\mathrm{sb}}_i +
+N_{\mathrm{sig}}\left[
+f_{\mathrm{prompt}} P_i +
+\left(1-f_{\mathrm{prompt}}\right) F_i
+\right],
+\]
+where \(b^{\mathrm{sb}}_i\) is the sideband-scaled background prediction and \(P_i\) and \(F_i\) are the prompt and feeddown templates.  The fitted prompt fraction \(f_{\mathrm{prompt}}\) is then assigned to the correction inputs with the boundary policy summarized in Table~\ref{tab:prompt-fraction-policy}.
+
+\begin{table}[htbp]
+\centering
+\caption{Prompt-fraction source and assignment policy.}
+\label{tab:prompt-fraction-policy}
+\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}p{0.27\linewidth}p{0.67\linewidth}@{}}
+\toprule
+Item & Final note policy \\
+\midrule
+Observable & \(\mathrm{DLS3D}=\texttt{DsvpvDistance}/\texttt{DsvpvDisErr}\), fitted in \(\log_{10}(\mathrm{DLS3D})\). \\
+Data source & Twiki-primary \texttt{DpassCutNominal} candidates in the nominal mass window, with 16865 signal-window entries and sideband subtraction used in the fit model. \\
+Template source & Official 2024 prompt and feeddown MC generated-\(\Dzero\) samples; 18 final-bin template rows are ready in the Twiki-primary fit package. \\
+Validation binning & Six topology-combined \(\pt,y\) validation intervals represent the 18 final bins, matching the sparse-bin strategy used by the source AN. \\
+Final-bin assignment & 18/18 prompt-fraction rows are assigned to the correction inputs; all required fields are populated. \\
+Boundary handling & Seven interior fits are used directly, three direct fits are retained with boundary caution, one low-\(\pt\) zero-boundary case is assigned unity with full uncertainty, and seven hard-boundary rows use \(\pt\)-merged central values with direct-plus-merged envelopes. \\
+Uncertainty convention & Direct fits use profile intervals.  Boundary rows use profile or \(\pt\)-merged envelope uncertainties.  The assigned \(f_{\mathrm{prompt}}\) range is 0.0355--1.0, with relative uncertainties up to 540.8\% in the weakest boundary-limited bin. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The validation follows the source-AN strategy rather than forcing a precision DCA-like extraction in every final topology-split bin.  In the AN-style validation binning, the Twiki-primary sample contains 16865 nominal signal-window DLS3D entries, with 1554--5660 entries per validation bin.  The pre-DLS3D validation selection gives 20542 entries, a 21.8\% increase, and is retained as a cross-check rather than silently changing the correction inputs.  Table~\ref{tab:an-style-dls3d-validation} records this merged-bin validation view and how many final bins it represents.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figure_06_prompt_fraction_summary.pdf}
+\caption{DLS3D prompt-fraction validation and propagation.  The upper panel shows the AN-style merged-bin signal-window statistics for the nominal, pre-DLS3D, and loose diagnostic selections.  The middle panel shows the prompt-fraction field used by the cross-section calculator, with propagated uncertainty.  The lower panel shows the DLS3D signal-window statistics available in each final-bin fit.}
+\label{fig:prompt-summary}
+\end{figure}
+
+\input{tables/an_style_dls3d_validation_table.tex}
+
+\FloatBarrier
+\clearpage
+
+\subsection{Prompt-Fraction Stress Tests and Boundary Rule}
+
+The AN-comparison stress test focuses on whether a boundary-limited prompt-fraction fit can silently control a final central value.  The rule used here is explicit.  If the topology-split direct DLS3D fit lands on a hard zero or unity boundary and a nonzero \(\pt\)-merged fit exists, the central value is taken from the \(\pt\)-merged fit and the direct-plus-merged interval is used as the envelope.  If a positive direct fit is retained while its profile interval touches a physical boundary, the bin is flagged as boundary-caution and is compared to the \(\pt\)-merged, reflected-topology, source-AN-style high-prompt, and \(f_{\mathrm{prompt}}=1\) alternatives.  A direct or merged value that is exactly zero is not used as a strict positive cross-section input.
+
+Two adopted prompt fractions are below 0.5.  Table~\ref{tab:prompt-danger-bin-explanations} gives the bin-level explanation rather than allowing those bins to be hidden inside the final table.  The full 18-bin stress-test table, including the DLS3D entries, sideband entries, MC template counts, direct profile interval, merged-bin value, reflected-topology value, source-AN/DCA expectation, adopted value, and adoption reason, is given in Appendix~\ref{sec:app-dls3d}.
+
+\input{tables/prompt_fraction_low_bin_explanation_table.tex}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{figure_13_prompt_fraction_stress_test.pdf}
+\caption{Prompt-fraction stress test for the final cross sections.  The four marker sets show the nominal rebuilt prompt-corrected result, the \(f_{\mathrm{prompt}}=1\) inclusive-equivalent result, the \(\pt\)-merged prompt-fraction alternative, and the source-AN-style high-prompt expectation.  Shaded bins have nominal adopted \(f_{\mathrm{prompt}}<0.5\).}
+\label{fig:prompt-stress-test}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figure_11_dls3d_fit_examples.pdf}
+\caption{Representative DLS3D prompt-fraction fits.  The figure shows both constraining interior fits and boundary-limited fits retained with the final boundary/profile uncertainty treatment.}
+\label{fig:dls3d-examples}
+\end{figure}
+
+The prompt-fraction summary contains 18 rows: seven direct interior fits, three direct fits with boundary caution, one low-\(\pt\) unity assignment with full uncertainty for a zero-boundary case, four \(\pt\)-merged boundary envelopes for unit direct fits, and three \(\pt\)-merged boundary envelopes for zero direct fits.  The prompt fractions span 0.0355 to 1.0, with large relative uncertainties where the DLS3D fit is boundary-limited.
+
+The original AN expectation is a high prompt fraction over most of the selected phase space.  The merged validation shows that the data-side DLS3D statistics are healthy for method validation, while the result remains reported in 18 final topology-split bins.  The correction table therefore keeps direct DLS3D fits where they are constraining and uses \(\pt\)-merged or profile-envelope uncertainties for boundary-limited final bins.  This treatment validates the method without claiming that every final bin independently has AN-level DCA precision.
+
+\FloatBarrier
+
+{\scriptsize
+\input{tables/prompt_fraction_table.tex}
+}

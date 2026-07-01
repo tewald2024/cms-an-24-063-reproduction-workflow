@@ -1,0 +1,22 @@
+\begin{center}
+\centering
+\captionof{table}{Correlation model used for the approximate systematic covariance matrix.  This model is intended for review and future combinations; it does not change the central values or the printed per-bin uncertainties.}
+\label{tab:systematics-correlation-model}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.10\linewidth}@{}}
+\toprule
+Family & Source terms & Correlation model & Printed? \\
+\midrule
+Luminosity & Lumi & Fully correlated across all bins. & yes \\
+Branching fraction & BR & Fully correlated across all bins. & yes \\
+Track reconstruction & Trk & Fully correlated across all bins under the D0-candidate track convention. & yes \\
+Trigger & Trig & Correlated within low-pT ZDCOR or high-pT ZDCXOR+Jet8 trigger families. & yes \\
+HF gap & HFEMinForGap and HF-threshold guard residual & Correlated by topology and pT interval. & yes \\
+MC efficiency & D0EffDirectOrResolved, MCD0PtReweight, MCMultReweight, D0-selection terms, MC guard residual & Correlated by topology, pT interval, and absolute-rapidity source row. & yes \\
+Raw-yield model & D0Yield* terms and raw-yield guard residual & Mostly bin-local; no cross-bin correlation is assumed for the residual guard. & yes \\
+EMD & EMPU and EMDDataReweight & EMPU is fully correlated; EMDDataReweight is correlated within topology. & yes \\
+Prompt composition & Source-AN Prompt & Correlated by the DLS3D promotion/merged-bin policy label. & yes \\
+DLS3D profile stress & Physical prompt-profile lower/upper endpoints & Tabulated separately as an asymmetric profile/stress envelope; not folded into the printed systematic covariance. & separate \\
+\bottomrule
+\end{tabular}
+\end{center}

@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\caption{Twiki-primary DLS3D prompt-fraction inputs used by the correction table.  The envelope column is the interval propagated into the relative prompt-fraction uncertainty.}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.88}
+\begin{tabular}{lllrrll}
+\toprule
+Topology & $p_{\mathrm{T}}$ [GeV] & $y$ & $f_{\mathrm{prompt}}$ & Rel. unc. [\%] & Envelope & DLS3D policy \\
+\midrule
+\xngamman{} & 2-5 & [-1,1] & 1 & 100 & [0, 1] & unity/full unc. \\
+\xngamman{} & 5-8 & [-2,-1] & 0.7925 & 100 & [0, 0.8145] & $\pt$-merged envelope \\
+\xngamman{} & 5-8 & [-1,0] & 0.7925 & 26.183 & [0.7705, 1] & $\pt$-merged envelope \\
+\xngamman{} & 5-8 & [0,1] & 0.7925 & 26.183 & [0.7705, 1] & $\pt$-merged envelope \\
+\xngamman{} & 5-8 & [1,2] & 0.0355 & 540.8451 & [0, 0.2275] & boundary/profile \\
+\xngamman{} & 8-12 & [-2,-1] & 0.965 & 3.6269 & [0.9455, 1] & $\pt$-merged envelope \\
+\xngamman{} & 8-12 & [-1,0] & 0.9525 & 4.4094 & [0.9105, 0.993] & direct fit \\
+\xngamman{} & 8-12 & [0,1] & 0.931 & 4.9946 & [0.8845, 0.9685] & direct fit \\
+\xngamman{} & 8-12 & [1,2] & 0.8575 & 13.586 & [0.741, 0.941] & direct fit \\
+\ngammagamma{} & 2-5 & [-1,1] & 0.135 & 123.7037 & [0, 0.302] & boundary/profile \\
+\ngammagamma{} & 5-8 & [-2,-1] & 0.7925 & 100 & [0, 0.8145] & $\pt$-merged envelope \\
+\ngammagamma{} & 5-8 & [-1,0] & 0.948 & 3.7975 & [0.912, 0.9775] & direct fit \\
+\ngammagamma{} & 5-8 & [0,1] & 0.9845 & 3.4535 & [0.9505, 1] & boundary/profile \\
+\ngammagamma{} & 5-8 & [1,2] & 0.7925 & 100 & [0, 0.8145] & $\pt$-merged envelope \\
+\ngammagamma{} & 8-12 & [-2,-1] & 0.965 & 6.6321 & [0.901, 1] & $\pt$-merged envelope \\
+\ngammagamma{} & 8-12 & [-1,0] & 0.9455 & 6.0814 & [0.888, 0.9975] & direct fit \\
+\ngammagamma{} & 8-12 & [0,1] & 0.9355 & 4.1154 & [0.897, 0.972] & direct fit \\
+\ngammagamma{} & 8-12 & [1,2] & 0.853 & 6.7409 & [0.7955, 0.9075] & direct fit \\
+\bottomrule
+\end{tabular}
+\end{table}

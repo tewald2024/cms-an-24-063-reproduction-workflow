@@ -1,0 +1,1012 @@
+{
+  "entries": 16407534,
+  "histograms": {
+    "HFEMaxMinus": {
+      "above_threshold": 177461,
+      "above_threshold_fraction": 0.010815823998901969,
+      "binned_above_threshold": 132233,
+      "binned_above_threshold_fraction": 0.008059285447770518,
+      "counts": [
+        1402,
+        0,
+        6823,
+        877144,
+        3102582,
+        3833159,
+        2755856,
+        1588874,
+        1379691,
+        765582,
+        569271,
+        426054,
+        310571,
+        234666,
+        164351,
+        117720,
+        84527,
+        57028,
+        38871,
+        27756,
+        18118,
+        12912,
+        8812,
+        6208,
+        4689,
+        3172,
+        2464,
+        1650,
+        1374,
+        990,
+        776,
+        617,
+        530,
+        378,
+        325,
+        253,
+        251,
+        194,
+        153,
+        137,
+        103,
+        95,
+        84,
+        81,
+        71,
+        61,
+        45,
+        55,
+        50,
+        46,
+        45,
+        43,
+        39,
+        19,
+        37,
+        21,
+        26,
+        18,
+        25,
+        21,
+        20,
+        16,
+        17,
+        17,
+        7,
+        22,
+        17,
+        13,
+        15,
+        17,
+        13,
+        19,
+        13,
+        10,
+        11,
+        7,
+        8,
+        11,
+        11,
+        6
+      ],
+      "cumulative": [
+        {
+          "events_at_or_above": 16407534,
+          "fraction_at_or_above": 1.0,
+          "threshold_GeV": 0.0
+        },
+        {
+          "events_at_or_above": 16406132,
+          "fraction_at_or_above": 0.9999145514493525,
+          "threshold_GeV": 0.5
+        },
+        {
+          "events_at_or_above": 16406132,
+          "fraction_at_or_above": 0.9999145514493525,
+          "threshold_GeV": 1.0
+        },
+        {
+          "events_at_or_above": 16399309,
+          "fraction_at_or_above": 0.9994987058993753,
+          "threshold_GeV": 1.5
+        },
+        {
+          "events_at_or_above": 15522165,
+          "fraction_at_or_above": 0.9460388745804215,
+          "threshold_GeV": 2.0
+        },
+        {
+          "events_at_or_above": 12419583,
+          "fraction_at_or_above": 0.7569439136923318,
+          "threshold_GeV": 2.5
+        },
+        {
+          "events_at_or_above": 8586424,
+          "fraction_at_or_above": 0.5233220299893939,
+          "threshold_GeV": 3.0
+        },
+        {
+          "events_at_or_above": 5830568,
+          "fraction_at_or_above": 0.355359190479203,
+          "threshold_GeV": 3.5
+        },
+        {
+          "events_at_or_above": 4241694,
+          "fraction_at_or_above": 0.258521115970261,
+          "threshold_GeV": 4.0
+        },
+        {
+          "events_at_or_above": 2862003,
+          "fraction_at_or_above": 0.17443224557694045,
+          "threshold_GeV": 4.5
+        },
+        {
+          "events_at_or_above": 2096421,
+          "fraction_at_or_above": 0.12777185163839977,
+          "threshold_GeV": 5.0
+        },
+        {
+          "events_at_or_above": 1527150,
+          "fraction_at_or_above": 0.09307614416645427,
+          "threshold_GeV": 5.5
+        },
+        {
+          "events_at_or_above": 1101096,
+          "fraction_at_or_above": 0.06710917070170326,
+          "threshold_GeV": 6.0
+        },
+        {
+          "events_at_or_above": 790525,
+          "fraction_at_or_above": 0.0481806102001678,
+          "threshold_GeV": 6.5
+        },
+        {
+          "events_at_or_above": 555859,
+          "fraction_at_or_above": 0.03387827811296932,
+          "threshold_GeV": 7.0
+        },
+        {
+          "events_at_or_above": 391508,
+          "fraction_at_or_above": 0.023861477294516042,
+          "threshold_GeV": 7.5
+        },
+        {
+          "events_at_or_above": 273788,
+          "fraction_at_or_above": 0.016686724525452758,
+          "threshold_GeV": 8.0
+        },
+        {
+          "events_at_or_above": 189261,
+          "fraction_at_or_above": 0.011535005808916806,
+          "threshold_GeV": 8.5
+        },
+        {
+          "events_at_or_above": 132233,
+          "fraction_at_or_above": 0.008059285447770518,
+          "threshold_GeV": 9.0
+        },
+        {
+          "events_at_or_above": 93362,
+          "fraction_at_or_above": 0.005690190859881808,
+          "threshold_GeV": 9.5
+        },
+        {
+          "events_at_or_above": 65606,
+          "fraction_at_or_above": 0.003998528968460465,
+          "threshold_GeV": 10.0
+        },
+        {
+          "events_at_or_above": 47488,
+          "fraction_at_or_above": 0.0028942801520325965,
+          "threshold_GeV": 10.5
+        },
+        {
+          "events_at_or_above": 34576,
+          "fraction_at_or_above": 0.0021073245985655125,
+          "threshold_GeV": 11.0
+        },
+        {
+          "events_at_or_above": 25764,
+          "fraction_at_or_above": 0.0015702542502730758,
+          "threshold_GeV": 11.5
+        },
+        {
+          "events_at_or_above": 19556,
+          "fraction_at_or_above": 0.001191891481072049,
+          "threshold_GeV": 12.0
+        },
+        {
+          "events_at_or_above": 14867,
+          "fraction_at_or_above": 0.0009061081330076781,
+          "threshold_GeV": 12.5
+        },
+        {
+          "events_at_or_above": 11695,
+          "fraction_at_or_above": 0.0007127823108579267,
+          "threshold_GeV": 13.0
+        },
+        {
+          "events_at_or_above": 9231,
+          "fraction_at_or_above": 0.0005626073973090654,
+          "threshold_GeV": 13.5
+        },
+        {
+          "events_at_or_above": 7581,
+          "fraction_at_or_above": 0.0004620438391290245,
+          "threshold_GeV": 14.0
+        },
+        {
+          "events_at_or_above": 6207,
+          "fraction_at_or_above": 0.0003783018215900086,
+          "threshold_GeV": 14.5
+        },
+        {
+          "events_at_or_above": 5217,
+          "fraction_at_or_above": 0.000317963686681984,
+          "threshold_GeV": 15.0
+        },
+        {
+          "events_at_or_above": 4441,
+          "fraction_at_or_above": 0.00027066834053185565,
+          "threshold_GeV": 15.5
+        },
+        {
+          "events_at_or_above": 3824,
+          "fraction_at_or_above": 0.00023306366453362218,
+          "threshold_GeV": 16.0
+        },
+        {
+          "events_at_or_above": 3294,
+          "fraction_at_or_above": 0.00020076143069397266,
+          "threshold_GeV": 16.5
+        },
+        {
+          "events_at_or_above": 2916,
+          "fraction_at_or_above": 0.00017772323372909054,
+          "threshold_GeV": 17.0
+        },
+        {
+          "events_at_or_above": 2591,
+          "fraction_at_or_above": 0.00015791526014817338,
+          "threshold_GeV": 17.5
+        },
+        {
+          "events_at_or_above": 2338,
+          "fraction_at_or_above": 0.0001424955145605671,
+          "threshold_GeV": 18.0
+        },
+        {
+          "events_at_or_above": 2087,
+          "fraction_at_or_above": 0.00012719766419499724,
+          "threshold_GeV": 18.5
+        },
+        {
+          "events_at_or_above": 1893,
+          "fraction_at_or_above": 0.00011537382765746517,
+          "threshold_GeV": 19.0
+        },
+        {
+          "events_at_or_above": 1740,
+          "fraction_at_or_above": 0.00010604884317167954,
+          "threshold_GeV": 19.5
+        },
+        {
+          "events_at_or_above": 1603,
+          "fraction_at_or_above": 9.769902046218524e-05,
+          "threshold_GeV": 20.0
+        },
+        {
+          "events_at_or_above": 1500,
+          "fraction_at_or_above": 9.142141652730995e-05,
+          "threshold_GeV": 20.5
+        },
+        {
+          "events_at_or_above": 1405,
+          "fraction_at_or_above": 8.563139348058032e-05,
+          "threshold_GeV": 21.0
+        },
+        {
+          "events_at_or_above": 1321,
+          "fraction_at_or_above": 8.051179415505097e-05,
+          "threshold_GeV": 21.5
+        },
+        {
+          "events_at_or_above": 1240,
+          "fraction_at_or_above": 7.557503766257623e-05,
+          "threshold_GeV": 22.0
+        },
+        {
+          "events_at_or_above": 1169,
+          "fraction_at_or_above": 7.124775728028356e-05,
+          "threshold_GeV": 22.5
+        },
+        {
+          "events_at_or_above": 1108,
+          "fraction_at_or_above": 6.752995300817296e-05,
+          "threshold_GeV": 23.0
+        },
+        {
+          "events_at_or_above": 1063,
+          "fraction_at_or_above": 6.478731051235365e-05,
+          "threshold_GeV": 23.5
+        },
+        {
+          "events_at_or_above": 1008,
+          "fraction_at_or_above": 6.143519190635228e-05,
+          "threshold_GeV": 24.0
+        },
+        {
+          "events_at_or_above": 958,
+          "fraction_at_or_above": 5.838781135544196e-05,
+          "threshold_GeV": 24.5
+        },
+        {
+          "events_at_or_above": 912,
+          "fraction_at_or_above": 5.5584221248604454e-05,
+          "threshold_GeV": 25.0
+        },
+        {
+          "events_at_or_above": 867,
+          "fraction_at_or_above": 5.2841578752785155e-05,
+          "threshold_GeV": 25.5
+        },
+        {
+          "events_at_or_above": 824,
+          "fraction_at_or_above": 5.0220831479002265e-05,
+          "threshold_GeV": 26.0
+        },
+        {
+          "events_at_or_above": 785,
+          "fraction_at_or_above": 4.784387464929221e-05,
+          "threshold_GeV": 26.5
+        },
+        {
+          "events_at_or_above": 766,
+          "fraction_at_or_above": 4.668587003994628e-05,
+          "threshold_GeV": 27.0
+        },
+        {
+          "events_at_or_above": 729,
+          "fraction_at_or_above": 4.4430808432272636e-05,
+          "threshold_GeV": 27.5
+        },
+        {
+          "events_at_or_above": 708,
+          "fraction_at_or_above": 4.31509086008903e-05,
+          "threshold_GeV": 28.0
+        },
+        {
+          "events_at_or_above": 682,
+          "fraction_at_or_above": 4.156627071441693e-05,
+          "threshold_GeV": 28.5
+        },
+        {
+          "events_at_or_above": 664,
+          "fraction_at_or_above": 4.046921371608921e-05,
+          "threshold_GeV": 29.0
+        },
+        {
+          "events_at_or_above": 639,
+          "fraction_at_or_above": 3.894552344063404e-05,
+          "threshold_GeV": 29.5
+        },
+        {
+          "events_at_or_above": 618,
+          "fraction_at_or_above": 3.76656236092517e-05,
+          "threshold_GeV": 30.0
+        },
+        {
+          "events_at_or_above": 598,
+          "fraction_at_or_above": 3.644667138888757e-05,
+          "threshold_GeV": 30.5
+        },
+        {
+          "events_at_or_above": 582,
+          "fraction_at_or_above": 3.547150961259626e-05,
+          "threshold_GeV": 31.0
+        },
+        {
+          "events_at_or_above": 565,
+          "fraction_at_or_above": 3.443540022528675e-05,
+          "threshold_GeV": 31.5
+        },
+        {
+          "events_at_or_above": 548,
+          "fraction_at_or_above": 3.339929083797724e-05,
+          "threshold_GeV": 32.0
+        },
+        {
+          "events_at_or_above": 541,
+          "fraction_at_or_above": 3.297265756084979e-05,
+          "threshold_GeV": 32.5
+        },
+        {
+          "events_at_or_above": 519,
+          "fraction_at_or_above": 3.163181011844924e-05,
+          "threshold_GeV": 33.0
+        },
+        {
+          "events_at_or_above": 502,
+          "fraction_at_or_above": 3.0595700731139734e-05,
+          "threshold_GeV": 33.5
+        },
+        {
+          "events_at_or_above": 489,
+          "fraction_at_or_above": 2.9803381787903046e-05,
+          "threshold_GeV": 34.0
+        },
+        {
+          "events_at_or_above": 474,
+          "fraction_at_or_above": 2.8889167622629946e-05,
+          "threshold_GeV": 34.5
+        },
+        {
+          "events_at_or_above": 457,
+          "fraction_at_or_above": 2.785305823532043e-05,
+          "threshold_GeV": 35.0
+        },
+        {
+          "events_at_or_above": 444,
+          "fraction_at_or_above": 2.7060739292083747e-05,
+          "threshold_GeV": 35.5
+        },
+        {
+          "events_at_or_above": 425,
+          "fraction_at_or_above": 2.590273468273782e-05,
+          "threshold_GeV": 36.0
+        },
+        {
+          "events_at_or_above": 412,
+          "fraction_at_or_above": 2.5110415739501132e-05,
+          "threshold_GeV": 36.5
+        },
+        {
+          "events_at_or_above": 402,
+          "fraction_at_or_above": 2.4500939629319067e-05,
+          "threshold_GeV": 37.0
+        },
+        {
+          "events_at_or_above": 391,
+          "fraction_at_or_above": 2.3830515908118794e-05,
+          "threshold_GeV": 37.5
+        },
+        {
+          "events_at_or_above": 384,
+          "fraction_at_or_above": 2.3403882630991348e-05,
+          "threshold_GeV": 38.0
+        },
+        {
+          "events_at_or_above": 376,
+          "fraction_at_or_above": 2.2916301742845695e-05,
+          "threshold_GeV": 38.5
+        },
+        {
+          "events_at_or_above": 365,
+          "fraction_at_or_above": 2.2245878021645422e-05,
+          "threshold_GeV": 39.0
+        },
+        {
+          "events_at_or_above": 354,
+          "fraction_at_or_above": 2.157545430044515e-05,
+          "threshold_GeV": 39.5
+        }
+      ],
+      "draw_return": 16407534,
+      "entries_in_plot_range": 16407186,
+      "exact_above_threshold": 177461,
+      "exact_threshold_GeV": 8.6,
+      "maximum": 717.2071533203125,
+      "mean_in_plot_range": 3.486798814157609,
+      "minimum": 0.0,
+      "overflow": 348,
+      "rms_in_plot_range": 1.4743042506046438,
+      "underflow": 0
+    },
+    "HFEMaxPlus": {
+      "above_threshold": 184679,
+      "above_threshold_fraction": 0.011255743855231383,
+      "binned_above_threshold": 153744,
+      "binned_above_threshold_fraction": 0.00937032950838316,
+      "counts": [
+        953,
+        0,
+        4924,
+        527281,
+        2604590,
+        3402403,
+        3093574,
+        1860405,
+        1562090,
+        866769,
+        602317,
+        494766,
+        361569,
+        264765,
+        208096,
+        151505,
+        109506,
+        80449,
+        57828,
+        43256,
+        28711,
+        21519,
+        15639,
+        10979,
+        8166,
+        5817,
+        4442,
+        3056,
+        2543,
+        1639,
+        1472,
+        1053,
+        796,
+        657,
+        554,
+        392,
+        338,
+        315,
+        230,
+        202,
+        180,
+        125,
+        105,
+        116,
+        99,
+        79,
+        66,
+        67,
+        61,
+        40,
+        47,
+        47,
+        46,
+        37,
+        24,
+        36,
+        26,
+        22,
+        29,
+        23,
+        15,
+        20,
+        21,
+        23,
+        26,
+        31,
+        21,
+        19,
+        16,
+        16,
+        11,
+        9,
+        19,
+        9,
+        15,
+        14,
+        9,
+        16,
+        11,
+        12
+      ],
+      "cumulative": [
+        {
+          "events_at_or_above": 16407534,
+          "fraction_at_or_above": 1.0,
+          "threshold_GeV": 0.0
+        },
+        {
+          "events_at_or_above": 16406581,
+          "fraction_at_or_above": 0.9999419169266996,
+          "threshold_GeV": 0.5
+        },
+        {
+          "events_at_or_above": 16406581,
+          "fraction_at_or_above": 0.9999419169266996,
+          "threshold_GeV": 1.0
+        },
+        {
+          "events_at_or_above": 16401657,
+          "fraction_at_or_above": 0.999641810890046,
+          "threshold_GeV": 1.5
+        },
+        {
+          "events_at_or_above": 15874376,
+          "fraction_at_or_above": 0.967505293604755,
+          "threshold_GeV": 2.0
+        },
+        {
+          "events_at_or_above": 13269786,
+          "fraction_at_or_above": 0.8087617554228441,
+          "threshold_GeV": 2.5
+        },
+        {
+          "events_at_or_above": 9867383,
+          "fraction_at_or_above": 0.6013934208516648,
+          "threshold_GeV": 3.0
+        },
+        {
+          "events_at_or_above": 6773809,
+          "fraction_at_or_above": 0.41284747604362726,
+          "threshold_GeV": 3.5
+        },
+        {
+          "events_at_or_above": 4913404,
+          "fraction_at_or_above": 0.2994602357673006,
+          "threshold_GeV": 4.0
+        },
+        {
+          "events_at_or_above": 3351314,
+          "fraction_at_or_above": 0.20425458207187017,
+          "threshold_GeV": 4.5
+        },
+        {
+          "events_at_or_above": 2484545,
+          "fraction_at_or_above": 0.1514270822172302,
+          "threshold_GeV": 5.0
+        },
+        {
+          "events_at_or_above": 1882228,
+          "fraction_at_or_above": 0.11471729999157704,
+          "threshold_GeV": 5.5
+        },
+        {
+          "events_at_or_above": 1387462,
+          "fraction_at_or_above": 0.08456249427854301,
+          "threshold_GeV": 6.0
+        },
+        {
+          "events_at_or_above": 1025893,
+          "fraction_at_or_above": 0.06252572751030105,
+          "threshold_GeV": 6.5
+        },
+        {
+          "events_at_or_above": 761128,
+          "fraction_at_or_above": 0.04638893327906558,
+          "threshold_GeV": 7.0
+        },
+        {
+          "events_at_or_above": 553032,
+          "fraction_at_or_above": 0.03370597921662085,
+          "threshold_GeV": 7.5
+        },
+        {
+          "events_at_or_above": 401527,
+          "fraction_at_or_above": 0.024472111409307457,
+          "threshold_GeV": 8.0
+        },
+        {
+          "events_at_or_above": 292021,
+          "fraction_at_or_above": 0.01779798231714772,
+          "threshold_GeV": 8.5
+        },
+        {
+          "events_at_or_above": 211572,
+          "fraction_at_or_above": 0.012894807958344015,
+          "threshold_GeV": 9.0
+        },
+        {
+          "events_at_or_above": 153744,
+          "fraction_at_or_above": 0.00937032950838316,
+          "threshold_GeV": 9.5
+        },
+        {
+          "events_at_or_above": 110488,
+          "fraction_at_or_above": 0.006733979646179615,
+          "threshold_GeV": 10.0
+        },
+        {
+          "events_at_or_above": 81777,
+          "fraction_at_or_above": 0.004984112786235884,
+          "threshold_GeV": 10.5
+        },
+        {
+          "events_at_or_above": 60258,
+          "fraction_at_or_above": 0.0036725811447350953,
+          "threshold_GeV": 11.0
+        },
+        {
+          "events_at_or_above": 44619,
+          "fraction_at_or_above": 0.002719421456021362,
+          "threshold_GeV": 11.5
+        },
+        {
+          "events_at_or_above": 33640,
+          "fraction_at_or_above": 0.0020502776346524713,
+          "threshold_GeV": 12.0
+        },
+        {
+          "events_at_or_above": 25474,
+          "fraction_at_or_above": 0.001552579443077796,
+          "threshold_GeV": 12.5
+        },
+        {
+          "events_at_or_above": 19657,
+          "fraction_at_or_above": 0.001198047189784888,
+          "threshold_GeV": 13.0
+        },
+        {
+          "events_at_or_above": 15215,
+          "fraction_at_or_above": 0.000927317901642014,
+          "threshold_GeV": 13.5
+        },
+        {
+          "events_at_or_above": 12159,
+          "fraction_at_or_above": 0.0007410620023703745,
+          "threshold_GeV": 14.0
+        },
+        {
+          "events_at_or_above": 9616,
+          "fraction_at_or_above": 0.000586072227551075,
+          "threshold_GeV": 14.5
+        },
+        {
+          "events_at_or_above": 7977,
+          "fraction_at_or_above": 0.00048617909309223433,
+          "threshold_GeV": 15.0
+        },
+        {
+          "events_at_or_above": 6505,
+          "fraction_at_or_above": 0.0003964642096734342,
+          "threshold_GeV": 15.5
+        },
+        {
+          "events_at_or_above": 5452,
+          "fraction_at_or_above": 0.0003322863752712626,
+          "threshold_GeV": 16.0
+        },
+        {
+          "events_at_or_above": 4656,
+          "fraction_at_or_above": 0.0002837720769007701,
+          "threshold_GeV": 16.5
+        },
+        {
+          "events_at_or_above": 3999,
+          "fraction_at_or_above": 0.00024372949646180833,
+          "threshold_GeV": 17.0
+        },
+        {
+          "events_at_or_above": 3445,
+          "fraction_at_or_above": 0.00020996451995772185,
+          "threshold_GeV": 17.5
+        },
+        {
+          "events_at_or_above": 3053,
+          "fraction_at_or_above": 0.00018607305643858485,
+          "threshold_GeV": 18.0
+        },
+        {
+          "events_at_or_above": 2715,
+          "fraction_at_or_above": 0.000165472763914431,
+          "threshold_GeV": 18.5
+        },
+        {
+          "events_at_or_above": 2400,
+          "fraction_at_or_above": 0.00014627426644369594,
+          "threshold_GeV": 19.0
+        },
+        {
+          "events_at_or_above": 2170,
+          "fraction_at_or_above": 0.0001322563159095084,
+          "threshold_GeV": 19.5
+        },
+        {
+          "events_at_or_above": 1968,
+          "fraction_at_or_above": 0.00011994489848383066,
+          "threshold_GeV": 20.0
+        },
+        {
+          "events_at_or_above": 1788,
+          "fraction_at_or_above": 0.00010897432850055346,
+          "threshold_GeV": 20.5
+        },
+        {
+          "events_at_or_above": 1663,
+          "fraction_at_or_above": 0.00010135587712327764,
+          "threshold_GeV": 21.0
+        },
+        {
+          "events_at_or_above": 1558,
+          "fraction_at_or_above": 9.495637796636595e-05,
+          "threshold_GeV": 21.5
+        },
+        {
+          "events_at_or_above": 1442,
+          "fraction_at_or_above": 8.788645508825397e-05,
+          "threshold_GeV": 22.0
+        },
+        {
+          "events_at_or_above": 1343,
+          "fraction_at_or_above": 8.18526415974515e-05,
+          "threshold_GeV": 22.5
+        },
+        {
+          "events_at_or_above": 1264,
+          "fraction_at_or_above": 7.703778032701318e-05,
+          "threshold_GeV": 23.0
+        },
+        {
+          "events_at_or_above": 1198,
+          "fraction_at_or_above": 7.301523799981155e-05,
+          "threshold_GeV": 23.5
+        },
+        {
+          "events_at_or_above": 1131,
+          "fraction_at_or_above": 6.893174806159171e-05,
+          "threshold_GeV": 24.0
+        },
+        {
+          "events_at_or_above": 1070,
+          "fraction_at_or_above": 6.52139437894811e-05,
+          "threshold_GeV": 24.5
+        },
+        {
+          "events_at_or_above": 1030,
+          "fraction_at_or_above": 6.277603934875284e-05,
+          "threshold_GeV": 25.0
+        },
+        {
+          "events_at_or_above": 983,
+          "fraction_at_or_above": 5.991150163089712e-05,
+          "threshold_GeV": 25.5
+        },
+        {
+          "events_at_or_above": 936,
+          "fraction_at_or_above": 5.704696391304141e-05,
+          "threshold_GeV": 26.0
+        },
+        {
+          "events_at_or_above": 890,
+          "fraction_at_or_above": 5.424337380620391e-05,
+          "threshold_GeV": 26.5
+        },
+        {
+          "events_at_or_above": 853,
+          "fraction_at_or_above": 5.198831219853026e-05,
+          "threshold_GeV": 27.0
+        },
+        {
+          "events_at_or_above": 829,
+          "fraction_at_or_above": 5.05255695340933e-05,
+          "threshold_GeV": 27.5
+        },
+        {
+          "events_at_or_above": 793,
+          "fraction_at_or_above": 4.8331455537437865e-05,
+          "threshold_GeV": 28.0
+        },
+        {
+          "events_at_or_above": 767,
+          "fraction_at_or_above": 4.674681765096449e-05,
+          "threshold_GeV": 28.5
+        },
+        {
+          "events_at_or_above": 745,
+          "fraction_at_or_above": 4.540597020856394e-05,
+          "threshold_GeV": 29.0
+        },
+        {
+          "events_at_or_above": 716,
+          "fraction_at_or_above": 4.363848948903595e-05,
+          "threshold_GeV": 29.5
+        },
+        {
+          "events_at_or_above": 693,
+          "fraction_at_or_above": 4.22366944356172e-05,
+          "threshold_GeV": 30.0
+        },
+        {
+          "events_at_or_above": 678,
+          "fraction_at_or_above": 4.13224802703441e-05,
+          "threshold_GeV": 30.5
+        },
+        {
+          "events_at_or_above": 658,
+          "fraction_at_or_above": 4.010352804997997e-05,
+          "threshold_GeV": 31.0
+        },
+        {
+          "events_at_or_above": 637,
+          "fraction_at_or_above": 3.882362821859763e-05,
+          "threshold_GeV": 31.5
+        },
+        {
+          "events_at_or_above": 614,
+          "fraction_at_or_above": 3.742183316517888e-05,
+          "threshold_GeV": 32.0
+        },
+        {
+          "events_at_or_above": 588,
+          "fraction_at_or_above": 3.58371952787055e-05,
+          "threshold_GeV": 32.5
+        },
+        {
+          "events_at_or_above": 557,
+          "fraction_at_or_above": 3.3947819337141094e-05,
+          "threshold_GeV": 33.0
+        },
+        {
+          "events_at_or_above": 536,
+          "fraction_at_or_above": 3.2667919505758756e-05,
+          "threshold_GeV": 33.5
+        },
+        {
+          "events_at_or_above": 517,
+          "fraction_at_or_above": 3.150991489641283e-05,
+          "threshold_GeV": 34.0
+        },
+        {
+          "events_at_or_above": 501,
+          "fraction_at_or_above": 3.0534753120121526e-05,
+          "threshold_GeV": 34.5
+        },
+        {
+          "events_at_or_above": 485,
+          "fraction_at_or_above": 2.955959134383022e-05,
+          "threshold_GeV": 35.0
+        },
+        {
+          "events_at_or_above": 474,
+          "fraction_at_or_above": 2.8889167622629946e-05,
+          "threshold_GeV": 35.5
+        },
+        {
+          "events_at_or_above": 465,
+          "fraction_at_or_above": 2.8340639123466085e-05,
+          "threshold_GeV": 36.0
+        },
+        {
+          "events_at_or_above": 446,
+          "fraction_at_or_above": 2.718263451412016e-05,
+          "threshold_GeV": 36.5
+        },
+        {
+          "events_at_or_above": 437,
+          "fraction_at_or_above": 2.66341060149563e-05,
+          "threshold_GeV": 37.0
+        },
+        {
+          "events_at_or_above": 422,
+          "fraction_at_or_above": 2.57198918496832e-05,
+          "threshold_GeV": 37.5
+        },
+        {
+          "events_at_or_above": 408,
+          "fraction_at_or_above": 2.486662529542831e-05,
+          "threshold_GeV": 38.0
+        },
+        {
+          "events_at_or_above": 399,
+          "fraction_at_or_above": 2.4318096796264448e-05,
+          "threshold_GeV": 38.5
+        },
+        {
+          "events_at_or_above": 383,
+          "fraction_at_or_above": 2.334293501997314e-05,
+          "threshold_GeV": 39.0
+        },
+        {
+          "events_at_or_above": 372,
+          "fraction_at_or_above": 2.2672511298772868e-05,
+          "threshold_GeV": 39.5
+        }
+      ],
+      "draw_return": 16407534,
+      "entries_in_plot_range": 16407174,
+      "exact_above_threshold": 184679,
+      "exact_threshold_GeV": 9.2,
+      "maximum": 704.5928955078125,
+      "mean_in_plot_range": 3.693670379522807,
+      "minimum": 0.0,
+      "overflow": 360,
+      "rms_in_plot_range": 1.5870017311642997,
+      "underflow": 0
+    }
+  },
+  "ok": true,
+  "sample": {
+    "key": "emptybx",
+    "label": "HIEmptyBX PromptReco-v2 control skim",
+    "root_url": "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_HiForest_260218_HIEmptyBX_HIRun2023A_PromptReco_v2.root"
+  },
+  "tree_name": "Tree"
+}

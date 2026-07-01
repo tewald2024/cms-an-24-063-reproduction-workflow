@@ -1,0 +1,40 @@
+# Generated analysis/data products
+*.root
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.log
+*.jsonl
+*.tgz
+*.zip
+*.h5
+*.npy
+*.npz
+
+# Python/build artifacts
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+venv/
+vendor/
+tmp/
+build/
+
+# Compiled libraries
+*.so
+*.dylib
+*.a
+
+# Credentials and local auth material
+*.pem
+*.key
+*.crt
+*.p12
+*.kubeconfig
+.env
+
+# OS/editor noise
+.DS_Store

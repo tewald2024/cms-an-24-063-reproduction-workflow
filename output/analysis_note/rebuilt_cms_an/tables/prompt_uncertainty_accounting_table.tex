@@ -1,0 +1,36 @@
+\begingroup
+\fontsize{5.4}{6.4}\selectfont
+\setlength{\tabcolsep}{0.8pt}
+\renewcommand{\arraystretch}{0.98}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\centering\arraybackslash}p{0.052\linewidth}>{\centering\arraybackslash}p{0.062\linewidth}>{\centering\arraybackslash}p{0.078\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\centering\arraybackslash}p{0.155\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}@{}}
+\caption{Full prompt-fraction uncertainty accounting table.  All relative-uncertainty columns are in percent.  The prompt-envelope cross-section interval is computed with the same denominator as the nominal result and with \(f_{\mathrm{prompt}}\) set to the lower and upper profile-envelope endpoints.}\label{tab:prompt-uncertainty-accounting-full}\\
+\toprule
+Bin & Stat. & \shortstack{Printed\\syst.} & \shortstack{AN syst.\\no Prompt} & \shortstack{DLS3D\\profile} & \shortstack{Profile xsec interval\\nb/GeV} & \shortstack{Profile\\total} & Policy \\
+\midrule
+\endfirsthead
+\caption[]{Full prompt-fraction uncertainty accounting table, continued.}\\
+\toprule
+Bin & Stat. & \shortstack{Printed\\syst.} & \shortstack{AN syst.\\no Prompt} & \shortstack{DLS3D\\profile} & \shortstack{Profile xsec interval\\nb/GeV} & \shortstack{Profile\\total} & Policy \\
+\midrule
+\endhead
+\xngamman{}, 2--5, [-1,1] & 7.277 & 36.32 & 35.974 & \({}_{-100}^{+0}\) & \([0, 1.269\times 10^{6}]\) & \({}_{-106.523}^{+36.702}\) & unity/full-profile \\
+\xngamman{}, 5--8, [-2,-1] & 5.795 & 43.99 & 43.705 & \({}_{-100}^{+2.776}\) & \([0, 4.044\times 10^{6}]\) & \({}_{-109.287}^{+44.175}\) & \(\pt\)-merged envelope \\
+\xngamman{}, 5--8, [-1,0] & 3.531 & 28.967 & 28.532 & \({}_{-2.776}^{+26.183}\) & \([8.339\times 10^{6}, 1.082\times 10^{7}]\) & \({}_{-28.883}^{+38.885}\) & \(\pt\)-merged envelope \\
+\xngamman{}, 5--8, [0,1] & 4.303 & 28.81 & 28.373 & \({}_{-2.776}^{+26.183}\) & \([5.172\times 10^{6}, 6.712\times 10^{6}]\) & \({}_{-28.832}^{+38.847}\) & \(\pt\)-merged envelope \\
+\xngamman{}, 5--8, [1,2] & 10.33 & 55.625 & 55.4 & \({}_{-100}^{+540.845}\) & \([0, 2.66\times 10^{5}]\) & \({}_{-114.786}^{+543.773}\) & boundary-caution direct \\
+\xngamman{}, 8--12, [-2,-1] & 6.183 & 46.725 & 46.457 & \({}_{-2.021}^{+3.627}\) & \([2.474\times 10^{6}, 2.617\times 10^{6}]\) & \({}_{-46.91}^{+47.007}\) & \(\pt\)-merged envelope \\
+\xngamman{}, 8--12, [-1,0] & 4.177 & 26.214 & 25.733 & \({}_{-4.409}^{+4.252}\) & \([3.231\times 10^{6}, 3.524\times 10^{6}]\) & \({}_{-26.44}^{+26.414}\) & direct fit \\
+\xngamman{}, 8--12, [0,1] & 5.442 & 26.909 & 26.44 & \({}_{-4.995}^{+4.028}\) & \([1.74\times 10^{6}, 1.906\times 10^{6}]\) & \({}_{-27.453}^{+27.293}\) & direct fit \\
+\xngamman{}, 8--12, [1,2] & 16.286 & 30.707 & 30.297 & \({}_{-13.586}^{+9.738}\) & \([2.492\times 10^{5}, 3.164\times 10^{5}]\) & \({}_{-36.983}^{+35.749}\) & direct fit \\
+\ngammagamma{}, 2--5, [-1,1] & 7.32 & 36.301 & 35.955 & \({}_{-100}^{+123.704}\) & \([0, 3.839\times 10^{5}]\) & \({}_{-106.519}^{+129.031}\) & boundary-caution direct \\
+\ngammagamma{}, 5--8, [-2,-1] & 10.508 & 43.661 & 43.373 & \({}_{-100}^{+2.776}\) & \([0, 8.862\times 10^{5}]\) & \({}_{-109.507}^{+44.715}\) & \(\pt\)-merged envelope \\
+\ngammagamma{}, 5--8, [-1,0] & 4.373 & 28.278 & 27.832 & \({}_{-3.797}^{+3.112}\) & \([6.039\times 10^{6}, 6.473\times 10^{6}]\) & \({}_{-28.428}^{+28.345}\) & direct fit \\
+\ngammagamma{}, 5--8, [0,1] & 3.384 & 29.142 & 28.71 & \({}_{-3.454}^{+1.574}\) & \([1.096\times 10^{7}, 1.153\times 10^{7}]\) & \({}_{-29.114}^{+28.951}\) & boundary-caution direct \\
+\ngammagamma{}, 5--8, [1,2] & 5.728 & 38.103 & 37.773 & \({}_{-100}^{+2.776}\) & \([0, 4.07\times 10^{6}]\) & \({}_{-107.05}^{+38.306}\) & \(\pt\)-merged envelope \\
+\ngammagamma{}, 8--12, [-2,-1] & 17.061 & 60.401 & 60.193 & \({}_{-6.632}^{+3.627}\) & \([2.665\times 10^{5}, 2.958\times 10^{5}]\) & \({}_{-62.915}^{+62.67}\) & \(\pt\)-merged envelope \\
+\ngammagamma{}, 8--12, [-1,0] & 5.85 & 28.219 & 27.772 & \({}_{-6.081}^{+5.5}\) & \([1.535\times 10^{6}, 1.724\times 10^{6}]\) & \({}_{-29.026}^{+28.91}\) & direct fit \\
+\ngammagamma{}, 8--12, [0,1] & 4.035 & 26.367 & 25.889 & \({}_{-4.115}^{+3.902}\) & \([3.368\times 10^{6}, 3.649\times 10^{6}]\) & \({}_{-26.523}^{+26.49}\) & direct fit \\
+\ngammagamma{}, 8--12, [1,2] & 6.342 & 41.282 & 40.978 & \({}_{-6.741}^{+6.389}\) & \([1.96\times 10^{6}, 2.236\times 10^{6}]\) & \({}_{-42.011}^{+41.956}\) & direct fit \\
+\bottomrule
+\end{longtable}
+\endgroup

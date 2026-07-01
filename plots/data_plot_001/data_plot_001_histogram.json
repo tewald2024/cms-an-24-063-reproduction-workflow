@@ -1,0 +1,568 @@
+{
+  "applied_cuts": [
+    "1.70 <= Dmass <= 2.00 GeV",
+    "2 <= Dpt < 12 GeV",
+    "|Dy| < 2"
+  ],
+  "binning": {
+    "high": 2.0,
+    "low": 1.7,
+    "nbins": 60,
+    "width": 0.005
+  },
+  "branches": [
+    {
+      "class": "",
+      "name": "Run",
+      "title": "Run/I"
+    },
+    {
+      "class": "",
+      "name": "Event",
+      "title": "Event/L"
+    },
+    {
+      "class": "",
+      "name": "Lumi",
+      "title": "Lumi/I"
+    },
+    {
+      "class": "",
+      "name": "ProcessID",
+      "title": "ProcessID/I"
+    },
+    {
+      "class": "",
+      "name": "clusComp_nPixHits",
+      "title": "clusComp_nPixHits/I"
+    },
+    {
+      "class": "",
+      "name": "clusComp_quality",
+      "title": "clusComp_quality/D"
+    },
+    {
+      "class": "",
+      "name": "VX",
+      "title": "VX/F"
+    },
+    {
+      "class": "",
+      "name": "VY",
+      "title": "VY/F"
+    },
+    {
+      "class": "",
+      "name": "VZ",
+      "title": "VZ/F"
+    },
+    {
+      "class": "",
+      "name": "nVtx",
+      "title": "nVtx/I"
+    },
+    {
+      "class": "",
+      "name": "isL1ZDCOr",
+      "title": "isL1ZDCOr/O"
+    },
+    {
+      "class": "",
+      "name": "isL1ZDCXORJet8",
+      "title": "isL1ZDCXORJet8/O"
+    },
+    {
+      "class": "",
+      "name": "isL1ZDCXORJet12",
+      "title": "isL1ZDCXORJet12/O"
+    },
+    {
+      "class": "",
+      "name": "isL1ZDCXORJet16",
+      "title": "isL1ZDCXORJet16/O"
+    },
+    {
+      "class": "",
+      "name": "isZeroBias",
+      "title": "isZeroBias/O"
+    },
+    {
+      "class": "",
+      "name": "selectedBkgFilter",
+      "title": "selectedBkgFilter/O"
+    },
+    {
+      "class": "",
+      "name": "selectedVtxFilter",
+      "title": "selectedVtxFilter/O"
+    },
+    {
+      "class": "",
+      "name": "ClusterCompatibilityFilter",
+      "title": "ClusterCompatibilityFilter/O"
+    },
+    {
+      "class": "",
+      "name": "cscTightHalo2015Filter",
+      "title": "cscTightHalo2015Filter/O"
+    },
+    {
+      "class": "",
+      "name": "ZDCgammaN",
+      "title": "ZDCgammaN/O"
+    },
+    {
+      "class": "",
+      "name": "ZDCNgamma",
+      "title": "ZDCNgamma/O"
+    },
+    {
+      "class": "",
+      "name": "gapgammaN",
+      "title": "gapgammaN/O"
+    },
+    {
+      "class": "",
+      "name": "gapNgamma",
+      "title": "gapNgamma/O"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "gammaN",
+      "title": "gammaN"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "Ngamma",
+      "title": "Ngamma"
+    },
+    {
+      "class": "",
+      "name": "ZDCsumPlus",
+      "title": "ZDCsumPlus/F"
+    },
+    {
+      "class": "",
+      "name": "ZDCsumMinus",
+      "title": "ZDCsumMinus/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxPlus",
+      "title": "HFEMaxPlus/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxPlus_forest",
+      "title": "HFEMaxPlus_forest/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxPlus_eta5",
+      "title": "HFEMaxPlus_eta5/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxPlus_pt0p1",
+      "title": "HFEMaxPlus_pt0p1/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxMinus",
+      "title": "HFEMaxMinus/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxMinus_forest",
+      "title": "HFEMaxMinus_forest/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxMinus_eta5",
+      "title": "HFEMaxMinus_eta5/F"
+    },
+    {
+      "class": "",
+      "name": "HFEMaxMinus_pt0p1",
+      "title": "HFEMaxMinus_pt0p1/F"
+    },
+    {
+      "class": "",
+      "name": "nTrackInAcceptanceHP",
+      "title": "nTrackInAcceptanceHP/I"
+    },
+    {
+      "class": "",
+      "name": "Dsize",
+      "title": "Dsize/I"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dpt",
+      "title": "Dpt"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dy",
+      "title": "Dy"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dmass",
+      "title": "Dmass"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1Pt",
+      "title": "Dtrk1Pt"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1PtErr",
+      "title": "Dtrk1PtErr"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1Eta",
+      "title": "Dtrk1Eta"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1MassHypo",
+      "title": "Dtrk1MassHypo"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1PixelHit",
+      "title": "Dtrk1PixelHit"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1StripHit",
+      "title": "Dtrk1StripHit"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk1P",
+      "title": "Dtrk1P"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2Pt",
+      "title": "Dtrk2Pt"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2PtErr",
+      "title": "Dtrk2PtErr"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2Eta",
+      "title": "Dtrk2Eta"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2MassHypo",
+      "title": "Dtrk2MassHypo"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2PixelHit",
+      "title": "Dtrk2PixelHit"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2StripHit",
+      "title": "Dtrk2StripHit"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dtrk2P",
+      "title": "Dtrk2P"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dchi2cl",
+      "title": "Dchi2cl"
+    },
+    {
+      "class": "vector<float>",
+      "name": "DsvpvDistance",
+      "title": "DsvpvDistance"
+    },
+    {
+      "class": "vector<float>",
+      "name": "DsvpvDisErr",
+      "title": "DsvpvDisErr"
+    },
+    {
+      "class": "vector<float>",
+      "name": "DsvpvDistance_2D",
+      "title": "DsvpvDistance_2D"
+    },
+    {
+      "class": "vector<float>",
+      "name": "DsvpvDisErr_2D",
+      "title": "DsvpvDisErr_2D"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dip3D",
+      "title": "Dip3D"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dip3derr",
+      "title": "Dip3derr"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Dalpha",
+      "title": "Dalpha"
+    },
+    {
+      "class": "vector<float>",
+      "name": "Ddtheta",
+      "title": "Ddtheta"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23PAS",
+      "title": "DpassCut23PAS"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23LowPt",
+      "title": "DpassCut23LowPt"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23PASSystDsvpvSig",
+      "title": "DpassCut23PASSystDsvpvSig"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23PASSystDtrkPt",
+      "title": "DpassCut23PASSystDtrkPt"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23PASSystDalpha",
+      "title": "DpassCut23PASSystDalpha"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCut23PASSystDchi2cl",
+      "title": "DpassCut23PASSystDchi2cl"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutNominal",
+      "title": "DpassCutNominal"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutLoose",
+      "title": "DpassCutLoose"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDsvpvSig",
+      "title": "DpassCutSystDsvpvSig"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDtrkPt",
+      "title": "DpassCutSystDtrkPt"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDalpha",
+      "title": "DpassCutSystDalpha"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDalphaDdtheta",
+      "title": "DpassCutSystDalphaDdtheta"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDdtheta",
+      "title": "DpassCutSystDdtheta"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DpassCutSystDchi2cl",
+      "title": "DpassCutSystDchi2cl"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DisSignalCalc",
+      "title": "DisSignalCalc"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DisSignalCalcPrompt",
+      "title": "DisSignalCalcPrompt"
+    },
+    {
+      "class": "vector<bool>",
+      "name": "DisSignalCalcFeeddown",
+      "title": "DisSignalCalcFeeddown"
+    }
+  ],
+  "branches_used": {
+    "eta_available": null,
+    "mass": "Dmass",
+    "pt": "Dpt",
+    "y": "Dy"
+  },
+  "counts": [
+    1278.0,
+    1223.0,
+    1239.0,
+    1248.0,
+    1288.0,
+    1245.0,
+    1201.0,
+    1219.0,
+    1169.0,
+    1221.0,
+    1140.0,
+    1152.0,
+    1176.0,
+    1174.0,
+    1121.0,
+    1081.0,
+    1145.0,
+    1228.0,
+    1149.0,
+    1073.0,
+    1130.0,
+    1092.0,
+    1089.0,
+    1075.0,
+    1110.0,
+    1087.0,
+    1116.0,
+    1114.0,
+    1229.0,
+    1197.0,
+    1268.0,
+    1283.0,
+    1407.0,
+    1343.0,
+    1258.0,
+    1188.0,
+    1127.0,
+    1096.0,
+    1093.0,
+    1025.0,
+    993.0,
+    1014.0,
+    911.0,
+    963.0,
+    984.0,
+    942.0,
+    957.0,
+    934.0,
+    900.0,
+    906.0,
+    940.0,
+    912.0,
+    944.0,
+    927.0,
+    852.0,
+    868.0,
+    886.0,
+    867.0,
+    817.0,
+    883.0
+  ],
+  "draw_expression": "Dmass>>h_data_plot_001_mass",
+  "draw_return": 65497,
+  "entries": 54386911,
+  "errors": [
+    35.749125863438955,
+    34.97141690009142,
+    35.199431813596085,
+    35.32704346531139,
+    35.888716889852724,
+    35.2845575287547,
+    34.655446902326915,
+    34.91418050019218,
+    34.19064199455752,
+    34.942810419312295,
+    33.76388603226827,
+    33.94112549695428,
+    34.292856398964496,
+    34.26368339802363,
+    33.481338085566414,
+    32.87856444554719,
+    33.83784863137726,
+    35.04283093587046,
+    33.896902513356586,
+    32.7566787083184,
+    33.61547262794322,
+    33.04542328371661,
+    33.0,
+    32.78719262151,
+    33.31666249791537,
+    32.96968304366907,
+    33.406586176980134,
+    33.37663853655727,
+    35.05709628591621,
+    34.597687784012386,
+    35.608987629529715,
+    35.81898937714463,
+    37.5099986670221,
+    36.64696440361739,
+    35.4682957019364,
+    34.46737587922817,
+    33.57082066318904,
+    33.1058907144937,
+    33.06055050963308,
+    32.01562118716424,
+    31.51190251317746,
+    31.843366656181317,
+    30.18277654557314,
+    31.0322412983658,
+    31.368774282716245,
+    30.692018506445613,
+    30.93541659651604,
+    30.56141357987225,
+    30.0,
+    30.099833886584822,
+    30.659419433511783,
+    30.199337741083,
+    30.72458299147443,
+    30.44667469527666,
+    29.189039038652847,
+    29.46183972531247,
+    29.765752132274432,
+    29.444863728670914,
+    28.583211855912904,
+    29.715315916207253
+  ],
+  "input_kind": "preferred merged/reduced skim",
+  "max_dsize": 86,
+  "ok": true,
+  "path": "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_2023PbPbUPC_Jan2024ReReco_20260212Forest_HIForward_Drej-pasor_Trig-4_isL1ZDCOr_microt.root",
+  "selected_candidates": 65497,
+  "selection": "(Dmass >= 1.7) && (Dmass <= 2) && (Dpt >= 2.0) && (Dpt < 12.0) && (abs(Dy) < 2.0)",
+  "total_candidates_read": 332828,
+  "tree_name": "Tree",
+  "trees": [
+    {
+      "entries": 54386911,
+      "name": "Tree",
+      "title": "Tree for UPC Dzero analysis (V8)"
+    },
+    {
+      "entries": 54370070,
+      "name": "Tree",
+      "title": "Tree for UPC Dzero analysis (V8)"
+    }
+  ]
+}

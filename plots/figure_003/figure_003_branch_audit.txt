@@ -1,0 +1,60 @@
+Figure 003 branch audit
+Date: 2026-06-15
+
+Purpose:
+Check whether the available 2023 UPC D0 skims contain the inputs needed to reproduce the original Figure 003 style plot:
+efficiency of the ZDC plus/minus 1n monitoring trigger bits versus the online ZDC energy-sum count.
+
+Required Figure 003-like inputs:
+- Run 375002 monitoring-seed event sample, or an equivalent L1 monitoring sample.
+- Online ZDC energy sum in firmware/LUT count units for ZDC plus and ZDC minus.
+- ZDC plus monitoring trigger bit corresponding to the original bit 448.
+- ZDC minus monitoring trigger bit corresponding to the original bit 450.
+
+Candidate checked:
+root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_2023PbPbUPC_Jan2024ReReco_20260212Forest_HIForward_Drej-pasor_Trig-4_isL1ZDCOr_microt.root
+
+Relevant branches found:
+isL1ZDCOr  isL1ZDCOr/O
+isL1ZDCXORJet8  isL1ZDCXORJet8/O
+isL1ZDCXORJet12  isL1ZDCXORJet12/O
+isL1ZDCXORJet16  isL1ZDCXORJet16/O
+ZDCgammaN  ZDCgammaN/O
+ZDCNgamma  ZDCNgamma/O
+ZDCsumPlus  ZDCsumPlus/F
+ZDCsumMinus  ZDCsumMinus/F
+
+Candidate checked:
+root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_HiForest_260218_HIPhysicsRawPrime0-5_HIRun2023A_ZB_374970.root
+
+Relevant branches found:
+isL1ZDCOr  isL1ZDCOr/O
+isL1ZDCOr_Min400_Max10000  isL1ZDCOr_Min400_Max10000/O
+isL1ZDCOr_Max400_Pixel  isL1ZDCOr_Max400_Pixel/O
+isL1ZDCOr_Max10000  isL1ZDCOr_Max10000/O
+isL1ZDCXORJet8  isL1ZDCXORJet8/O
+isL1ZDCXORJet12  isL1ZDCXORJet12/O
+isL1ZDCXORJet16  isL1ZDCXORJet16/O
+ZDCgammaN  ZDCgammaN/O
+ZDCNgamma  ZDCNgamma/O
+ZDCsumPlus  ZDCsumPlus/F
+ZDCsumMinus  ZDCsumMinus/F
+
+Candidate checked:
+root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_HiForest_260218_HIEmptyBX_HIRun2023A_PromptReco_v2.root
+
+Relevant branches found:
+isL1ZDCOr  isL1ZDCOr/O
+isL1ZDCOr_Min400_Max10000  isL1ZDCOr_Min400_Max10000/O
+isL1ZDCOr_Max400_Pixel  isL1ZDCOr_Max400_Pixel/O
+isL1ZDCOr_Max10000  isL1ZDCOr_Max10000/O
+isL1ZDCXORJet8  isL1ZDCXORJet8/O
+isL1ZDCXORJet12  isL1ZDCXORJet12/O
+isL1ZDCXORJet16  isL1ZDCXORJet16/O
+ZDCgammaN  ZDCgammaN/O
+ZDCNgamma  ZDCNgamma/O
+ZDCsumPlus  ZDCsumPlus/F
+ZDCsumMinus  ZDCsumMinus/F
+
+Conclusion:
+The checked skims do not expose the online ZDC energy-sum count variables or the plus/minus monitoring trigger bits needed for a faithful Figure 003 regeneration.

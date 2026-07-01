@@ -1,0 +1,21 @@
+\begin{table}[p]
+\centering
+\caption{Major changes relative to the June 7 source AN.  Central-value changes occur only where listed; final theory interpretation is outside the present measurement scope and the theory row is diagnostic only.}
+\label{tab:source-an-delta}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.105\linewidth}>{\raggedright\arraybackslash}p{0.165\linewidth}>{\raggedright\arraybackslash}p{0.175\linewidth}>{\raggedright\arraybackslash}p{0.145\linewidth}>{\raggedright\arraybackslash}p{0.190\linewidth}>{\raggedright\arraybackslash}p{0.150\linewidth}@{}}
+\toprule
+Area & Source AN treatment & Rebuilt treatment & Reason for change & Central-value impact & Validation \\
+\midrule
+Dataset certification & Golden JSON coverage, 93 runs / 35508 LS. & Good-ZDC Golden JSON, 62 runs / 25748 LS. & ZDC-quality certification matches the single-neutron topology and final skim convention. & Changes certified run/LS coverage; correction rows use low-pT L=0.00780289 inverse nb and high-pT L=1.34 inverse nb. & Downloaded public certification JSONs with SHA-256 provenance; source and Good-ZDC coverage both tabulated. \\
+Trigger / luminosity & Paper-level trigger and luminosity convention. & 18/18 strict rows: 2 low-pT ZDCOR rows and 16 high-pT ZDCXOR+Jet8 rows. & The final bins require separate low-pT and high-pT trigger families with explicit per-bin efficiencies. & High-pT trigger efficiency 0.002199-0.002223; inverse correction 449.895-454.816. & Promotion audit: 18/18 rows; prescale=1 throughout. \\
+Official MC efficiency & MC-efficiency treatment was tied to the original AN validation package. & Twiki 2024 official forced-D0 MC numerator/denominator mapped to 18 final bins. & The Twiki official 2024 MC is the accepted nominal signal-MC source. & 16 bins covered by the existing baseline; 2 bins raised to the closure envelope; max closure shift 36.32\%. & Official-MC sidecar promoted; local pThat0 products retained only as validation. \\
+Prompt fraction & Inclusive-equivalent central numerator with prompt fraction set to 1; prompt/feeddown composition systematic. & Prompt-corrected D0+D0bar central values with DLS3D prompt-fraction inputs. & The reported observable is prompt-corrected; the prompt-fraction-equals-1 convention is kept only as a bridge table. & Prompt-fraction range 0.0355-1; max shift versus prompt fraction 1 is 96.45\%. & 18/18 prompt rows; profile envelope max +540.845\%/-100\% is printed separately from Syst. \\
+Raw yields & Original AN mass-fit package and source-side selected-candidate statistics. & Twiki-primary full-skim constrained-shape RooFit policy in all 18 bins. & The full primary skim restores the candidate statistics needed for stable final-bin mass fits. & 18/18 nominal fits have CovQual3; median model envelope 4.3\%; max 49.529\% in the 0nXn high-pT forward-y edge bin. & 198 variation fits, zero failed/excluded; 17/18 within 1.5x source-AN total stat and 18/18 within 2x. \\
+Systematics & Source AN Tables 10/11 total systematic uncertainties, 26.05-47.95\%. & Accepted AN-total override, with raw-yield, MC, HF, prompt, EMD, and HYDJET sidecars used as validation/guards. & Avoids double-counting component studies on top of the accepted total systematic field. & No central-value change; final assigned systematic fields span 26.214-60.401\%, with max guard lift 25.831 points. & 18/18 rows promoted; component quadrature closes within 0.007676 percentage points. \\
+Theory & FONLL with EPPS21 and CT18, plus CGC interpretation comparison. & Outside present measurement scope: historical/digitized diagnostic slots only. & Fresh theory generation is reserved for a separate interpretation package. & No correction, no central-value change, and no final theory-agreement claim. & 18/18 digitized reference slots retained in Appendix J; a final interpretation package would require regenerated tables. \\
+\bottomrule
+\end{tabular}
+\end{table}

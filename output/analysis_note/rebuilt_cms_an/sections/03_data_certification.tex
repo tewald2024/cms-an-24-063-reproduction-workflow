@@ -1,0 +1,26 @@
+\section{Data Samples and Certification}
+\label{sec:data-certification}
+
+The selected data correspond to the 2023 PbPb UPC running period.  The final certification choice is the Good-ZDC Golden JSON, which defines the run and lumisection boundary for the measurement.  This selection covers runs 374804--375746, with 62 certified runs and 25748 certified lumisections.  The broader Golden JSON covers 93 certified runs and 35508 certified lumisections and is retained only as a reference coverage check; it is not the result JSON.
+
+The reconstruction context follows the original AN convention: the data are Fall 2023 PbPb UPC events reconstructed in the CMSSW\_13\_2\_4 context and forested with CMSSW\_13\_2\_6\_patch2, with global-tag convention \texttt{132X\_dataRun3\_Prompt\_v3}.  The final data source for the raw-yield and prompt-fraction fits is the Twiki-primary HiForward/HIPhysicsRawPrime UPC forest family represented by the Vanderbilt primary skim.  This skim supplies the analysis-ready \(\Dzero\), topology, and event-selection branches used by the final fits.  Vanderbilt canonical HIForward streams and reforesting products are retained as validation samples, not as alternate result samples.
+
+The certified run and lumisection selection is treated as the normalization boundary of the measurement.  Runs outside the Good-ZDC selection are not used to recover additional statistics, and validation products derived from broader streams are used only to check branch content, trigger logic, event-selection stability, or original-AN figure coverage.  This keeps the luminosity convention, ZDC certification, raw-yield sample, and prompt-fraction sample aligned.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.86\linewidth]{figure_02_run_certification_coverage.pdf}
+\caption{Certification JSON coverage.  The Good-ZDC selection defines the run window used by the result.}
+\label{fig:run-certification}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Certification JSON summary used to anchor the final data sample.}
+\input{tables/certification_table.tex}
+\label{tab:certification}
+\end{table}
+
+The certification JSON is a run/LS selection input, not by itself a luminosity or prescale audit.  The luminosity, prescale, and trigger-efficiency fields are assigned separately in the correction-input table and are applied per final bin in Eq.~\ref{eq:xsec}.  This prevents the low-\(\pt\) and high-\(\pt\) trigger conventions from being hidden as a late global scale factor.
+
+The normalization convention has two trigger/luminosity families.  The \(2<\pt<5~\mathrm{GeV}\) bins use the low-\(\pt\) ZDCOR effective luminosity, \(0.00780289~\mathrm{nb}^{-1}\), with the trigger-efficiency field equal to unity in the correction table.  The \(5<\pt<8~\mathrm{GeV}\) and \(8<\pt<12~\mathrm{GeV}\) bins use the high-\(\pt\) convention with \(L=1.34~\mathrm{nb}^{-1}\) and the leading-track trigger-efficiency map, whose final-bin efficiencies are approximately \(0.00220\).  The \(6.4\%\) luminosity uncertainty is carried as a normalization component in the final input rows, consistent with the original-AN ``about \(6.44\%\)'' convention.  Section~\ref{sec:overview} identifies these fields as nominal inputs, and Section~\ref{sec:trigger-zdc-hf} gives the trigger-path and ZDC/HF definitions associated with them.

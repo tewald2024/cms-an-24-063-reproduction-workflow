@@ -1,0 +1,15 @@
+figure: figure_002
+input:
+  analysis_contract: "master_agent/contracts/analysis_contract.yaml"
+  source_fields:
+    - "mc.resolved_process_id_nominal"
+content:
+  artifact_type: "conceptual schematic"
+  photoproduction_mode: "resolved"
+  resolved_process_id_nominal: 113
+  process_label: "q + g -> q + g"
+  drawing_backend: "ROOT primitives"
+  source_document_raster_used: false
+outputs:
+  png: "plots/figure_002/figure_002_resolved_photoproduction.png"
+  pdf: "plots/figure_002/figure_002_resolved_photoproduction.pdf"

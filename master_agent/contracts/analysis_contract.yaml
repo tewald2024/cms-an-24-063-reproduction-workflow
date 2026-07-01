@@ -1,0 +1,236 @@
+note:
+  id: CMSAN-24-063
+  date: "2026-06-07"
+  archive_hash: bf8e5cc
+  source_pdf: D0_production_in_UPC_PbPb_in_0nXn_events_with_rapidity_gap__AN.pdf
+  extracted_text: D0_analysis_note_extracted.txt
+  title_short: D0 production in UPC PbPb in 0nXn events with rapidity gap
+  source_policy:
+    pdf_role: requirements_reference_only
+    extracted_text_role: inventory_and_originality_check_only
+    copy_pdf_prose_allowed: false
+    final_note_style: fresh_analysis_note_from_regenerated_evidence
+
+deliverables:
+  regenerate_all_plots: true
+  regenerate_all_tables: true
+  regenerate_all_checks: true
+  add_extra_validation_checks: true
+  write_analysis_from_scratch: true
+  require_justification_for_major_choices: true
+  reproduce_existing_2023_measurement: true
+  executable_without_original_pdf: true
+  derive_accepted_skims_from_forests_when_needed: true
+
+scope:
+  collision_system: PbPb UPC
+  sqrt_sNN_TeV: 5.36
+  channel: "D0 -> K pi plus charge conjugates"
+  topologies:
+    - Xn0n
+    - 0nXn
+  photon_direction_labels:
+    gamma_N: Xn0n with HF-plus gap in note convention
+    N_gamma: 0nXn with opposite-side gap in note convention
+  pT_bins_GeV:
+    - [2, 5]
+    - [5, 8]
+    - [8, 12]
+  y_bins:
+    low_pT:
+      - [-1, 1]
+    high_pT:
+      - [-2, -1]
+      - [-1, 0]
+      - [0, 1]
+      - [1, 2]
+
+data:
+  nominal_run_range: [374804, 375746]
+  excluded_reason_before_374804: L1 jet seed threshold was 4.0 GeV before final 2.5 GeV setting
+  excluded_reason_after_375746: ZDC monitoring/offline sums issue and later ZDC triggers unavailable
+  reconstruction_cmssw: CMSSW_13_2_4
+  foresting_cmssw: CMSSW_13_2_6_patch2
+  global_tag: 132X_dataRun3_Prompt_v3
+  golden_json_original: /eos/user/c/cmsdqm/www/CAF/certification/Collisions23HI/Cert_Collisions2023HI_374288_375823_Golden.json
+  golden_json_final_zdc: /eos/user/c/cmsdqm/www/CAF/certification/Collisions23HI/Cert_Collisions2023HI_374288_375823_Good_ZDC_Golden.json
+  final_luminosity_nb_inverse: 1.34
+  final_luminosity_uncertainty_fraction: 0.064
+
+skim_derivation:
+  contract: master_agent/contracts/forest_to_skim_contract.yaml
+  workflow: master_agent/FOREST_TO_SKIM_WORKFLOW.md
+  require_accepted_manifest_before_downstream_use: true
+  accepted_statuses:
+    - accepted_canonical
+    - accepted_limited
+  obsolete_patterns_rejected:
+    - "20260201Forest"
+    - "Trig-2"
+  required_canonical_families:
+    - data_canonical
+    - emptybx_control
+    - zerobias_control
+    - signal_mc_canonical
+    - hydjet_canonical
+
+triggers:
+  low_pT_2_5:
+    hlt_paths:
+      - HLT_HIUPC_ZDC1nOR_SinglePixelTrackLowPt_MaxPixelCluster400_v8
+      - HLT_HIUPC_ZDC1nOR_MinPixelCluster400_MaxPixelCluster10000_v8
+    trigger_correction: none_expected
+    effective_lumi_nb_inverse_note: 0.007802890
+  high_pT_5_12:
+    hlt_paths:
+      - HLT_HIUPC_SingleJet8_ZDC1nXOR_MaxPixelCluster50000_v2
+      - HLT_HIUPC_SingleJet8_ZDC1nAsymXOR_MaxPixelCluster50000_v1
+    trigger_correction: leading_track_pt_eta_map_nominal
+    combined_lumi_nb_inverse_before_final_hfet_scale: 1.230180259
+  online_zdc:
+    one_neutron_threshold_counts: 16
+    one_neutron_threshold_GeV: 800
+    asymmetric_xor_high_veto_counts: 28
+    asymmetric_xor_high_veto_GeV: 1400
+    online_ootpu: TS2_minus_0p4_TS1
+
+offline_event_selection:
+  primary_vertex:
+    min_good_vertices: 1
+    max_abs_vz_cm: 15
+  vertex_count:
+    max_vertices: 3
+    note_warning: extracted text contains an OCR-like nVtx==3 line; efficiency figure labels indicate nVtx<=3
+  met_filters:
+    - cscTightHalo2015Filter
+  zdc_signal:
+    offline_ootpu: TS2_minus_TS1
+    formula: ZDC_signal = HAD_sum + 0.1 * EM_sum
+    zdc_plus_xn_threshold_GeV: 1100
+    zdc_minus_xn_threshold_GeV: 1000
+  rapidity_gap:
+    eta_abs_min: 3.0
+    eta_abs_max: 5.2
+    variable: max_energy_pf_candidate_on_0n_side
+    nominal_HF_plus_threshold_GeV: 9.2
+    nominal_HF_minus_threshold_GeV: 8.6
+    systematic_low_threshold_GeV: 5.5
+    systematic_high_threshold_GeV: 15.0
+  cluster_compatibility_filter:
+    required: true
+    details_required_from_code: true
+
+mc:
+  generator: PYTHIA8
+  decay_tool: EVTGEN_2_0_0_for_forced_D0_to_Kpi_samples
+  process_settings:
+    hard_qcd: HardQCD:all=on
+    photon_parton: PhotonParton:all=on
+    soft_qcd_cross_checks: SoftQCD:all=on_or_SoftQCD:nonDiffractive_as_applicable
+  direct_process_ids:
+    beam_A: [281, 282, 283, 284]
+    beam_B: [271, 272, 273, 274]
+  resolved_process_id_nominal: 113
+  official_D0_filtered:
+    - pthatmin_GeV: 2
+      xsec_pb: 2.02e10
+      filter_efficiency: 4.64e-02
+      events_after_filter_note: 1000000
+    - pthatmin_GeV: 5
+      xsec_pb: 7.927e08
+      filter_efficiency: 1.515e-01
+      events_after_filter_note: 1000000
+    - pthatmin_GeV: 8
+      xsec_pb: 1.303e08
+      filter_efficiency: 2.056e-01
+      events_after_filter_note: 1000000
+  official_large_D0:
+    events_each_note: 100000000
+    beam_direction_samples:
+      - {pthatmin_GeV: 0, photon_from: A, xsec_mb: 1.375e2}
+      - {pthatmin_GeV: 0, photon_from: B, xsec_mb: 1.320e2}
+      - {pthatmin_GeV: 2, photon_from: A, xsec_mb: 2.206e1}
+      - {pthatmin_GeV: 2, photon_from: B, xsec_mb: 2.227e1}
+      - {pthatmin_GeV: 5, photon_from: A, xsec_mb: 7.938e-1}
+      - {pthatmin_GeV: 5, photon_from: B, xsec_mb: 8.094e-1}
+      - {pthatmin_GeV: 8, photon_from: A, xsec_mb: 1.277e-1}
+      - {pthatmin_GeV: 8, photon_from: B, xsec_mb: 1.341e-1}
+
+d0_selection:
+  track_cuts:
+    quality: highpurity
+    abs_eta_lt: 2.4
+    pT_GeV_gt: 1.0
+    pT_error_over_pT_lt: 0.1
+  candidate_mass_window_GeV: 0.2
+  rectangular_cuts:
+    abs_y_0_1:
+      pT_2_5:  {alpha_lt: 0.4,  dls3d_gt: 2.5, sv_prob_gt: 0.1, dtheta_lt: 0.5}
+      pT_5_8:  {alpha_lt: 0.35, dls3d_gt: 3.5, sv_prob_gt: 0.1, dtheta_lt: 0.3}
+      pT_8_12: {alpha_lt: 0.4,  dls3d_gt: 3.5, sv_prob_gt: 0.1, dtheta_lt: 0.3}
+    abs_y_1_2:
+      pT_2_5:  {alpha_lt: 0.2,  dls3d_gt: 2.5, sv_prob_gt: 0.1, dtheta_lt: 0.3}
+      pT_5_8:  {alpha_lt: 0.25, dls3d_gt: 3.5, sv_prob_gt: 0.1, dtheta_lt: 0.3}
+      pT_8_12: {alpha_lt: 0.25, dls3d_gt: 3.5, sv_prob_gt: 0.1, dtheta_lt: 0.3}
+
+yield_extraction:
+  mass_fit_components:
+    signal: double_Gaussian_shared_mean
+    combinatorial_background: exponential
+    swapped_component: single_Gaussian
+  nominal_fit_range_GeV: [1.7, 2.0]
+  goodness_tables:
+    - table_8_0nXn
+    - table_9_Xn0n
+
+cross_section:
+  formula: "d2sigma_dpTdy = (1/(2*L*BR*Delta_pT*Delta_y)) * Nraw_D0 / (e_evt * e_trigger * P_prescale * alpha_times_e_D0 * f_EMDPU)"
+  branching_fraction_D0_to_Kpi: 0.03947
+  branching_fraction_relative_uncertainty: 0.0076
+  particle_antiparticle_average_factor: 2
+  emd_pileup_efficiency_nominal: 0.96
+  emd_pileup_efficiency_variation: 0.92
+
+systematics:
+  normalization:
+    luminosity_percent: 6.4
+    branching_ratio_percent: 0.76
+    track_reconstruction_percent: 4.6
+  trigger:
+    nominal: leading_track_map
+    variations:
+      - mixed_leading_jet_no_purity_else_track
+      - high_purity_jet
+      - high_purity_mixed_else_track
+  event_and_efficiency:
+    - binomial_mc_event_selection
+    - emd_pileup
+    - direct_resolved_fraction
+    - d0_topological_selection_variations
+  reweighting:
+    - no_FONLL_reweighting_use_UPC_PYTHIA_shape
+    - additional_track_multiplicity_reweighting
+    - reweight_to_final_data_with_EMD_correction
+  signal_extraction:
+    - fix_signal_mean_to_MC
+    - fix_signal_width_and_swap_to_MC
+    - Chebyshev2_background_instead_of_exponential
+    - flat_13_percent_KK_pipi_reflection_uncertainty
+  prompt_fraction:
+    method: DCA_template_fit_with_sideband_subtraction
+    assigned_if_stable: flat_5_percent
+
+theory:
+  framework: FONLL_fortran
+  photon_pdf: GRV
+  proton_pdf: CT18
+  nuclear_pdf_nominal: EPPS21
+  alternative_pdf: NNPDF3.0
+  fragmentation_fraction_for_CMS_D0_comparison: 0.577
+  apply_emd_no_breakup_probability: true
+
+known_ambiguities_to_resolve:
+  - "Low-pT wording: Section 10 extraction text says ZDCXOR for 2<pT<5 while surrounding text and trigger table indicate ZDCOR. Treat as unresolved until code confirms."
+  - "Figure 56 caption contains 2-4 and 4-8 bin text, while the note elsewhere uses 2-5 and 5-8. Treat as unresolved caption inconsistency."
+  - "The extracted text says nVtx==3 in one place, but the selection description and figure labels indicate nVtx<=3. Resolve from analysis code."
+  - "Cluster compatibility filter appears in efficiency plots but is not fully specified in the visible event-selection bullet list. Resolve from code."

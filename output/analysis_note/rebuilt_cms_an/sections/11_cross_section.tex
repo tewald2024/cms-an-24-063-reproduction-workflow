@@ -1,0 +1,44 @@
+\section{Cross-Section Calculation}
+\label{sec:xsec-calculation}
+
+The final prompt-corrected differential cross section is computed from the completed 18-row correction-input table.  The calculation reads \path{final_correction_inputs_template.csv} and writes \path{final_cross_sections.csv}; no result row is hand edited after the calculator runs.  In each topology and \(\pt\)-rapidity bin,
+\begin{equation}
+\frac{d^{2}\sigma}{d\pt\,dy} =
+\frac{
+  N_{\mathrm{raw}}\,f_{\mathrm{prompt}}
+}{
+  C_{\Dzero+\Dzerobar}\,
+  L\,
+  \mathcal{B}(\Dzero\to K\pi)\,
+  \Delta \pt\,
+  \Delta y\,
+  \epsilon_{\mathrm{evt}}\,
+  \epsilon_{\mathrm{trig}}\,
+  P_{\mathrm{prescale}}\,
+  (A\epsilon)_{\Dzero}\,
+  f_{\mathrm{EMDPU}}
+}.
+\label{eq:xsec}
+\end{equation}
+
+Here \(N_{\mathrm{raw}}\) is the raw yield from the invariant-mass fit, \(f_{\mathrm{prompt}}\) is the DLS3D prompt fraction, \(C_{\Dzero+\Dzerobar}=2\) is the particle-antiparticle convention, \(L\) is the luminosity field, \(\mathcal{B}=0.03947\), and \(\epsilon_{\mathrm{evt}}\), \(\epsilon_{\mathrm{trig}}\), \(P_{\mathrm{prescale}}\), \((A\epsilon)_{\Dzero}\), and \(f_{\mathrm{EMDPU}}\) are the event, trigger, prescale, \(\Dzero\)-efficiency, and EMD pileup terms.  Because \(f_{\mathrm{prompt}}\) multiplies the numerator, Eq.~\ref{eq:xsec} defines the prompt-corrected central value.  The inclusive-equivalent source-AN convention is obtained by setting \(f_{\mathrm{prompt}}=1\) while keeping the same denominator; the corresponding diagnostic tables are given in Appendix~\ref{sec:app-dls3d}.  The bin widths are \(\Delta\pt=3~\mathrm{GeV}\) for the \(2<\pt<5\) and \(5<\pt<8~\mathrm{GeV}\) intervals and \(\Delta\pt=4~\mathrm{GeV}\) for \(8<\pt<12~\mathrm{GeV}\).  The low-\(\pt\) bin uses \(\Delta y=2\), and all higher-\(\pt\) rapidity bins use \(\Delta y=1\).  The units are nb/GeV when \(L\) is supplied in nb\(^{-1}\).
+
+The low-\(\pt\) and high-\(\pt\) luminosity conventions are encoded in the final input table.  The \(2<\pt<5~\mathrm{GeV}\) rows carry the low-\(\pt\) effective luminosity and trigger-efficiency unity, while the \(5<\pt<12~\mathrm{GeV}\) rows carry \(L=1.34~\mathrm{nb}^{-1}\) and the high-\(\pt\) leading-track trigger-efficiency map.  Therefore the final results in Section~\ref{sec:results} are calculated directly from the per-bin fields and do not require additional hand-applied scale factors.
+
+The statistical uncertainty is propagated from the raw-yield fit as
+\[
+\delta_{\mathrm{stat}}\!\left(\frac{d^2\sigma}{d\pt\,dy}\right)
+=
+\frac{\delta N_{\mathrm{raw}}\,f_{\mathrm{prompt}}}{D},
+\]
+where \(D\) is the full denominator of Eq.~\ref{eq:xsec}.  Efficiency, trigger, luminosity, EMD, source-AN prompt composition, and other non-statistical effects are carried by the accepted systematic field.  If the row carries the accepted AN-total override marker, the calculator uses the assigned per-bin systematic uncertainty directly; otherwise it combines component uncertainties and the residual systematic field in quadrature.  The final total uncertainty printed with the central table is therefore the quadrature of the statistical uncertainty and the accepted AN-total systematic field.  The DLS3D prompt-profile envelope is propagated separately by replacing \(f_{\mathrm{prompt}}\) in the numerator with the lower and upper physical envelope endpoints; the resulting asymmetric lower and upper cross-section values are given in Tables~\ref{tab:prompt-uncertainty-accounting-boundary} and~\ref{tab:prompt-uncertainty-accounting-full}.
+
+\begin{table}[htbp]
+\centering
+\caption{Cross-section calculation route and numerical checks.}
+\small
+\input{tables/cross_section_calculation_table.tex}
+\label{tab:xsec-calculation-route}
+\end{table}
+
+The final prompt-corrected table is therefore the canonical numerical representation of the measurement: changing any central correction or uncertainty source requires updating the corresponding input field and rerunning the calculation, rather than editing the result rows by hand.

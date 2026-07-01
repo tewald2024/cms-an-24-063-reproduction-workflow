@@ -1,0 +1,55 @@
+\section{Final Results and Diagnostics}
+\label{sec:results}
+
+The final measurement is the \(18\)-bin prompt-corrected differential cross-section table produced from the correction inputs described in Section~\ref{sec:xsec-calculation}.  The result is reported in \(\mathrm{nb/GeV}\), equivalent to the original AN \(\mathrm{mb/GeV}\) convention after multiplying by \(10^{-6}\).  The largest prompt-corrected cross section is \(1.13\times10^{7}~\mathrm{nb/GeV}\), and the smallest is \(4.15\times10^{4}~\mathrm{nb/GeV}\).  Statistical uncertainties are shown separately from the accepted AN-total systematic uncertainties in both the figure and the numerical table; the DLS3D prompt-profile envelope is reported separately as an asymmetric profile/stress interval.
+
+\begin{table}[htbp]
+\centering
+\caption{Final result bookkeeping and diagnostic status.}
+\small
+\input{tables/results_summary_table.tex}
+\label{tab:results-summary}
+\end{table}
+
+\subsection{Measured Prompt-Corrected Differential Cross Sections}
+
+Figure~\ref{fig:final-cross-sections} shows the prompt-corrected differential cross sections by topology and rapidity bin.  The horizontal bars show the bin widths, the inner uncertainties are statistical, and the outer uncertainties are the quadrature of the statistical and systematic terms.  The luminosity and branching-ratio normalization sources are carried in the systematic field rather than hidden inside the statistical bars.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figure_02_final_cross_sections.pdf}
+\caption{Final prompt-corrected differential cross sections.  Outer uncertainties are total; inner black uncertainties are statistical.}
+\label{fig:final-cross-sections}
+\end{figure}
+
+Bins with boundary-limited prompt-fraction fits or large raw-yield model envelopes remain in the prompt-corrected central result with their assigned propagated uncertainties.  They are not suppressed, because the analysis reports the full predefined \(18\)-bin phase space and carries the limited-bin information through the uncertainty model.  Table~\ref{tab:final-cross-sections} gives the numerical result used by the figure and by all downstream diagnostics.  The printed \texttt{Syst. [\%]} column is the accepted AN-total systematic field; the DLS3D lower/upper prompt-profile cross-section envelope is shown in Section~\ref{sec:systematics} and Appendix~\ref{sec:app-dls3d}.  The corresponding \(f_{\mathrm{prompt}}=1\) inclusive-equivalent values are shown in Appendix~\ref{sec:app-dls3d}.
+
+\FloatBarrier
+
+{\scriptsize
+\input{tables/cross_section_table.tex}
+}
+
+\FloatBarrier
+
+\clearpage
+
+\subsection{Diagnostic Cross-Checks}
+
+The topology reflection follows the original photon-going convention: after \(y\to-y\) reflection, \xngamman{} and \ngammagamma{} should probe the corresponding opposite photon direction.  The reflected pairs are shown in Fig.~\ref{fig:reflected-ratio}.  Sparse or boundary-dominated bins make these ratios useful for review, but not suitable as a correction factor or as a separate measured observable.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\linewidth]{figure_11_reflected_topology_ratios.pdf}
+\caption{Reflected-topology diagnostic ratio.  This is a consistency diagnostic rather than an additional correction.}
+\label{fig:reflected-ratio}
+\end{figure}
+
+The theory comparison in Fig.~\ref{fig:theory-diagnostic} is also intentionally diagnostic.  It preserves the original AN interpretation target, namely FONLL-style heavy-quark photoproduction with EPPS21 and CT18 reference choices and a CGC comparison.  The ratio slots are filled for the final data bins using the digitized source-AN reference, while a regenerated theory-interpretation package is outside the present measurement scope.  A final theory interpretation would require regenerated theory tables, HERA/pp validation material, and fresh EMD no-breakup maps.  Neither diagnostic figure introduces additional correction factors, redefines the reported observable, or supports a final theory-agreement claim.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\linewidth]{figure_10_theory_ratio_diagnostic.pdf}
+\caption{Diagnostic data/theory comparison using digitized reference slots.}
+\label{fig:theory-diagnostic}
+\end{figure}

@@ -1,0 +1,3 @@
+branch,threshold_GeV,entries,draw_return,entries_in_plot_range,underflow,overflow,minimum_GeV,maximum_GeV,mean_in_plot_range_GeV,rms_in_plot_range_GeV,above_threshold,above_threshold_fraction,negative_in_plot_range
+ZDCsumPlus,1100,16407534,16407534,16257313,149721,500,-200789.03125,185919.078125,-4.940572528596058,85.02103537391035,775,4.723439853911014e-05,8516842
+ZDCsumMinus,1000,16407534,16407534,16258626,148435,473,-173356.09375,179758.9375,-4.565900436670293,118.99263008907302,786,4.790482226031042e-05,8335988

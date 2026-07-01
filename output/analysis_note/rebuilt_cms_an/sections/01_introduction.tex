@@ -1,0 +1,25 @@
+\section{Introduction and Physics Motivation}
+
+Ultra-peripheral PbPb collisions provide photonuclear interactions in an environment where the impact parameter is larger than the sum of the nuclear radii.  The large electromagnetic field of one Pb ion acts as a source of quasi-real photons, while the other Pb ion supplies the nuclear target.  Open-charm production in this topology is sensitive to the gluon content of the nucleus at the hard scale set by the charm mass and the reconstructed \(\Dzero\) kinematics.
+
+The analysis measures prompt-corrected \(\dy\) for \(\Dzero+\Dzerobar\) production.  The two reported topologies are \xngamman{} and \ngammagamma{}, corresponding to the two single-sided neutron-tag configurations.  The ZDC neutron tag identifies electromagnetic dissociation on one side of the event, while the rapidity gap in the opposite HF calorimeter suppresses hadronic PbPb backgrounds and fixes the topology convention used in the final table.
+
+The physics interpretation follows the original AN motivation: charm photoproduction constrains the low-\(x\) gluon density and nuclear-PDF response in a kinematic region complementary to inclusive hadron and jet measurements.  Direct and resolved photoproduction are used as MC categories for validating efficiencies, reweighting, and systematic variations; they are not separated as measured final states.  Likewise, the analysis applies a DLS3D prompt-fraction correction factor, but this note does not claim an independent prompt/nonprompt separation.
+
+\subsection{Definition of the Reported Observable}
+\label{sec:reported-observable}
+
+The reported observable is the prompt-corrected \(\Dzero+\Dzerobar\) component in the selected UPC topology.  The raw fitted \(\Dzero+\Dzerobar\) yield is corrected by the DLS3D prompt fraction, \(N_{\mathrm{raw}}f_{\mathrm{prompt}}\), in Eq.~\ref{eq:xsec}; therefore the central values should not be interpreted as the fully inclusive charm-hadron cross section before the prompt-fraction correction.
+
+This convention is intentionally different from the source-AN central-value convention, where the cross-section formula did not include an explicit central \(f_{\mathrm{prompt}}\) factor and prompt/nonprompt composition entered through the systematic model.  To make the convention change auditable, Appendix~\ref{sec:app-dls3d} gives an inclusive-equivalent table computed with the same denominators but with \(f_{\mathrm{prompt}}=1\), together with a bin-by-bin source-AN convention bridge table.  The comparison tables are diagnostic only; the reported measurement remains the prompt-corrected central value.
+
+The note is written around the final measurement chain.  The main body defines the data sample, object and event selections, efficiency corrections, raw-yield and prompt-fraction extraction, systematic uncertainty model, and final cross-section table.  The appendices carry the original-AN figure coverage, validation dashboards, fit panels, and provenance checks needed to make the result reproducible without interrupting the central physics narrative.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{figure_00_topology_schematic.pdf}
+\caption{Schematic of the two topology conventions used in the analysis.  Each topology has single-sided ZDC neutron activity and an opposite-side HF rapidity gap.}
+\label{fig:topology-schematic}
+\end{figure}
+
+The prompt-corrected result is quoted in bins of \(\pt^{\Dzero}\) and rapidity, with the particle and antiparticle averaged through the explicit factor of two in the cross-section denominator.  The final state and binning are chosen to match the analysis-note convention and the final correction table.

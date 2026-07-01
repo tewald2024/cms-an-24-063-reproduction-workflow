@@ -1,0 +1,7 @@
+category,status,label,side,selection,entries
+gammaN,pass,Xn0n / gammaN,HF plus gap side,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCgammaN && gapgammaN,25107410
+gammaN,fail,Xn0n / gammaN,HF plus gap side,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCgammaN && !gapgammaN,936251
+Ngamma,pass,0nXn / Ngamma,HF minus gap side,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCNgamma && gapNgamma,25172618
+Ngamma,fail,0nXn / Ngamma,HF minus gap side,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCNgamma && !gapNgamma,955908
+combined,pass,Both topologies,side-dependent gap,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ((ZDCgammaN && gapgammaN) || (ZDCNgamma && gapNgamma)),50280028
+combined,fail,Both topologies,side-dependent gap,(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ((ZDCgammaN && !gapgammaN) || (ZDCNgamma && !gapNgamma)),1892159

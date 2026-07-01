@@ -1,0 +1,26 @@
+\section{Other Corrections}
+\label{sec:other-corrections}
+
+Several correction factors enter Eq.~\ref{eq:xsec} as denominator terms or as nuisance-policy inputs rather than as fitted signal components.  The final correction table is field based: each final bin carries its luminosity, prescale, trigger efficiency, event efficiency, \(\Dzero\) efficiency, prompt fraction, EMD pileup efficiency, and systematic uncertainty.  The 18 final rows have a complete set of required denominator and nuisance fields.
+
+The trigger/luminosity convention is already defined in Sections~\ref{sec:data-certification} and \ref{sec:trigger-zdc-hf}; it is summarized here only because it is a direct denominator input.  The \(2<\pt<5~\mathrm{GeV}\) bins use \(L=0.00780289~\mathrm{nb}^{-1}\), prescale unity, and trigger-efficiency unity.  The \(5<\pt<12~\mathrm{GeV}\) bins use \(L=1.34~\mathrm{nb}^{-1}\), prescale unity, and the high-\(\pt\) leading-track trigger-efficiency map.  The high-\(\pt\) trigger efficiencies span 0.002199--0.002223, corresponding to inverse corrections of 449.9--454.8.  These large inverse trigger factors are applied per bin, not as a late global rescaling.
+
+The EMD pileup efficiency is applied with \(f_{\mathrm{EMDPU}}=0.96\) in the denominator.  The accepted variation to 0.92 corresponds to a 4.35\% cross-section shift and is retained for uncertainty propagation.  The separate EMD no-breakup probability used in theory-comparison material is not folded into this correction field.
+
+The HYDJET hadronic-contamination estimate is used as a zero-central upper-bound nuisance.  The accepted Winter24 NoPU HYDJET pass processed 161/161 chunks and 999380 valid GenHI events.  No central raw-yield subtraction is applied and the correction factor remains unity.  The source-AN \(O(1)\) \(\Dzero\)-yield estimate is retained as an upper-bound note-level nuisance whose largest assigned value is 5.02\% of the corresponding raw-yield statistical uncertainty; it is not added as a separate calculator uncertainty on top of the accepted AN-total systematic override.
+
+Finally, the branching fraction and particle-antiparticle convention are explicit denominator inputs.  The branching fraction is \(\mathcal{B}(\Dzero\to K\pi)=0.03947\), with its 0.76\% relative uncertainty carried by the systematic model.  The \(\Dzero+\Dzerobar\) convention contributes \(C_{\Dzero+\Dzerobar}=2\) in Eq.~\ref{eq:xsec}.  Keeping these factors visible in the correction table makes the denominator auditable bin by bin and prevents hidden global scale factors.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figure_12_small_corrections_policy.pdf}
+\caption{Small corrections used in the cross-section calculation or uncertainty model.}
+\label{fig:small-corrections}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of small corrections.}
+\resizebox{\linewidth}{!}{\input{tables/small_corrections_table.tex}}
+\label{tab:small-corrections}
+\end{table}

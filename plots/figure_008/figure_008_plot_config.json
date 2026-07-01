@@ -1,0 +1,143 @@
+{
+  "baseline_selection": "selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)",
+  "figure": "figure_008",
+  "histograms": [
+    {
+      "bin_width": 0.5,
+      "category": "gammaN",
+      "expression": "HFEMaxPlus",
+      "key": "gammaN_hfemax",
+      "panel": true,
+      "threshold_name": "hf_plus",
+      "title": "Xn0n: HF plus gap variable",
+      "x_max": 40.0,
+      "x_min": 0.0,
+      "x_title": "Max PF-candidate energy on HF plus side [GeV]"
+    },
+    {
+      "bin_width": 0.5,
+      "category": "Ngamma",
+      "expression": "HFEMaxMinus",
+      "key": "Ngamma_hfemax",
+      "panel": true,
+      "threshold_name": "hf_minus",
+      "title": "0nXn: HF minus gap variable",
+      "x_max": 40.0,
+      "x_min": 0.0,
+      "x_title": "Max PF-candidate energy on HF minus side [GeV]"
+    },
+    {
+      "bin_width": 1.0,
+      "category": "combined",
+      "expression": "nTrackInAcceptanceHP",
+      "key": "combined_ntrack",
+      "panel": true,
+      "threshold_name": null,
+      "title": "Track activity",
+      "x_max": 80.0,
+      "x_min": 0.0,
+      "x_title": "High-purity tracks in acceptance"
+    },
+    {
+      "bin_width": 1.0,
+      "category": "combined",
+      "expression": "nVtx",
+      "key": "combined_nvertex",
+      "panel": true,
+      "threshold_name": null,
+      "title": "Vertex multiplicity",
+      "x_max": 4.0,
+      "x_min": 0.0,
+      "x_title": "Reconstructed vertices"
+    },
+    {
+      "bin_width": 100.0,
+      "category": "combined",
+      "expression": "clusComp_nPixHits",
+      "key": "combined_clus_npixels",
+      "panel": false,
+      "threshold_name": null,
+      "title": "Pixel-hit occupancy",
+      "x_max": 10000.0,
+      "x_min": 0.0,
+      "x_title": "Pixel hits entering cluster compatibility"
+    }
+  ],
+  "input": {
+    "required_branches": [
+      "HFEMaxMinus",
+      "HFEMaxPlus",
+      "ZDCNgamma",
+      "ZDCgammaN",
+      "clusComp_nPixHits",
+      "cscTightHalo2015Filter",
+      "gapNgamma",
+      "gapgammaN",
+      "isL1ZDCOr",
+      "isL1ZDCXORJet8",
+      "nTrackInAcceptanceHP",
+      "nVtx",
+      "selectedVtxFilter"
+    ],
+    "sample": {
+      "key": "data",
+      "label": "2023 UPC D0 reduced skim",
+      "note": "Available merged/reduced 2023 D0 skim from the local Twiki inventory.",
+      "root_url": "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_2023PbPbUPC_Jan2024ReReco_20260212Forest_HIForward_Drej-pasor_Trig-4_isL1ZDCOr_microt.root"
+    },
+    "tree": "Tree"
+  },
+  "intent": "gap pass/fail event-shape checks",
+  "outputs": {
+    "pdf": "plots/figure_008/figure_008_gap_pass_fail_event_shape.pdf",
+    "png": "plots/figure_008/figure_008_gap_pass_fail_event_shape.png"
+  },
+  "selections": [
+    {
+      "category": "gammaN",
+      "label": "Xn0n / gammaN",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCgammaN && gapgammaN",
+      "side": "HF plus gap side",
+      "status": "pass"
+    },
+    {
+      "category": "gammaN",
+      "label": "Xn0n / gammaN",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCgammaN && !gapgammaN",
+      "side": "HF plus gap side",
+      "status": "fail"
+    },
+    {
+      "category": "Ngamma",
+      "label": "0nXn / Ngamma",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCNgamma && gapNgamma",
+      "side": "HF minus gap side",
+      "status": "pass"
+    },
+    {
+      "category": "Ngamma",
+      "label": "0nXn / Ngamma",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ZDCNgamma && !gapNgamma",
+      "side": "HF minus gap side",
+      "status": "fail"
+    },
+    {
+      "category": "combined",
+      "label": "Both topologies",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ((ZDCgammaN && gapgammaN) || (ZDCNgamma && gapNgamma))",
+      "side": "side-dependent gap",
+      "status": "pass"
+    },
+    {
+      "category": "combined",
+      "label": "Both topologies",
+      "selection": "(selectedVtxFilter && cscTightHalo2015Filter && nVtx<=3 && (isL1ZDCOr || isL1ZDCXORJet8)) && ((ZDCgammaN && !gapgammaN) || (ZDCNgamma && !gapNgamma))",
+      "side": "side-dependent gap",
+      "status": "fail"
+    }
+  ],
+  "thresholds_from_contract": {
+    "nominal_HF_minus_threshold_GeV": 8.6,
+    "nominal_HF_plus_threshold_GeV": 9.2
+  }
+}

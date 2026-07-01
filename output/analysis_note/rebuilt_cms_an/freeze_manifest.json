@@ -1,0 +1,2919 @@
+{
+  "compile_status": "passed; latest PDF and log present",
+  "counts": {
+    "files": 261,
+    "generated_tables": 27,
+    "handoff_docs": 2,
+    "latex_sources": 14,
+    "missing": 0,
+    "note_graphics": 91,
+    "step_audits": 32,
+    "strict_inputs": 58
+  },
+  "files": [
+    {
+      "bytes": 10368332,
+      "category": "build_output",
+      "exists": true,
+      "mtime_utc": "2026-06-30T21:03:04+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/build/cmsan_24_063_rebuilt.pdf",
+      "role": "latest compiled note output",
+      "sha256": "4770e7d43f9a5198094ba17584e7327851cbc8685c92153049959f410735d79d"
+    },
+    {
+      "bytes": 87382,
+      "category": "build_output",
+      "exists": true,
+      "mtime_utc": "2026-06-30T21:03:04+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/build/cmsan_24_063_rebuilt.log",
+      "role": "latest compiled note output",
+      "sha256": "effa1d9fb5d1bf8e4b4f660e5d51c1e5a98bc55d8eb744b65092e5b629a9908e"
+    },
+    {
+      "bytes": 5531,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:32:38+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/cmsan_24_063_rebuilt.tex",
+      "role": "main note TeX source",
+      "sha256": "b7aa919243abf25fdbcaa32d4d30c0803227991e2ee283b4c8eacf5f47b0cd72"
+    },
+    {
+      "bytes": 3702,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:32:39+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/01_introduction.tex",
+      "role": "main note TeX source",
+      "sha256": "c098aaaa7d555933868669dec36925928f44b1eaae1f072a012bd96921233354"
+    },
+    {
+      "bytes": 7433,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:54:35+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/02_analysis_overview.tex",
+      "role": "main note TeX source",
+      "sha256": "d513b42216c4f74b85f81c180c03af39119a0ee899e5c52cea848485e47b5f7a"
+    },
+    {
+      "bytes": 3342,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T16:53:38+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/03_data_certification.tex",
+      "role": "main note TeX source",
+      "sha256": "d07c514e090f416bde8b0d91a554d9bd95814e1bc00db2c0c6d3b959416b47f6"
+    },
+    {
+      "bytes": 7875,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T19:57:45+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/04_event_selection.tex",
+      "role": "main note TeX source",
+      "sha256": "9c9621635d7481af228ae42d0aa3e05c80ec26499d636ce57afbc7ab8980ae63"
+    },
+    {
+      "bytes": 4316,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T13:41:29+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/05_d0_reconstruction.tex",
+      "role": "main note TeX source",
+      "sha256": "ef94c231f300c7fd1739396e873c4196e2e8093155cfb3eff8b0eeaefd55df15"
+    },
+    {
+      "bytes": 6998,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:10:56+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/06_mc_efficiency.tex",
+      "role": "main note TeX source",
+      "sha256": "f0fc861480dd47c58a3fa3761e67a14e244b2fd095500bb9a8f488522bf3f5f5"
+    },
+    {
+      "bytes": 6305,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:11:40+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/07_raw_yields.tex",
+      "role": "main note TeX source",
+      "sha256": "8a05b526fa9f3da2ff11ed41ebbaaba76490ed915096ba298c609298c68a77a0"
+    },
+    {
+      "bytes": 7676,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:58:13+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/08_prompt_fraction.tex",
+      "role": "main note TeX source",
+      "sha256": "400fd98d36d896c548b9ab3ded579fae8edfa5bcf56f51562199df2d34c7df95"
+    },
+    {
+      "bytes": 2984,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T16:53:39+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/09_other_corrections.tex",
+      "role": "main note TeX source",
+      "sha256": "a977dd80daa77671bf3e765b867ec04793e9adb2ffbc813877d5966bdbda9592"
+    },
+    {
+      "bytes": 8390,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:32:49+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/10_systematics.tex",
+      "role": "main note TeX source",
+      "sha256": "bd1dfe0689e2ee43a574550e062e77ea05ddafc9534e0f264f17c4b63bd06f6d"
+    },
+    {
+      "bytes": 4012,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T19:09:47+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/11_cross_section.tex",
+      "role": "main note TeX source",
+      "sha256": "ce679396a37976d4312befcefe482203e81c0ec677ebf9fa5f66069d17c20811"
+    },
+    {
+      "bytes": 4301,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:54:55+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/12_results.tex",
+      "role": "main note TeX source",
+      "sha256": "c9f03175a1e3ab21189da7a371f52b932086e2b0c65951863277dc36fc31c2ec"
+    },
+    {
+      "bytes": 38617,
+      "category": "latex_source",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:11+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/sections/13_appendix_plan.tex",
+      "role": "main note TeX source",
+      "sha256": "ae2cc29fd24ed8781f6b548d5932ed0a6b9ca0b723bf2e0fde5d1d7b905ac473"
+    },
+    {
+      "bytes": 4008,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/source_an_delta_table.tex",
+      "role": "generated table included by note",
+      "sha256": "dc2fdc42fead5de8c50f6694b2203e882715715b32c252858030d2c2fe2ba914"
+    },
+    {
+      "bytes": 643,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/readiness_table.tex",
+      "role": "generated table included by note",
+      "sha256": "dbcc414a1490f0570b3b19deca4df0ac661a7916f7fa66309a92f2cb94a2c21a"
+    },
+    {
+      "bytes": 286,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/certification_table.tex",
+      "role": "generated table included by note",
+      "sha256": "76fc762788306ba943da8531856f3646837fd815be5900e8e9832e5e40959ad1"
+    },
+    {
+      "bytes": 404,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/event_selection_table.tex",
+      "role": "generated table included by note",
+      "sha256": "110ca2b26e1a6f80b0b730cc65b7e2b601c37aad2c9362fcd24795fc2fb3eb9e"
+    },
+    {
+      "bytes": 2718,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/trigger_lumi_algebra_table.tex",
+      "role": "generated table included by note",
+      "sha256": "ba02d22ecf928b4cd5a04772697e918f900db5372849ef5547da357483943402"
+    },
+    {
+      "bytes": 277,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/normalization_table.tex",
+      "role": "generated table included by note",
+      "sha256": "40cf733dbdf8b8aa37098606ccfae046e5875b9af3852c0a49542283eaf5bb2f"
+    },
+    {
+      "bytes": 243,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/binning_table.tex",
+      "role": "generated table included by note",
+      "sha256": "81fa0aab35d85e9c2876dc6d761759dede4a3de04a015390f318a736c96311b0"
+    },
+    {
+      "bytes": 1243,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/raw_yield_edge_audit_table.tex",
+      "role": "generated table included by note",
+      "sha256": "64029526f70128cef2c5cc33e2693c3f756c315886e112c4a1d0c5a706ba0a30"
+    },
+    {
+      "bytes": 1666,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/raw_yield_table.tex",
+      "role": "generated table included by note",
+      "sha256": "10108387d69f9e85fcc8c176b237b48e628bd7d48d9514aa5f38881921e3242d"
+    },
+    {
+      "bytes": 868,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:16:49+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/an_style_dls3d_validation_table.tex",
+      "role": "generated table included by note",
+      "sha256": "6abf10a3f9d107f3e3a11a9c1e55fd7f6bdccc1677d9624b1f0593ac29e6f248"
+    },
+    {
+      "bytes": 1582,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/prompt_fraction_low_bin_explanation_table.tex",
+      "role": "generated table included by note",
+      "sha256": "c01e8281da61d89b2f1143905d08851ab95b5a351845d6ed672d81bf4f401639"
+    },
+    {
+      "bytes": 1959,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/prompt_fraction_table.tex",
+      "role": "generated table included by note",
+      "sha256": "2e9d1d453f0d0b41ef0600c3fda0e711888c3e4b9d2300ab07399fcb3fa3e53f"
+    },
+    {
+      "bytes": 1614,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/small_corrections_table.tex",
+      "role": "generated table included by note",
+      "sha256": "a42cc65ad27d6ad44c11edc91faf092c73f5e251fcaa0b7007d436350859b012"
+    },
+    {
+      "bytes": 1855,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/systematics_policy_table.tex",
+      "role": "generated table included by note",
+      "sha256": "dc544c605882f8cd17df8276ee89a13b37d35eab1413fbedbc5a110c31cfa34a"
+    },
+    {
+      "bytes": 721,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/systematics_covariance_summary_table.tex",
+      "role": "generated table included by note",
+      "sha256": "04a30c89eddd576d013a4bb3479ab8f3a93ad2dbc46fe77d5d04a27672dd0333"
+    },
+    {
+      "bytes": 2609,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/prompt_uncertainty_boundary_table.tex",
+      "role": "generated table included by note",
+      "sha256": "479a96d1ee91e1cc3adca7e0b8ba6216105b7466618ee7d1709dd3ebeb4754a4"
+    },
+    {
+      "bytes": 355,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/systematics_table.tex",
+      "role": "generated table included by note",
+      "sha256": "0e5e00559e9a792e9acc3871e5f64b7bb12aafbcc5fd0308dd99a613dc92d1cd"
+    },
+    {
+      "bytes": 1488,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/cross_section_calculation_table.tex",
+      "role": "generated table included by note",
+      "sha256": "ce403381c27d062b8bd49cca78b70bc743a4e9d181964fc6181163ea6f19c5f5"
+    },
+    {
+      "bytes": 1555,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/results_summary_table.tex",
+      "role": "generated table included by note",
+      "sha256": "650b7c3a69ca5d4e2b536cc26d010806802a147c166becf8b503e9b49e9a40ab"
+    },
+    {
+      "bytes": 3233,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/cross_section_table.tex",
+      "role": "generated table included by note",
+      "sha256": "7e65486b48e912c89a72f3f3f421c1fa01744dd012e109fc381f03b3cf67d3dd"
+    },
+    {
+      "bytes": 3071,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/raw_yield_qa_table.tex",
+      "role": "generated table included by note",
+      "sha256": "4dc82bf387a12a1d71b7adb17c8984e4694dcd5bddd35ea2a1979478b7edfe43"
+    },
+    {
+      "bytes": 3204,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/prompt_fraction_stress_test_table.tex",
+      "role": "generated table included by note",
+      "sha256": "26f9d48db7c1daff017ee4152f3dd17d00f3504f4754eb98a7aa2f3cf680a61f"
+    },
+    {
+      "bytes": 4542,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/prompt_uncertainty_accounting_table.tex",
+      "role": "generated table included by note",
+      "sha256": "aea385f57a7604562a7d17e42347e631307c3f628c54c512ac3f746f68cb0b86"
+    },
+    {
+      "bytes": 2526,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/inclusive_equivalent_cross_section_table.tex",
+      "role": "generated table included by note",
+      "sha256": "49b659075f6d48b8e0d7015d5b8eb4d306b9649f6c007f2f82c9bb8337835be3"
+    },
+    {
+      "bytes": 4336,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/source_an_prompt_convention_comparison_table.tex",
+      "role": "generated table included by note",
+      "sha256": "a9959a6548f4926e2ab3b049ab7b87ce78beec86d4e4da9f23753f789ab31627"
+    },
+    {
+      "bytes": 1839,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/systematics_correlation_model_table.tex",
+      "role": "generated table included by note",
+      "sha256": "f693777a6d42f68ea41fe4a33f0d713af3164bc72966127a5c2e4f0f8b522ca1"
+    },
+    {
+      "bytes": 2810,
+      "category": "generated_table_tex",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/tables/systematics_reconciliation_table.tex",
+      "role": "generated table included by note",
+      "sha256": "83773603b3bfbc1c26130ff3356227a3ee43390195d1ffe9a58861a6d9843c39"
+    },
+    {
+      "bytes": 26698,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:37:58+00:00",
+      "path": "plots/final_an_paper/figure_00_topology_schematic.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "9f14bb35b9a0d9d21014eb30675c8069460d4b8a19e839cf88c661d0c5764820"
+    },
+    {
+      "bytes": 68029,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:02+00:00",
+      "path": "plots/final_an_paper/figure_01_measurement_flow.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "821ea59e016d69bf4ea1767eae193507617091b4f3e55935793b298d3f54d38c"
+    },
+    {
+      "bytes": 75008,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:04+00:00",
+      "path": "plots/final_an_paper/figure_02_run_certification_coverage.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "4ee766a130ee6bbe197353b63459a90d5520f4988efd29587b1c6bd53f7192a9"
+    },
+    {
+      "bytes": 101749,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:30+00:00",
+      "path": "plots/final_an_paper/figure_15_trigger_lumi_algebra_closure.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "0d84cd3791271100cc538515b087ab91da6d903e6f2f2ed3dd93368452e85347"
+    },
+    {
+      "bytes": 43909,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:29+00:00",
+      "path": "plots/final_an_paper/figure_12_normalization_summary.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "af152ef03b5584b18ed0283a98b5779addeb559d514046962681bcb046359107"
+    },
+    {
+      "bytes": 65734,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:08+00:00",
+      "path": "plots/final_an_paper/figure_04_final_binning_map.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "3598b938110d489e58979634ce10d02c8179412e1b77624077e9df3cc41f31cf"
+    },
+    {
+      "bytes": 98887,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:07+00:00",
+      "path": "plots/final_an_paper/figure_03_correction_factor_maps.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "16fe1fc8d9789068bba1632ed04ed64f183c24776e037db57efe0ffa146ece8f"
+    },
+    {
+      "bytes": 66389,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:25+00:00",
+      "path": "plots/final_an_paper/figure_09_mc_efficiency_closure.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "8d97a85ed25274a49116180b38a7f51b3cb0e7d09a4bc8714dc13598d19bbe2f"
+    },
+    {
+      "bytes": 379196,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:11+00:00",
+      "path": "plots/final_an_paper/figure_09_mass_fit_examples.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "8ed9e3e0e115aeee97ea25ac8b3acd213840ff1e933c8764f86a51a35b073bf8"
+    },
+    {
+      "bytes": 61721,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:09+00:00",
+      "path": "plots/final_an_paper/figure_04_raw_yield_summary.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "64c377b3271d4980993c1f1092b377e2ab23337a3a7873d7d46af9f0e99f2876"
+    },
+    {
+      "bytes": 66751,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:10+00:00",
+      "path": "plots/final_an_paper/figure_05_raw_yield_variations.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "d6f0dc31c86612fd59a855a629e7178845e354c8d4d956ebf632882cea995780"
+    },
+    {
+      "bytes": 92893,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:13+00:00",
+      "path": "plots/final_an_paper/figure_06_prompt_fraction_summary.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "8d36974f9ed056d83af906cfbb01095e51575d559d7cbac20cfeb86a44f8d33d"
+    },
+    {
+      "bytes": 94856,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:15+00:00",
+      "path": "plots/final_an_paper/figure_13_prompt_fraction_stress_test.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "ca516164ed63cd92ad4c45c1e2862192c7a8dbe80a359ac91bc64aefb5fccafe"
+    },
+    {
+      "bytes": 173940,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:18+00:00",
+      "path": "plots/final_an_paper/figure_11_dls3d_fit_examples.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "c9f635faac941e38b1686ff5a794b84e5df3258f5e07af6a41a31b71c5cc02ca"
+    },
+    {
+      "bytes": 63358,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:26+00:00",
+      "path": "plots/final_an_paper/figure_12_small_corrections_policy.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "a275aa3cb3b843e88473e0f264b713abd9013e1f7469dc208bcfcaee87967899"
+    },
+    {
+      "bytes": 84691,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:21+00:00",
+      "path": "plots/final_an_paper/figure_16_systematics_correlation_matrix.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "dce61b05f4c9a241fe7ef965997622173071ae38eb108000af7e3959278a253b"
+    },
+    {
+      "bytes": 78313,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:16+00:00",
+      "path": "plots/final_an_paper/figure_14_prompt_uncertainty_accounting.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "13c8b5e972aa0240fd3b839221b2c5e56dcbb3c83304fe6f02d23b400b575470"
+    },
+    {
+      "bytes": 40810,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:20+00:00",
+      "path": "plots/final_an_paper/figure_07_systematics_breakdown.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "046e79136e606321c218922a6fbed3587f9a827a49a8a8b737af438c50250d5a"
+    },
+    {
+      "bytes": 46221,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:22+00:00",
+      "path": "plots/final_an_paper/figure_08_hf_threshold_response.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "62d5d77075cc87d03500bc0683a09bc5cf800a62f37d01f6bf797dee0eb3263e"
+    },
+    {
+      "bytes": 103378,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:05+00:00",
+      "path": "plots/final_an_paper/figure_02_final_cross_sections.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "a1bd5c83a677aef9b1128bdcf63933ea77336e7e0063c084b561e527398eea30"
+    },
+    {
+      "bytes": 70168,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:28+00:00",
+      "path": "plots/final_an_paper/figure_11_reflected_topology_ratios.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "627dc50b39c3804d6bf36b784654e91ea573335eb2284562bc9214087d896cd8"
+    },
+    {
+      "bytes": 67523,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:27+00:00",
+      "path": "plots/final_an_paper/figure_10_theory_ratio_diagnostic.pdf",
+      "role": "graphic directly included by note",
+      "sha256": "0eb397b2ff545a8e92bf81519b39c98bb8c46ada166e3228d0ef8c6a9eab2d9b"
+    },
+    {
+      "bytes": 27908,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt2_5_yneg1_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "49397c1e69af560f486df08134f00ad81bb4aa565c58fc091deb594a3aeb93c3"
+    },
+    {
+      "bytes": 29224,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_yneg2_neg1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "17524d75b15da7ac824f35cbdef29d54bf0a41b63c03156e3c995b90393e9f5c"
+    },
+    {
+      "bytes": 27864,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_yneg1_0.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "ad771f1416c2a2c5f1516cbec9271b343fa9c4f36af606d4c975de4740db1ed4"
+    },
+    {
+      "bytes": 29037,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_y0_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "57d2b8809df8a4fdb156cf542ab9703c868f8b13608a29ed48df923d26bb3dbc"
+    },
+    {
+      "bytes": 29012,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_ypos1_pos2.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "d49959611093dbb2d7740890fb66a88577926f39cc737da9fef53bc55d69b838"
+    },
+    {
+      "bytes": 28001,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_yneg2_neg1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "5b67d87d9b4bf76389a5e31b4932d84d1b925dd1279f62fa85176c4d2f24bbd4"
+    },
+    {
+      "bytes": 28641,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:51+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_yneg1_0.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "116eabd342a4632fe61c65384ac29cd4ab81b24e4d330494432ab4223d944b6f"
+    },
+    {
+      "bytes": 27050,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_y0_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "4c5c880641d28496fb36a4ef9bfda8668e9c810767dc51d87c115ca44a7db0fe"
+    },
+    {
+      "bytes": 26866,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_ypos1_pos2.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "6383b6573e3f3ba3f59ca54fca8a35110e9c290af91efaa5a6297cc50e9efaab"
+    },
+    {
+      "bytes": 28182,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt2_5_yneg1_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "5cd75d8cbb851f34a6d5fd66325683dfb30a570387234eb44b718da1d84af3a2"
+    },
+    {
+      "bytes": 27320,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_yneg2_neg1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "7cd39644fb6723722caf952c30695bcbf51c661dd54f02ed7c01cb7349df91b8"
+    },
+    {
+      "bytes": 29009,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_yneg1_0.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "1120f89ba1377a2eaeb365b0ec295dbe801b92ea9eb090e90d21bab63319ccc3"
+    },
+    {
+      "bytes": 27601,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_y0_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "527baeac4278219a0d761bb4481cf4ff0f4e357f9d2bebe130c9f7e37f3d8528"
+    },
+    {
+      "bytes": 29488,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_ypos1_pos2.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "a8a90e14316aa73665c417dfdd56d1a2738c1bb909c083fa34bed795c6bb558d"
+    },
+    {
+      "bytes": 26348,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_yneg2_neg1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "029191e38964da257116e095cfafdc93a2b9808c3c7654ef38cdc0ddb0f2d95b"
+    },
+    {
+      "bytes": 27309,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:52+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_yneg1_0.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "5966049702d2adb020f9b07a0900deceeb95dac93f8f8b2c9ef13656f5af81c6"
+    },
+    {
+      "bytes": 28772,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:53+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_y0_pos1.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "c1ccf3274c9b4b9989fcb07db5caa49f06c303ff59980e52e2279ef38ffc54ea"
+    },
+    {
+      "bytes": 28131,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:53+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_ypos1_pos2.frozen_policy_nominal.png",
+      "role": "graphic directly included by note",
+      "sha256": "7a6a2dec9c8336b110cbab0731261a1e1ad7c6455726310b199b2c4c3b8eb0c0"
+    },
+    {
+      "bytes": 267506,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T13:20:34+00:00",
+      "path": "plots/figure_005/figure005_highpt_trigger_sidecar_provenance.png",
+      "role": "graphic directly included by note",
+      "sha256": "61279332618e2d8df522e2e2dab4f458f04e7b366e6e5a6958e394e28328a536"
+    },
+    {
+      "bytes": 238800,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T13:20:35+00:00",
+      "path": "plots/figure_005/figure005_highpt_trigger_correction_matrix.png",
+      "role": "graphic directly included by note",
+      "sha256": "b4bd2e65cee796b1f4f748d3fc327613e49a0402b51c154e0e4be5ba934015d8"
+    },
+    {
+      "bytes": 247350,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:53+00:00",
+      "path": "plots/figure_011_012/final_hf_threshold_systematic_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "8c4b47d4ef08fdbbe62aa110abc7deb75c07b48e05c0e19649af50ef047b4df3"
+    },
+    {
+      "bytes": 255526,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:10+00:00",
+      "path": "plots/figure_011_012/hf_threshold_fixed_correction_propagation_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "6a5a98b4312c889d0db264176903d2cc9978ddd1e1b9724f133807265a378a00"
+    },
+    {
+      "bytes": 267446,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:39:50+00:00",
+      "path": "plots/figure_011_012/hf_threshold_scan_coverage_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "3f78a53213ae0c5dc57584ee749d89fa6ad58675aad703adb3b1d491da8ba6f4"
+    },
+    {
+      "bytes": 219010,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-23T23:36:06+00:00",
+      "path": "plots/figure_070_072/zdc_unnormalized_spectra_5bins.png",
+      "role": "graphic directly included by note",
+      "sha256": "c8233d4cb59e5592b53297ef611264de9a2b57be5631b98b1c3281400d9416e3"
+    },
+    {
+      "bytes": 296236,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-23T16:05:43+00:00",
+      "path": "plots/figure_070_072/zdc_cut_lumi_stability_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "7c90eb6b60332565b2e1b747e8e3fddb42ff2012f608f40a5e73209c6fa84479"
+    },
+    {
+      "bytes": 263625,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:58:07+00:00",
+      "path": "plots/figure_020/final_mc_efficiency_systematic_sidecar_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "ff4596c7fb0338eb9b3e35d1936f77e9c8bd90fe93de79ad7c2866ab3bc08c39"
+    },
+    {
+      "bytes": 232725,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:56:37+00:00",
+      "path": "plots/figure_020/figure020_022_official_event_efficiency_stage_matrix.png",
+      "role": "graphic directly included by note",
+      "sha256": "ce93fc58b9ab8e085e6df9ec337b23da156e029582011f2959e3f38c88cae7f9"
+    },
+    {
+      "bytes": 189234,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:56:38+00:00",
+      "path": "plots/figure_020/figure020_022_official_event_efficiency_projections.png",
+      "role": "graphic directly included by note",
+      "sha256": "316c0e99da7d2e21666dfe6372e71e4744139474c752967c31b28b0c6f54384d"
+    },
+    {
+      "bytes": 154783,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:24+00:00",
+      "path": "plots/figure_020/local_pthat0_final_stack_efficiency_proxy_map.png",
+      "role": "graphic directly included by note",
+      "sha256": "c187c2a68b68310b6f5e03531ff4b827a72db1f86b14689578a0471bcded775a"
+    },
+    {
+      "bytes": 66776,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:43:33+00:00",
+      "path": "plots/figure_023_031/figure023_031_d0_cut_quality_metrics.png",
+      "role": "graphic directly included by note",
+      "sha256": "8869465f5b8d2c35bbd93ded8c1da2f96d904d0bc342425a338b8323230e2f4f"
+    },
+    {
+      "bytes": 47366,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:43:33+00:00",
+      "path": "plots/figure_023_031/figure023_031_d0_selection_quality_ranking.png",
+      "role": "graphic directly included by note",
+      "sha256": "885df446ced14d8a154befcda1c62cb8497e0e5e0dcaff4a64ddb37f7d79f332"
+    },
+    {
+      "bytes": 153432,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:43:33+00:00",
+      "path": "plots/figure_023_031/figure023_031_d0_cut_robust_mass_panels.png",
+      "role": "graphic directly included by note",
+      "sha256": "ddacb5fd2e1ead7a49f3b08c1e37b37ed86949eb18c9b3b8821811f83e86b804"
+    },
+    {
+      "bytes": 160241,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T12:43:33+00:00",
+      "path": "plots/figure_023_031/figure023_031_d0_cut_score_mass_panels.png",
+      "role": "graphic directly included by note",
+      "sha256": "a59ed1cfcde00279cf9620dc7c2a5e04dca3c150117ff21ca245db0c8ce49e69"
+    },
+    {
+      "bytes": 150659,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-24T23:08:42+00:00",
+      "path": "plots/d0_peak_plots/d0_peak_upc_highpt_combined.png",
+      "role": "graphic directly included by note",
+      "sha256": "91cb5a08231e5f6ab3bf269308bcb4dc393fc7976a963aa5627df69bc63d3308"
+    },
+    {
+      "bytes": 195564,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:01:29+00:00",
+      "path": "plots/figure_017_018/figure017_018_d0_skim_ntrack_sidecar_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "e266176bed51c072aed48a477b2563ed88b331fd8601e9345c6ed361e2a25ed1"
+    },
+    {
+      "bytes": 125464,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:19:57+00:00",
+      "path": "plots/figure_067_069/twiki_2024_official_mc_manifest_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "410ecd5c1f24da135158856a2b3988c48bb3b630aaab0473228130c406e1b7cb"
+    },
+    {
+      "bytes": 241543,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:39:43+00:00",
+      "path": "plots/figure_067_069/signal_mc_manifest_decision_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "fb73c5c7b9459a018c8022a3ee19d1831a943ed13271836b5aa3c75f4507dc25"
+    },
+    {
+      "bytes": 325872,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T13:34:32+00:00",
+      "path": "plots/figure_032_036/twiki_primary_raw_yield_fit_evidence_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "9bc70be1a3fb93f764049a57a8133f6e9f0d7557547447b02ddfd1680b47ccac"
+    },
+    {
+      "bytes": 186255,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-29T13:34:33+00:00",
+      "path": "plots/figure_032_036/twiki_primary_raw_yield_envelope_matrix.png",
+      "role": "graphic directly included by note",
+      "sha256": "37c6235e7dd7ad894d1c24867f3d3c55fd0884768b5885a030e6531166f18771"
+    },
+    {
+      "bytes": 68454,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:18:33+00:00",
+      "path": "plots/figure_050_052/twiki_primary_dls3d_prompt_fraction_fit_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "c882e354781f0f3a931d8a8bb09bafd9f6fc9d54aa73ed0d14b17e3b55449eec"
+    },
+    {
+      "bytes": 116924,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:19:21+00:00",
+      "path": "plots/figure_050_052/final_dls3d_prompt_fraction_validation_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "18480c127ebdf582b41bb05e385ba6ffb09adfc91d29ab20e4890090e33d648e"
+    },
+    {
+      "bytes": 267949,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:39+00:00",
+      "path": "plots/figure_053_055/final_systematics_validation_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "bf3b16971de2e34e7d7e33987b6fb54114893f7321fd1d49fd1c90f31a5a6bb1"
+    },
+    {
+      "bytes": 249452,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:40:18+00:00",
+      "path": "plots/figure_053_055/paper_systematic_uncertainty_targets_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "b3d5b4370a6c3ec7094cb2ef4c68cfcd52b83b2b25cd0d51304b884bf777b677"
+    },
+    {
+      "bytes": 214313,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:56+00:00",
+      "path": "plots/figure_058_064/final_theory_comparison_data_ready_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "7e4197735ad1e33456226ba6296f612b7c2a0ced28030406d18f2c433fd2e692"
+    },
+    {
+      "bytes": 131727,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:45+00:00",
+      "path": "plots/figure_058_064/theory_emd_no_breakup_source_fig63_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "a3a3aee4b9141ec1d4c6f29d4fd6b395a6cfef5ca1f78effee9a6c683ec24507"
+    },
+    {
+      "bytes": 240482,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:39:53+00:00",
+      "path": "plots/figure_070_072/figure070_072_reforest_zdc_l1_seed_event_values_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "f6174236a437ea33915fb2fa36c548517ce3706348fb8ef6c66f59f6ec789396"
+    },
+    {
+      "bytes": 24018,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:17:58+00:00",
+      "path": "plots/figure_001/figure_001_direct_photoproduction_process_id.png",
+      "role": "graphic directly included by note",
+      "sha256": "ba4d5568f176138fa4f791ae1ef4c4f62a539666728ca83bee3c7c0b6c8f8545"
+    },
+    {
+      "bytes": 24439,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:17:58+00:00",
+      "path": "plots/figure_002/figure_002_resolved_photoproduction.png",
+      "role": "graphic directly included by note",
+      "sha256": "d50c917c4a8a6f8bfc4bfa87aa9b03e6959f68359ad9cd33f75911f2e1d05427"
+    },
+    {
+      "bytes": 23891,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:17:58+00:00",
+      "path": "plots/figure_006/figure_006_zdc_offline_energy_sums.png",
+      "role": "graphic directly included by note",
+      "sha256": "57d60ee2ed381d72954a47f35e971e46ee935093dc52d1e739d88db53845d444"
+    },
+    {
+      "bytes": 42983,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:17:58+00:00",
+      "path": "plots/figure_007/figure_007_emptybx_zdc_noise.png",
+      "role": "graphic directly included by note",
+      "sha256": "5501e9695001afc769ca4b729078d2e51bf38fb1eebfd63292e63bc7440cc4b3"
+    },
+    {
+      "bytes": 38257,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:51+00:00",
+      "path": "plots/figure_008/figure_008_gap_pass_fail_event_shape.png",
+      "role": "graphic directly included by note",
+      "sha256": "835b43e041495f34bd68e91bedbdb912b363b1404052a87bb0253afd15b63a2b"
+    },
+    {
+      "bytes": 27851,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:51+00:00",
+      "path": "plots/figure_009/figure_009_emptybx_hf_emax_noise.png",
+      "role": "graphic directly included by note",
+      "sha256": "c854da54be3d415125eccdfce98b1a2306d29d1f714dfbbb1651db6a35089906"
+    },
+    {
+      "bytes": 102953,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:20+00:00",
+      "path": "plots/figure_020/local_pthat0_event_efficiency_diagnostic.png",
+      "role": "graphic directly included by note",
+      "sha256": "0ef2a5bd00ec96fe6f2e4ecc75c7adf351cac1f0920dfa613783e6d2b5da201f"
+    },
+    {
+      "bytes": 113614,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:24+00:00",
+      "path": "plots/figure_020/local_pthat0_d0_reco_efficiency_diagnostic.png",
+      "role": "graphic directly included by note",
+      "sha256": "dde767e804d54eef1513e5047488d9da3bed7292e7e711714780ee65e10aec47"
+    },
+    {
+      "bytes": 24975,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:51+00:00",
+      "path": "plots/data_plot_001/data_plot_001_inclusive_d0_mass.png",
+      "role": "graphic directly included by note",
+      "sha256": "9d997e320c67e64ae34ad68ec92c5bb9ac34bef193fa6ff9e435c8ec509f5fb6"
+    },
+    {
+      "bytes": 26130,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:54+00:00",
+      "path": "plots/d0_peak_plots/d0_peak_data_nominal_inclusive.png",
+      "role": "graphic directly included by note",
+      "sha256": "3f43adb00199393c80347ac782f8896ba99ff358ce530c36b38c7c9ae1c5229e"
+    },
+    {
+      "bytes": 77245,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:55+00:00",
+      "path": "plots/d0_peak_plots/d0_peak_data_nominal_analysis_bins.png",
+      "role": "graphic directly included by note",
+      "sha256": "f39a92d15fe353f8402698e8e4a8883896fca4dd12194c508ff3adb7c2ff7fc1"
+    },
+    {
+      "bytes": 32895,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T10:18:55+00:00",
+      "path": "plots/d0_peak_plots/d0_peak_data_mc_nominal_overlay.png",
+      "role": "graphic directly included by note",
+      "sha256": "a01ea2c74885c333003bffb990fcdad2638e67080d2248fc2db8fafc6da3d845"
+    },
+    {
+      "bytes": 139487,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-18T22:43:13+00:00",
+      "path": "plots/figure_017_018/figure_017_018_reforest_track_diagnostic_rescue_exact39.png",
+      "role": "graphic directly included by note",
+      "sha256": "a1f5b140b67c4daa419514206de471dc01385bcd53fa0fc28fe4cb1dd18f5b0f"
+    },
+    {
+      "bytes": 137322,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:39:54+00:00",
+      "path": "plots/figure_017_018/figure_017_018_reforest_track_diagnostic_rescue_exact55.png",
+      "role": "graphic directly included by note",
+      "sha256": "07249a4e618548ef89f873c392f48ead18f2f3d13b4d49f80792dd14b659d7e2"
+    },
+    {
+      "bytes": 123254,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:27+00:00",
+      "path": "plots/figure_037_043/local_pthat0_d0_pt_y_reweighting_diagnostic.png",
+      "role": "graphic directly included by note",
+      "sha256": "8c6becd1a5092c5ae97deee21b1ad5ac222f72b8575f291de3ab021dfc1ee178"
+    },
+    {
+      "bytes": 240024,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:40:03+00:00",
+      "path": "plots/figure_037_043/local_pthat0_track_multiplicity_reweighting_diagnostic.png",
+      "role": "graphic directly included by note",
+      "sha256": "1f1b06cead8f8574229a73e0c00000b71b2c21be2e7de5752a003965bcc62381"
+    },
+    {
+      "bytes": 177392,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:58:15+00:00",
+      "path": "plots/figure_050_052/local_pthat0_dca_template_readiness_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "4fcab27f3d7834706a72d187f2844970709f93866083730071017f7cb6f4c6f1"
+    },
+    {
+      "bytes": 113489,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:32+00:00",
+      "path": "plots/figure_050_052/local_pthat0_prompt_fraction_diagnostic.png",
+      "role": "graphic directly included by note",
+      "sha256": "b92f93e88eada87de60ec947c42f4e6e9d2bc082b76807b4726c8da36144a055"
+    },
+    {
+      "bytes": 67385,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-25T12:20:44+00:00",
+      "path": "plots/figure_050_052/final_dls3d_prompt_fraction_fit_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "02273c2a90ac1f81ce5d24a66105b11fbb9f6b8a34ab8eb3d48abf9ee9f62d47"
+    },
+    {
+      "bytes": 155621,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:40+00:00",
+      "path": "plots/figure_053_055/final_systematics_validation_component_heatmap.png",
+      "role": "graphic directly included by note",
+      "sha256": "58bfeba6b82d775ed515c967adb5baec60a08370a182a2c9f249c991660d0a46"
+    },
+    {
+      "bytes": 128723,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:39+00:00",
+      "path": "plots/figure_053_055/final_systematics_validation_totals.png",
+      "role": "graphic directly included by note",
+      "sha256": "49a2d9f8fec984a93ef9072d8a1abe4a3a6198cca01bfec9bb2d47cbf29b4467"
+    },
+    {
+      "bytes": 129367,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:57+00:00",
+      "path": "plots/figure_058_064/final_theory_comparison_ratio_slots.png",
+      "role": "graphic directly included by note",
+      "sha256": "dec9d6c50a2661f0c866c6f08dd0d39fedd12cc53dcc053d9dbd768acbf2bb37"
+    },
+    {
+      "bytes": 224039,
+      "category": "note_graphic",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:50+00:00",
+      "path": "plots/figure_058_064/theory_prediction_digitized_fig64_dashboard.png",
+      "role": "graphic directly included by note",
+      "sha256": "38035143839bbd3fd151b696777bcff690bcc2185a0907e957102784d445d211"
+    },
+    {
+      "bytes": 87762,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:37:58+00:00",
+      "path": "plots/final_an_paper/figure_00_topology_schematic.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "29eed9165bf12ed2674cb5806862e22c7767fce6f9a6451d2813e533226169af"
+    },
+    {
+      "bytes": 82576,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:02+00:00",
+      "path": "plots/final_an_paper/figure_01_measurement_flow.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "796b000a100c6f9d5276c756b12f69b5827ace63ebb06a076f3439f3b22142cc"
+    },
+    {
+      "bytes": 75823,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:04+00:00",
+      "path": "plots/final_an_paper/figure_02_run_certification_coverage.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "421d6ea8821288c55a4da36301f868c1ca62b6f205ab0e1ac51f7bd8f88a9ea7"
+    },
+    {
+      "bytes": 138706,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:31+00:00",
+      "path": "plots/final_an_paper/figure_15_trigger_lumi_algebra_closure.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "bbfd2baa807e51acd4fc24ed170485e987d964f3e910d7a998ab31d0b1b95be0"
+    },
+    {
+      "bytes": 69856,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:30+00:00",
+      "path": "plots/final_an_paper/figure_12_normalization_summary.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "7f213f30ce1d1bac45456a83459de6e93b0b0eb209cc6ed16a920ff4bcedd0e4"
+    },
+    {
+      "bytes": 61405,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:09+00:00",
+      "path": "plots/final_an_paper/figure_04_final_binning_map.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "54d0e7dadc6732d9f1d3dea3ac766da8317f52a6e45aa2bc3479525dbfeaf933"
+    },
+    {
+      "bytes": 170834,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:08+00:00",
+      "path": "plots/final_an_paper/figure_03_correction_factor_maps.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "2fbd79186c87752b139496f9ea457e51d7ce845026abd073e8c1a4b557698a0d"
+    },
+    {
+      "bytes": 127637,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:25+00:00",
+      "path": "plots/final_an_paper/figure_09_mc_efficiency_closure.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "558dd8eae1d56e7e0dc968c2c374630641bac1c659e688926668c04987cb6376"
+    },
+    {
+      "bytes": 266187,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:12+00:00",
+      "path": "plots/final_an_paper/figure_09_mass_fit_examples.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "c80721e6fa5ddc47f2ac4b17cb8cce74efbb674596e3f5ff99ac5ec2f32f3957"
+    },
+    {
+      "bytes": 81540,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:09+00:00",
+      "path": "plots/final_an_paper/figure_04_raw_yield_summary.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "f2354112ec90bf7bc958d875f14e9fc316e12e59c97b4f7c1bbe757ac726acfc"
+    },
+    {
+      "bytes": 93196,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:10+00:00",
+      "path": "plots/final_an_paper/figure_05_raw_yield_variations.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "3779c7d96878e1ef185b3c9499458905e84958b2423c675773efbeaf74c17e1f"
+    },
+    {
+      "bytes": 126316,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:13+00:00",
+      "path": "plots/final_an_paper/figure_06_prompt_fraction_summary.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "f2b3e5d691fa53f2e35ab1d2ad7eadc0470dd0cc9c89de4d5efc5576bb18703d"
+    },
+    {
+      "bytes": 152067,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:15+00:00",
+      "path": "plots/final_an_paper/figure_13_prompt_fraction_stress_test.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "ac0ece8f9fb61c1c6f2266c11a1b6f15379fbd2a453580a0fe68feb1a352e9d3"
+    },
+    {
+      "bytes": 203546,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:19+00:00",
+      "path": "plots/final_an_paper/figure_11_dls3d_fit_examples.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "6073efeda1df18e097fc251375c4e18e5f724a752955cf455e4351ddd566dfef"
+    },
+    {
+      "bytes": 73966,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:26+00:00",
+      "path": "plots/final_an_paper/figure_12_small_corrections_policy.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "f53d85776267a4e2b67224a9b71d4a7a26c3d6d9e9f1686daff4846f17cb857c"
+    },
+    {
+      "bytes": 155843,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:22+00:00",
+      "path": "plots/final_an_paper/figure_16_systematics_correlation_matrix.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "76b6239140f6e7c38c8bebe1e4c905adf3a2f8a1fdce99045d4baefc3064f068"
+    },
+    {
+      "bytes": 133015,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:17+00:00",
+      "path": "plots/final_an_paper/figure_14_prompt_uncertainty_accounting.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "87a428b598b3a349992225a3937089cd5dab27bdc37aa125742af4848689a037"
+    },
+    {
+      "bytes": 140578,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:20+00:00",
+      "path": "plots/final_an_paper/figure_07_systematics_breakdown.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "2c97e8bbeb0742ff6937d51fb3bde96bca7b3b94d7edfc3a6040fdc94eb2a372"
+    },
+    {
+      "bytes": 112201,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:24+00:00",
+      "path": "plots/final_an_paper/figure_08_hf_threshold_response.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "d314350c4792f8c75764604edc477ea655c7adb2bf9e1d347966785bd296d2c3"
+    },
+    {
+      "bytes": 87944,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:06+00:00",
+      "path": "plots/final_an_paper/figure_02_final_cross_sections.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "24428fa8fd5ce0497f26f877bf402b02ce062b876a757831c8109e71db8e41cc"
+    },
+    {
+      "bytes": 66028,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:28+00:00",
+      "path": "plots/final_an_paper/figure_11_reflected_topology_ratios.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "608f8bf9b1ceefc4ecc003ca49fd5c2292dee350072913ce43b47048b8d75d6e"
+    },
+    {
+      "bytes": 89448,
+      "category": "figure_preview",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:38:28+00:00",
+      "path": "plots/final_an_paper/figure_10_theory_ratio_diagnostic.png",
+      "role": "PNG companion for note PDF figure",
+      "sha256": "76f656a50bd1055927d2021c5d706ce2b132ec40aea6111abcbd8fb920d42db9"
+    },
+    {
+      "bytes": 5821,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 40,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "bin_rows",
+          "bin_table_csv",
+          "bin_table_csv_sha256",
+          "bril_crosscheck_csv",
+          "bril_crosscheck_csv_sha256",
+          "campaign_tag",
+          "contract_final_luminosity_nb_inv",
+          "contract_final_luminosity_relative_uncertainty",
+          "dashboard_png",
+          "dashboard_png_sha256",
+          "dashboard_status",
+          "denominator_sidecar_submission_status",
+          "denominator_sidecar_submitted_task_count",
+          "derived_highpt_hfet_scale_factor",
+          "family_rows",
+          "family_table_csv",
+          "family_table_csv_sha256",
+          "good_zdc_bril_mismatch_resolution",
+          "good_zdc_lumisections"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-23T13:01:52+00:00",
+      "path": "master_agent/real_cern_derivation_run_2026-06-15/derived_datasets/lumi_prescale_promotion/lumi_prescale_official_convention_20260623_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "7ed2dd0e2864f38406d0654231ac2f3571ba661eeabdb672c7c81df8930f5da3"
+    },
+    {
+      "bytes": 3683,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 30,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "commands_txt",
+          "commands_txt_sha256",
+          "good_zdc_json",
+          "good_zdc_json_sha256",
+          "good_zdc_lumisections",
+          "good_zdc_runs",
+          "missing_lumisections_csv",
+          "missing_lumisections_csv_sha256",
+          "normalization_constants",
+          "normalization_constants_sha256",
+          "normtag_rows_with_reduced_nls",
+          "promotion_status",
+          "raw_byls_sha256",
+          "raw_hfet_nls",
+          "raw_hfet_recorded_nb",
+          "raw_hfoc_nls",
+          "raw_hfoc_recorded_nb",
+          "raw_missing_lumisections_vs_good_zdc",
+          "raw_pltzero_nls"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-19T19:16:01+00:00",
+      "path": "master_agent/real_cern_derivation_run_2026-06-15/parallel_agents/remote_bril_good_zdc_lumi/remote_bril_good_zdc_lumi_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "c008b2102a9f118e3e0c3329ff6d25447413c648effc0e0d94b8a33258857a85"
+    },
+    {
+      "bytes": 113984,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:45:58+00:00",
+      "path": "output/analysis_note/final_correction_inputs_twiki_primary_dls3d_prompt_fraction.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "ab2456a6256757a68ceaf764bbeb46cd03a5c8195c82d0630610abd12b6d361b"
+    },
+    {
+      "bytes": 15250,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 183,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "all_ready",
+          "blocked_bins",
+          "blocked_ingredient_cells",
+          "blocker_summary_rows",
+          "efficiency_promotion_blocked_rows",
+          "efficiency_promotion_d0_ready_bins",
+          "efficiency_promotion_event_ready_bins",
+          "efficiency_promotion_gate_rows",
+          "efficiency_promotion_gate_summary",
+          "efficiency_promotion_gate_summary_sha256",
+          "efficiency_promotion_partial_or_diagnostic_rows",
+          "efficiency_promotion_promoted_final_rows",
+          "efficiency_promotion_total_missing_fields",
+          "figure005_seed_leading_track_events_pt_ge_8",
+          "figure005_seed_leading_track_seed_events",
+          "figure005_seed_leading_track_summary",
+          "figure005_seed_leading_track_summary_sha256",
+          "figure005_seed_leading_track_values",
+          "figure005_trigger_lumi_promotion_blocked_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T19:41:52+00:00",
+      "path": "output/analysis_note/final_correction_stack_readiness_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "8dca74347e3f85bef346eeee67e417a07287fef8cdf88fd27fc893c5d11c2c78"
+    },
+    {
+      "bytes": 3679,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:54+00:00",
+      "path": "output/analysis_note/final_cross_section_preflight_report.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "7156283c14c0e508d29200b46a751ad04a628a945bb398bab9cd49b5028ff6df"
+    },
+    {
+      "bytes": 348,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 8,
+        "top_level_keys": [
+          "all_ready",
+          "blocked_rows",
+          "compute_requested",
+          "input",
+          "preflight_report",
+          "ready_rows",
+          "template",
+          "total_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T19:41:54+00:00",
+      "path": "output/analysis_note/final_cross_section_preflight_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d58ae716117d32f9606579786b365ec2c37243493f7d5d6da314c2f6b10e92c9"
+    },
+    {
+      "bytes": 411,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 8,
+        "top_level_keys": [
+          "all_ready",
+          "blocked_rows",
+          "compute_requested",
+          "input",
+          "preflight_report",
+          "ready_rows",
+          "template",
+          "total_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T15:46:28+00:00",
+      "path": "output/analysis_note/final_cross_section_preflight_twiki_primary_dls3d_prompt_fraction_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "41189d08588269cbb33499695375e36d5f2f4aaf37f8da51d8eed47e9fc8e2fa"
+    },
+    {
+      "bytes": 5748,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:54+00:00",
+      "path": "output/analysis_note/final_cross_sections.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "0028f49c83d251c0096a6696baa2ffcb5be81c8406a3c9d298fc14e8ddd112c6"
+    },
+    {
+      "bytes": 790,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 9,
+        "top_level_keys": [
+          "cross_section_max_nb_per_GeV",
+          "cross_section_min_nb_per_GeV",
+          "nonzero_cross_section_rows",
+          "output_tex",
+          "prompt_fraction_strategy_counts",
+          "rows",
+          "source_csv",
+          "status",
+          "topology_counts"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T19:41:54+00:00",
+      "path": "output/analysis_note/final_cross_sections_note_table_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "db4ec42966979ad3eb4b2c4592a64ef493b0f8ac821c84c4463e140b992d99b0"
+    },
+    {
+      "bytes": 875,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 10,
+        "top_level_keys": [
+          "branching_fraction",
+          "branching_fraction_rel_unc",
+          "final_plot",
+          "final_table",
+          "formula",
+          "input",
+          "particle_antiparticle_factor",
+          "rows",
+          "systematic_policy",
+          "units"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T19:41:54+00:00",
+      "path": "output/analysis_note/final_cross_sections_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "20b6006d046cce9e76ce22443b9b6f51565aaeea96358f779dda2a1ca266a22f"
+    },
+    {
+      "bytes": 16076,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-24T20:55:59+00:00",
+      "path": "output/analysis_note/final_emd_pileup_input_promotion_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "0ccc06519f33f9db52d46f23e9089e8ec3221c61f28be128eebe855d773835a2"
+    },
+    {
+      "bytes": 3309,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 26,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "attempted_final_bins",
+          "blocking_reasons",
+          "emd_pileup_fields_ready_after",
+          "emd_pileup_fields_ready_before",
+          "emd_pileup_missing_required_fields",
+          "emd_pileup_missing_required_fields_before",
+          "input_files",
+          "nominal_cross_section_multiplier",
+          "nominal_f_EMDPU",
+          "outputs",
+          "promoted_rows",
+          "promotion_status",
+          "readiness_bin_rows",
+          "readiness_blocked_final_derivation_rows",
+          "readiness_promotion_status",
+          "relative_cross_section_shift_if_variation",
+          "source_context",
+          "strict_preflight_blocked_rows",
+          "strict_preflight_ready_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-24T20:55:59+00:00",
+      "path": "output/analysis_note/final_emd_pileup_input_promotion_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "bb0901b79f58dd0bd0c381455be73bebe8abf66e41c0425aa555ae12db1cf107"
+    },
+    {
+      "bytes": 9871,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:53+00:00",
+      "path": "output/analysis_note/final_hf_threshold_systematic_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "59ac786fe004eafc675a52a1c59646e668c46a5ecf68a85d3dc0765e28be92ab"
+    },
+    {
+      "bytes": 53547,
+      "category": "strict_input",
+      "csv_rows": 162,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:53+00:00",
+      "path": "output/analysis_note/final_hf_threshold_systematic_scan.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "5488bd301bf9b0d8d7639395b8bf3e8166bc9532400f5796b4f5fbf5ce84bdca"
+    },
+    {
+      "bytes": 4164,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 26,
+        "top_level_keys": [
+          "accepted_nonzero_final_bins",
+          "an_total_policy",
+          "audit_rows",
+          "calculator_update",
+          "covered_nonzero_final_bins",
+          "final_bins",
+          "hfeminforgap_component_rows",
+          "inputs",
+          "max_all_threshold_envelope_bin_id",
+          "max_all_threshold_envelope_rel",
+          "max_nonzero_threshold_envelope_bin_id",
+          "max_nonzero_threshold_envelope_over_an_total",
+          "max_nonzero_threshold_envelope_rel",
+          "nonzero_final_bins",
+          "outputs",
+          "policy_marker",
+          "policy_override_nonzero_bins",
+          "promotion_status",
+          "remaining_blockers",
+          "review_needed_bins"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T19:41:53+00:00",
+      "path": "output/analysis_note/final_hf_threshold_systematic_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "42fd904446b29e33a105e606b51d26ac524bfa6702f24c2fd476c2dc6c0f8fac"
+    },
+    {
+      "bytes": 8653,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:25+00:00",
+      "path": "output/analysis_note/final_hydjet_contamination_promotion_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "fcab434c315eaee4ecd99cac878623762ca6164bb91af7c07c3d706bbf330b74"
+    },
+    {
+      "bytes": 2561,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 10,
+        "top_level_keys": [
+          "additional_calculator_rel_unc",
+          "bin_policy",
+          "central_correction_factor",
+          "central_raw_yield_subtraction",
+          "hydjet_event_loop",
+          "outputs",
+          "promotion_status",
+          "reason_no_extra_calculator_term",
+          "source_an_policy",
+          "status"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T01:03:25+00:00",
+      "path": "output/analysis_note/final_hydjet_contamination_promotion_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "572aeac354b74fc7d2ccb64fcb885066053ccdf1e619e97371d3d29c1d27e68c"
+    },
+    {
+      "bytes": 13373,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:58:06+00:00",
+      "path": "output/analysis_note/final_mc_efficiency_systematic_sidecar.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d5f5aff80b8f2b4cbdc6f9f65a79e0721a4c1c27cdd368af9df02e386f81700b"
+    },
+    {
+      "bytes": 4087,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 22,
+        "top_level_keys": [
+          "bins_covered_by_existing_systematic",
+          "bins_raised_to_mc_efficiency_closure_envelope",
+          "calculator_policy",
+          "efficiency_gate_prior_remaining_blockers",
+          "final_bins",
+          "final_input_systematic_values_updated",
+          "input_files",
+          "local_ntrack_reweighting_rows",
+          "local_ntrack_sparse_data_bins",
+          "local_pt_y_reweighting_diagnostic_rows",
+          "local_pt_y_reweighting_finite_weight_rows",
+          "mapped_official_mc_rows",
+          "max_contract_alt_abs_shift_rel",
+          "max_contract_alt_over_existing_systematic",
+          "max_promoted_minus_baseline_rel_unc",
+          "max_promoted_systematic_rel_unc",
+          "official_mc_efficiency_rows",
+          "outputs",
+          "promotion_status",
+          "remaining_blockers"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T17:58:07+00:00",
+      "path": "output/analysis_note/final_mc_efficiency_systematic_sidecar_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "ac7dbd444d114b091a2d3281f2925d3648d7996e8a97d33c40e6e6509b50fe97"
+    },
+    {
+      "bytes": 4084,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 26,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "attempted_final_bins",
+          "final_roofit_package_fits_converged",
+          "final_roofit_package_promotion_status",
+          "final_roofit_package_status",
+          "final_roofit_package_workspaces_created",
+          "input_files",
+          "max_raw_yield_syst_envelope_rel_percent",
+          "median_raw_yield_syst_envelope_rel_percent",
+          "nominal_converged_covqual3_bins",
+          "old_final_cross_sections_snapshot",
+          "outputs",
+          "promoted_rows",
+          "promotion_status",
+          "raw_yield_fields_ready_after",
+          "raw_yield_fields_ready_before",
+          "raw_yield_missing_required_fields",
+          "raw_yield_policy_id",
+          "raw_yield_policy_status",
+          "scaffold_modified"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T14:17:43+00:00",
+      "path": "output/analysis_note/final_raw_yield_input_promotion_twiki_primary_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "9e7c095baf690e444bd1da9068ec8057b8e4810d0b46d952d00b1ff45abd3e1f"
+    },
+    {
+      "bytes": 670,
+      "category": "strict_input",
+      "csv_rows": 2,
+      "exists": true,
+      "mtime_utc": "2026-06-26T00:30:54+00:00",
+      "path": "output/analysis_note/final_raw_yield_mc_swapped_template_proxy.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "7f8593c9f6c96991cf9e7d63077a48865a982d6ab8481eb8e359177b9a4c42e2"
+    },
+    {
+      "bytes": 1156,
+      "category": "strict_input",
+      "csv_rows": 2,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:39:50+00:00",
+      "path": "output/analysis_note/final_run_period_certification_json_summary.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "a9f37482ab8383d8c2ddbca5c01c505fb6193b4f73e699d402ea33db6cda960a"
+    },
+    {
+      "bytes": 3535,
+      "category": "strict_input",
+      "csv_rows": 9,
+      "exists": true,
+      "mtime_utc": "2026-06-30T15:34:52+00:00",
+      "path": "output/analysis_note/final_symmetry_ratio_diagnostic.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "8ddbb149c555091edbd053ad21fe32e50437a09f488c52b450898e07febcae8a"
+    },
+    {
+      "bytes": 6804,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_absolute_covariance_matrix.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "8914c22f0501c7ab06f01b4053468484aa2a72ee26db6761e9d972825c548702"
+    },
+    {
+      "bytes": 6874,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_correlation_matrix.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "623e435ea16c7473f191b5d9dc0acfbfe9b15d7121d0d18d1f9393a4b0495b3e"
+    },
+    {
+      "bytes": 1199,
+      "category": "strict_input",
+      "csv_rows": 10,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_correlation_model.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "3a7bb8b98e58a043e3164f4f4036a0322eef8cacbdafbf9681732282e189a4a5"
+    },
+    {
+      "bytes": 1074,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 13,
+        "top_level_keys": [
+          "absolute_covariance_csv",
+          "bins",
+          "correlation_figure",
+          "correlation_matrix_csv",
+          "correlation_model_csv",
+          "diagonal_matches_printed_final_syst_max_abs_rel",
+          "max_abs_offdiagonal_correlation",
+          "mean_abs_offdiagonal_correlation",
+          "policy",
+          "prompt_profile_policy",
+          "reconciliation_csv",
+          "relative_covariance_csv",
+          "status"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_covariance_model_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "2c48045ed1e6392e674e4c60c169b5e2fd6ab3999938e29fe555d9067fc02b40"
+    },
+    {
+      "bytes": 3454,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 25,
+        "top_level_keys": [
+          "accepted_scope_requested",
+          "attempted_final_bins",
+          "branching_fraction_rel_unc_subsumed_by_an_total",
+          "calculator_policy",
+          "input_files",
+          "outputs",
+          "paper_target_rows",
+          "paper_total_statistical_rows",
+          "paper_total_systematic_rows",
+          "prior_blocking_reasons_superseded_by_accepted_an_total",
+          "promoted_rows",
+          "promotion_status",
+          "strict_preflight_blocked_rows_before",
+          "strict_preflight_ready_rows_before",
+          "systematic_fields_ready_after",
+          "systematic_fields_ready_before",
+          "systematic_missing_required_fields",
+          "systematic_missing_required_fields_before",
+          "systematic_scaffold_bin_rows",
+          "systematic_scaffold_blocked_bin_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-25T16:08:47+00:00",
+      "path": "output/analysis_note/final_systematics_input_promotion_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d03a7936972e7d960b4f7b9a954f5275b9f92f66282735b2ce8beef832d4b5e0"
+    },
+    {
+      "bytes": 3855,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_reconciliation_table.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "6d27b40c359c7dcf427d89f10fdcb59592ee93616e31c781f957a8e2893384f6"
+    },
+    {
+      "bytes": 6037,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/final_systematics_relative_covariance_matrix.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "835558acc487ed636700d10a8ccb42bc80bd5693149aa60148cbf8e9c4dbc475"
+    },
+    {
+      "bytes": 5457,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:39+00:00",
+      "path": "output/analysis_note/final_systematics_validation_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "f9e5ad162cd6e0bd659b7c4bdd4b0eca9099d7424e8a74fac373e83269389150"
+    },
+    {
+      "bytes": 28763,
+      "category": "strict_input",
+      "csv_rows": 360,
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:39+00:00",
+      "path": "output/analysis_note/final_systematics_validation_component_matrix.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "bf95a670ab8e1e6ff28e2359bdfdac774769f65b834288c53059ae4cb4f6a155"
+    },
+    {
+      "bytes": 291,
+      "category": "strict_input",
+      "csv_rows": 2,
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:46:39+00:00",
+      "path": "output/analysis_note/final_systematics_validation_note_table.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "34c0203899ff065d2aba3758216ac2da887b5f99e3c5ec01fa22e6f7d49d7b40"
+    },
+    {
+      "bytes": 4494,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 32,
+        "top_level_keys": [
+          "calculator_policy",
+          "final_bins",
+          "final_envelope_above_an_total_rows",
+          "final_envelope_below_an_total_rows",
+          "final_envelope_equal_an_total_rows",
+          "final_envelope_rows",
+          "input_files",
+          "largest_component_name_counts",
+          "max_final_envelope_lift_over_an_total_percent",
+          "max_promoted_minus_paper_total_abs_percent",
+          "max_quadrature_minus_total_abs_percent",
+          "max_total_statistical_percent",
+          "max_total_systematic_percent",
+          "min_final_envelope_lift_over_an_total_percent",
+          "min_total_statistical_percent",
+          "min_total_systematic_percent",
+          "outputs",
+          "paper_target_rows",
+          "paper_total_statistical_rows",
+          "paper_total_systematic_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T17:46:40+00:00",
+      "path": "output/analysis_note/final_systematics_validation_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d1fed6ec4ee3f5cd765f326114718781df2ada606a5b23c6925df02a60d64447"
+    },
+    {
+      "bytes": 17220,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:03:55+00:00",
+      "path": "output/analysis_note/final_theory_comparison_slots.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "2322d50a7d0411f74cc3a46f6ba8c21748113386be0183d32a04382e6652e9ec"
+    },
+    {
+      "bytes": 3912,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 22,
+        "top_level_keys": [
+          "data_nonzero_bins",
+          "data_ready_bins",
+          "data_zero_central_bins",
+          "digitized_source_an_fig64_final_bin_model_rows",
+          "digitized_source_an_fig64_theory_tables_found",
+          "expected_model_slots",
+          "final_bins",
+          "input_sha256",
+          "machine_readable_theory_tables_found",
+          "max_data_cross_section_nb_per_GeV",
+          "min_nonzero_data_cross_section_nb_per_GeV",
+          "nominal_theory_model",
+          "outputs",
+          "policy_marker",
+          "promotion_status",
+          "ratio_ready_bins",
+          "required_next_inputs",
+          "status",
+          "theory_emd_no_breakup_ready_bins",
+          "theory_emd_no_breakup_tables_found"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T01:03:57+00:00",
+      "path": "output/analysis_note/final_theory_comparison_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d58b249315839a48192891bd40f3fd338e0f98cc060020c808aaf46cf6e7a4c4"
+    },
+    {
+      "bytes": 12991,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T19:41:16+00:00",
+      "path": "output/analysis_note/final_trigger_lumi_prescale_input_promotion_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "3eddf06e476894be978e134f0ad8d555e27fdf8277ee893e483d894bf4bc100c"
+    },
+    {
+      "bytes": 4043,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/prompt_corrected_observable_comparison.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "ab6c2e349f7566f95dd215f5d305dd3755135c0a6d0572da7e96b80c766cbe9d"
+    },
+    {
+      "bytes": 410,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 7,
+        "top_level_keys": [
+          "comparison_csv",
+          "max_abs_relative_shift_percent",
+          "max_prompt_fraction",
+          "min_prompt_fraction",
+          "reported_observable",
+          "rows",
+          "source_an_central_convention"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/prompt_corrected_observable_comparison_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "a774aa7308d9d268e9c35ae47675919108beb8d8f0058ce375222177f9e25fc7"
+    },
+    {
+      "bytes": 10365,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/prompt_fraction_uncertainty_accounting.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "ad037f93db90e83340bc01c9b26f3a6db3033886b5c0be42910dae4164315466"
+    },
+    {
+      "bytes": 2047,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 14,
+        "top_level_keys": [
+          "accepted_systematic_column_policy",
+          "machine_readable_columns",
+          "max_dls3d_profile_down_bin",
+          "max_dls3d_profile_down_percent",
+          "max_dls3d_profile_up_bin",
+          "max_dls3d_profile_up_percent",
+          "profile_up_exceeds_accepted_syst_count",
+          "profile_up_exceeds_accepted_syst_rows",
+          "prompt_uncertainty_csv",
+          "rows",
+          "source_an_prompt_component_percent_max",
+          "source_an_prompt_component_percent_min",
+          "zero_lower_envelope_count",
+          "zero_lower_envelope_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/prompt_fraction_uncertainty_accounting_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "f807f919141b6c7443c447c1766a91ba7626f194a8b358cb010b60ee01e79beb"
+    },
+    {
+      "bytes": 3205,
+      "category": "strict_input",
+      "csv_rows": 7,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/source_an_rebuilt_delta_table.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "e037d6326d947d0e78eb443174268b63cf50a32b9020d6e2fddb7150ebbe5eea"
+    },
+    {
+      "bytes": 579,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 7,
+        "top_level_keys": [
+          "csv",
+          "extra_rows",
+          "required_reviewer_rows_present",
+          "rows",
+          "status",
+          "table_tex",
+          "theory_scope"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/source_an_rebuilt_delta_table_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d5d3a3fbe1d4f8507c0a9177017f207b07d0a0cb4eea0169e0afcf4fff06ff52"
+    },
+    {
+      "bytes": 4404,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/trigger_lumi_algebra_closure.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "df56191ba16a354ca915131e661b262e4f782e6b2cc831c44fc0094db778ecda"
+    },
+    {
+      "bytes": 1134,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 19,
+        "top_level_keys": [
+          "csv",
+          "figure",
+          "highpt_hfet_scale",
+          "highpt_product_check_nb_inv",
+          "highpt_rebuilt_lumi_nb_inv",
+          "highpt_rows",
+          "highpt_source_pre_hfet_lumi_nb_inv",
+          "lowpt_effective_lumi_nb_inv",
+          "lowpt_rows",
+          "max_abs_denominator_ratio_minus_one",
+          "remote_bril_commands",
+          "remote_bril_crosscheck_role",
+          "representative_bin",
+          "representative_denominator_ratio",
+          "representative_rebuilt_norm_factor_nb_inv",
+          "representative_source_norm_factor_nb_inv",
+          "rows",
+          "status",
+          "table_tex"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:54+00:00",
+      "path": "output/analysis_note/trigger_lumi_algebra_closure_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "18f6ca6e0a2cf64d33563268a3306f3350fceb384b79132c324c136ccdf75696"
+    },
+    {
+      "bytes": 2614,
+      "category": "strict_input",
+      "csv_rows": 6,
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:16:35+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_an_style_validation.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "e4889957ee14a1f49d2bd243cb9f2491426d4426aecf5f7d4ab7d5341ae4915a"
+    },
+    {
+      "bytes": 210380,
+      "category": "strict_input",
+      "csv_rows": 1512,
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:18:31+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_fit_overlay_histograms.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "6d8766b7ebf4098b7774c37929444e2b62c40043fccee5a540f407b94015a168"
+    },
+    {
+      "bytes": 6087,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:18:31+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_fit_results.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "96933a67c4c24eec052f299c48f158cef6f4f781d3a31fae195d20de8cd73165"
+    },
+    {
+      "bytes": 7152,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_stress_test.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "c353fdc93b62a99393f479ed82ddbca9d31c32ddf4f5adc18081c4b6da32d252"
+    },
+    {
+      "bytes": 567,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 9,
+        "top_level_keys": [
+          "figure",
+          "low_prompt_count",
+          "low_prompt_rows",
+          "low_prompt_threshold",
+          "max_adopted_prompt_fraction",
+          "min_adopted_prompt_fraction",
+          "policy",
+          "rows",
+          "stress_csv"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_stress_test_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "815f8a42c117790540a975d44ac121246223b148ed9598e67659adbcdad9715c"
+    },
+    {
+      "bytes": 20146,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:45:58+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_strict_input_promotion_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "fe41b8dbc8a34dc088d3cd329c0656bd54fd5e218a15d36b7f059b86bb59480a"
+    },
+    {
+      "bytes": 3165,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 19,
+        "top_level_keys": [
+          "base_input",
+          "base_scaffold",
+          "default_inputs_overwritten",
+          "gate_audit",
+          "gate_status_counts",
+          "outputs_sha256",
+          "policy",
+          "promotion_audit",
+          "prompt_fraction_max",
+          "prompt_fraction_min",
+          "prompt_fraction_rel_unc_max",
+          "prompt_fraction_rel_unc_min",
+          "rows",
+          "scenario_input",
+          "scenario_scaffold",
+          "source_files",
+          "source_sha256",
+          "status",
+          "strategy_counts"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T15:45:58+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_strict_input_promotion_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d235555bb75513cf3d50f62de26346ee0e3be557a4c26ba8d2916bd1fb7d11d1"
+    },
+    {
+      "bytes": 2717,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:16:31+00:00",
+      "path": "output/analysis_note/twiki_primary_dls3d_prompt_fraction_template_audit.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "64bad80de66b8ff30d27334c7d9dc3cfe1a78425340fb68871e398501471a9d9"
+    },
+    {
+      "bytes": 6004,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_model_proof.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "d83545f2ac7c2add5d57abf2a5a0762ffa9b7dd53ce5a27b61c6ef3bef9e9318"
+    },
+    {
+      "bytes": 1451,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 22,
+        "top_level_keys": [
+          "csv",
+          "edge_envelope_rows_ge_25_percent",
+          "edge_table_tex",
+          "formal_full_official_mc_toy_campaign_status",
+          "histogram_counts_available",
+          "histogram_root",
+          "max_raw_yield_syst_envelope_rel_percent",
+          "median_raw_yield_syst_envelope_rel_percent",
+          "nominal_bins_within_1p5x_an_total_stat",
+          "nominal_bins_within_2x_an_total_stat",
+          "nominal_converged_covqual3_bins",
+          "promotion_status",
+          "qa_table_tex",
+          "raw_yield_policy_id",
+          "rows",
+          "sideband_windows_GeV",
+          "signal_window_GeV",
+          "status",
+          "swapped_template_proxy_max_alt_shift_over_stat_unc",
+          "swapped_template_proxy_rows"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-30T20:59:58+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_model_proof_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "6c44fb095d6b53d64ee79f5b96ba2edacca7347c28a6457dfa94229e10e33c9e"
+    },
+    {
+      "bytes": 8591,
+      "category": "strict_input",
+      "csv_rows": 18,
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:53+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/twiki_primary_raw_yield_frozen_policy.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "58356df4b9e9631c48efad5e4e6cbf39b391f9276e44ae2b87dc0ddeab893ec1"
+    },
+    {
+      "bytes": 6310,
+      "category": "strict_input",
+      "exists": true,
+      "json_summary": {
+        "top_level_key_count": 35,
+        "top_level_keys": [
+          "an_targets",
+          "an_targets_sha256",
+          "baseline_csv",
+          "baseline_csv_sha256",
+          "bins_total",
+          "failed_or_excluded_variations",
+          "histogram_root",
+          "histogram_root_sha256",
+          "largest_envelope_bins",
+          "max_envelope_over_stat_unc",
+          "max_raw_yield_syst_envelope_rel_percent",
+          "median_envelope_over_stat_unc",
+          "median_raw_yield_syst_envelope_rel_percent",
+          "nominal_bins_within_1p5x_an_total_stat",
+          "nominal_bins_within_2x_an_total_stat",
+          "nominal_converged_covqual3_bins",
+          "nominal_median_ratio_to_an_total_stat",
+          "nominal_median_relative_stat_percent",
+          "note_md",
+          "note_md_sha256"
+        ],
+        "top_level_type": "object"
+      },
+      "mtime_utc": "2026-06-26T14:09:53+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/twiki_primary_raw_yield_systematic_envelope_summary.json",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "5d99f0c8201db097b7ea19b3694eb9b2f5bbf66c4e913b1b3a72b5fee41583c1"
+    },
+    {
+      "bytes": 77688,
+      "category": "strict_input",
+      "csv_rows": 198,
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:53+00:00",
+      "path": "output/analysis_note/twiki_primary_raw_yield_systematic_envelope/twiki_primary_raw_yield_systematic_variations.csv",
+      "role": "machine-readable input used by tables or figures",
+      "sha256": "eb6f956958943a99fc302b4f143299bc434afbdf06becad4a03a6da6137b87bd"
+    },
+    {
+      "bytes": 114580,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:59:31+00:00",
+      "path": "scripts/build_rebuilt_an_tables.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "952aee8224fcb172ba5f555851f536304c09d5424f4c12e788cb542a24d49d69"
+    },
+    {
+      "bytes": 54111,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:55:59+00:00",
+      "path": "scripts/make_final_an_paper_plots.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "18ae13a0c61345747bfe362aac444aeb0ee3eb4582309420331aa1b504d1a7f2"
+    },
+    {
+      "bytes": 15580,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:57:23+00:00",
+      "path": "scripts/build_rebuilt_an_freeze_manifest.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "34ec36a68f669723f554621d1af9e7a1206306cce6ec9739d77e9c761ddc23e7"
+    },
+    {
+      "bytes": 20585,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T01:01:43+00:00",
+      "path": "scripts/compute_final_cross_sections.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "f03f671607b93a4b672bbf52f2fc8603bc17d315d745ad53851097c9e3a58df3"
+    },
+    {
+      "bytes": 22654,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:16:39+00:00",
+      "path": "scripts/promote_twiki_primary_raw_yields_to_final_inputs.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "32c850b156cc603b02e33519d147d89813094768847d3d37b2d1a76be908ee0b"
+    },
+    {
+      "bytes": 12568,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:45:53+00:00",
+      "path": "scripts/promote_twiki_primary_dls3d_prompt_fractions_to_scenario.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "88bf147c4c3c66c3603c4b1a357a049bccc843bcd5cb9c14a34d0f1bce95844c"
+    },
+    {
+      "bytes": 25667,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:57:52+00:00",
+      "path": "scripts/build_final_mc_efficiency_systematic_sidecar.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "a8f478c00a66ea96a97904e8c67e967fca1dab6fb5f6f4eebb52cef00d4c96af"
+    },
+    {
+      "bytes": 16995,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-25T16:08:04+00:00",
+      "path": "scripts/promote_systematics_to_final_inputs.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "350fe8a5db0b9ca4821b56c4dc408b6636bf563d09d0be31da15d1597df8990c"
+    },
+    {
+      "bytes": 24728,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T16:30:13+00:00",
+      "path": "scripts/promote_hf_threshold_systematic.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "9fd7cf3a15be5d9c7a9c17b512e8ba7c50c8d0cb745532727e06c3d74f412108"
+    },
+    {
+      "bytes": 14594,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-24T20:55:41+00:00",
+      "path": "scripts/promote_emd_pileup_to_final_inputs.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "b06e5adb0ccd5654b1f55e6297005c1d556f2f34768127d10734027343589206"
+    },
+    {
+      "bytes": 10990,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-25T23:32:17+00:00",
+      "path": "scripts/promote_hydjet_contamination_upper_bound.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "faffb12ed74ca5abc50e5bbb1f0a5c2577d4293f107afe04ced563853410f344"
+    },
+    {
+      "bytes": 37335,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T14:09:25+00:00",
+      "path": "scripts/run_twiki_primary_raw_yield_systematic_envelope.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "5b562f94886024b827efa9d3485ea9c2a093346dc1abade745ac4ba0095fea0f"
+    },
+    {
+      "bytes": 5694,
+      "category": "source_script",
+      "exists": true,
+      "mtime_utc": "2026-06-26T15:18:12+00:00",
+      "path": "scripts/build_twiki_primary_dls3d_prompt_fraction_fit.py",
+      "role": "script required to rebuild tables, figures, or central inputs",
+      "sha256": "982d8e205ce993be280ca40f2417f2e511ca6a83327ebddca46f88116fc31e0d"
+    },
+    {
+      "bytes": 12747,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T12:13:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step01_current_state_inventory.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "a98ed266246ffc2caa0aa980d294a069ad2ef34a1a677aa70d730f6789b4f26a"
+    },
+    {
+      "bytes": 18230,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T12:25:41+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step02_source_of_truth_map.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "fbd8cf717e0b7223db8d8630dd164d3c9d5647338543dc72842ec716a4cdaa90"
+    },
+    {
+      "bytes": 2386,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T12:26:01+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step02a_mass_fit_source_cleanup.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "34f9744918f4d595ad24d49098d8da0be71bbeae2737e95d1e8660b9694014c0"
+    },
+    {
+      "bytes": 2778,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T12:31:52+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step03_front_matter_hardening.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "b85e46f56f6a62524a8ec10313094e3d7f30cdb70498486bd1076042a1847fea"
+    },
+    {
+      "bytes": 2851,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T12:43:51+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step04_section2_roadmap_rewrite.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "72529cf2a2f69ff617afcd6d6e393f33a5e0c67a74aa5bc21517cc390ea20a4e"
+    },
+    {
+      "bytes": 3367,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T13:25:53+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step05_data_certification_luminosity.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "96ae91d506b7e8344cdfda425a5794a970846caeb3743bdc832357d8e193e5fe"
+    },
+    {
+      "bytes": 3442,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T13:35:38+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step06_trigger_zdc_hf_selection.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "e75c19fedbddb059c04626b56c01b4ed1bf161a6a0ff76c643e880d29af9338e"
+    },
+    {
+      "bytes": 3466,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T13:44:45+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step07_d0_reconstruction_candidate_selection.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "0c06c80dd01589d1b6cf6e1968e0b41be3a795becf3723ccf3e73e35b772c596"
+    },
+    {
+      "bytes": 3050,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T13:56:20+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step08_signal_mc_efficiency.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "d62b06362cb67d8efed40eaca9395ad1b36a433abd7d556fe3bd2658e43ccb86"
+    },
+    {
+      "bytes": 3481,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T14:09:14+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step09_raw_yield_extraction.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "bc0642d9292c483146f2099665075ce9c33ec045764bb05a29457b98f86e9079"
+    },
+    {
+      "bytes": 4101,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T14:24:30+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step10_prompt_fraction_dls3d.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "23bc6a314f8f1f0a8a67cbee630ffd14c05368b9e1ac504580e2c4d64332b48e"
+    },
+    {
+      "bytes": 4388,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T14:40:50+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step11_other_corrections.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "62b35d7220fd969760fb35ac394e2e67e822b21635206594925f9a35a0c6505f"
+    },
+    {
+      "bytes": 4803,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T14:56:24+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step12_systematic_uncertainties.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "b0abe505bd833ea92e74d9c153d0b5036ae2a7d3b8d3e72b6856614adbf35576"
+    },
+    {
+      "bytes": 3524,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T15:10:57+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step13_cross_section_calculation.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "4a5a9f09a2b9c942bbb5ab2176e6f1e7718b107b3b424a75d2213a44785e0e55"
+    },
+    {
+      "bytes": 3307,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T15:23:21+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step14_final_results_diagnostics.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "7aa5cef95a640d2906c5c4f44b73fcdf8a1fc0222bfa6784c4255327110688f9"
+    },
+    {
+      "bytes": 3212,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T15:43:33+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step15_appendix_reviewer_closure.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "5fb9c4e2364eb8bdc3c39a3d7cfa1566d608f88c3645580ef386e05be45d1cb5"
+    },
+    {
+      "bytes": 3072,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T15:56:31+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step16_tone_caption_consistency.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "3805522be0b1407ac5389cc1d36d3ed31803b665ae86700c180ec01ad2cdfbab"
+    },
+    {
+      "bytes": 2448,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T16:10:41+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step17_freeze_package_manifest.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "aa54cea5d88697e4763e27fff4e50341315522bf2dc4506467e2a46b0e109bf8"
+    },
+    {
+      "bytes": 5303,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T16:19:54+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step18_reviewer_readiness_pass.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "35a20f75908c41169a705fe1ce344a1a809fc56c9263262c5265c96429b74515"
+    },
+    {
+      "bytes": 2091,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T16:45:04+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step19_stale_blocker_plot_cleanup.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "12b40cd0aa0168144ebaa7dffacd42da0534f738bf2414735b74795309ced54f"
+    },
+    {
+      "bytes": 2994,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:26:28+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step20_editorial_signoff_polish.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "b83e4d2e881dd3cf155ac38776ffec3789ba4c404395b001814425826ed19243"
+    },
+    {
+      "bytes": 2121,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T17:50:29+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step21_pdf_text_visual_review.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "46671a9dd42ec07be3ccc49622c02d3028c17fa5a0434e0a75446102faa903e5"
+    },
+    {
+      "bytes": 2181,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:03:27+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step22_handoff_language_polish.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "c1534f99afaf4655f0f8a74f2488016c69b73451d9323340bf4840c134aa8012"
+    },
+    {
+      "bytes": 2119,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:21:46+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step23_professor_facing_wording.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "a06caf63b9da5aa8e6af362b0ae3bb3201230c23b54ccff8e54184d9ba5026f9"
+    },
+    {
+      "bytes": 2136,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T18:42:20+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step24_reported_observable_definition.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "043423351a649b8f4890bb70cf30847e3379f0de6f4d67df8e8911e60f3657ed"
+    },
+    {
+      "bytes": 2504,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T19:00:27+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step25_prompt_fraction_stress_test.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "5d2a37aa3183ab1fc437238f6b584dafcb2872f631f9cfca235ff199c50fa134"
+    },
+    {
+      "bytes": 2948,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T19:19:44+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step26_prompt_uncertainty_accounting.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "2e47a1a892b25e20bf120cce2e5d467cde069fa4685c41011674f4c536cc7517"
+    },
+    {
+      "bytes": 2579,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T19:36:31+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step27_source_an_delta_bridge.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "205ccd5abd3690110286f7ae8d9ecc7c01a695aeaffcac438643aec0f7c33737"
+    },
+    {
+      "bytes": 2583,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:01:40+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step28_trigger_lumi_algebra.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "52cc90ad64fc4b10f9e125a83c1787d663ab3d82e5fdbf88a292f316dc38026c"
+    },
+    {
+      "bytes": 2551,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:19:45+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step29_raw_yield_model_proof.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "1a0cb01f56e5e80e3cf92d19721690c2a78a8ae14a1155dceff441dce9d90a0c"
+    },
+    {
+      "bytes": 3345,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T20:49:06+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step30_systematics_covariance_model.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "42187841c0b172acd48bce28dcf580b76bf00ba411d993349471a22a03bea04f"
+    },
+    {
+      "bytes": 2887,
+      "category": "step_audit",
+      "exists": true,
+      "mtime_utc": "2026-06-30T21:08:39+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/step_audits/step31_professor_readiness_pass.md",
+      "role": "human-readable rebuild audit trail",
+      "sha256": "2b9d1d5316810ea39db81ec2f31b8f38e8ea0dde0d671c28c769487e12535dce"
+    },
+    {
+      "bytes": 6339,
+      "category": "handoff_doc",
+      "exists": true,
+      "mtime_utc": "2026-06-30T21:07:39+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/reviewer_signoff_packet.md",
+      "role": "professor or reviewer handoff document",
+      "sha256": "31bbafc05e09b52b24f1222056d22828619d5d5fb35eb65c8bc1328aa10677a8"
+    },
+    {
+      "bytes": 3619,
+      "category": "handoff_doc",
+      "exists": true,
+      "mtime_utc": "2026-06-30T21:08:10+00:00",
+      "path": "output/analysis_note/rebuilt_cms_an/professor_handoff_packet.md",
+      "role": "professor or reviewer handoff document",
+      "sha256": "51f8ef448dbbb192265b2c1051335a85b1fae7b7fa4aee7935ea10dbb48d1b72"
+    }
+  ],
+  "final_pdf": "output/analysis_note/rebuilt_cms_an/build/cmsan_24_063_rebuilt.pdf",
+  "generated_utc": "2026-06-30T21:09:03+00:00",
+  "main_tex": "output/analysis_note/rebuilt_cms_an/cmsan_24_063_rebuilt.tex",
+  "repository_root": "/Users/thomasewald/Documents/Secured from rest of the computer: make a workflow to reproduce this analysis"
+}

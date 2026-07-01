@@ -1,0 +1,77 @@
+\section{Systematic Uncertainties}
+\label{sec:systematics}
+
+The systematic uncertainties are assigned with a conservative bin-local rule.  The accepted source-AN total systematic uncertainties from Tables 10 and 11 are the baseline, and the correction-input table stores a single per-bin systematic field marked with the AN-total override policy.  Separately studied components are then used as auxiliary validation and upward guards: a component may raise the assigned final field when its propagated effect exceeds the accepted baseline, but components are not summed again on top of the final assigned uncertainty.
+
+The source-AN mapping is fully auditable.  The validation package parses 396 source rows, including 18 total-statistical rows, 18 total-systematic rows, and 360 component rows.  All 18 final bins have assigned systematic fields.  The adopted source-AN totals match the extracted source totals to numerical precision, and the component quadrature check closes within 0.0077 percentage points.  The final result table then carries the assigned systematic field after the component-elevation policy, with values spanning 26.21--60.40\%.
+
+The source names follow the original AN structure.  Normalization sources include luminosity, \(6.4\%\), branching fraction, \(0.76\%\), and track reconstruction, \(2.3\%\) per daughter track or \(4.6\%\) per \(\Dzero\) candidate.  Trigger systematics come from the high-\(\pt\) leading-track map variations and closure checks, while the low-\(\pt\) ZDCOR strategy uses its effective luminosity convention.  Event and efficiency systematics include binomial MC statistics, pThat/reweighting dependence, direct/resolved composition, prompt/feeddown efficiency differences, \(\Dzero\) topological-selection variations, and the EMD pileup efficiency \(0.96\pm0.04\).  Signal-extraction systematics include mass range, binning, background model, fixed mass/width alternatives, swapped-component treatment, and the original AN peaking-background convention including the flat \(13\%\) treatment for \(\Dzero\to K^{+}K^{-}\) and \(\Dzero\to\pi^{+}\pi^{-}\).  The HF rapidity-gap systematic is evaluated with the \(5.5~\mathrm{GeV}\) and \(15~\mathrm{GeV}\) threshold variations around the \(9.2/8.6~\mathrm{GeV}\) nominal thresholds.  HYDJET hadronic contamination is carried as a zero-central upper-bound nuisance.
+
+Table~\ref{tab:systematics-policy} records the adopted policy and the auxiliary checks used to close the systematic-uncertainty assignment.  The raw-yield model envelope uses 198 successful variation fits with no failed or excluded variations; the largest raw-yield model envelope is 49.5\%.  The MC-efficiency closure/reweighting check covers all 18 bins and identifies two bins where the closure envelope sets the final assigned uncertainty above the source-AN baseline.  The HF-threshold scan has 162 propagated scan rows, with the largest threshold envelope 30.6\% and no additional calculator term under the accepted AN-total policy.  The DLS3D prompt-fraction inputs include boundary/profile and \(\pt\)-merged-envelope intervals, but the printed final-result \texttt{Syst. [\%]} column is the accepted AN-total systematic field.  That field includes the source-AN Prompt component and does not additionally absorb the DLS3D profile envelope unless a separate profile-policy promotion is requested.  EMD and HYDJET enter through the policies stated in Section~\ref{sec:other-corrections}.
+
+\begin{table}[htbp]
+\centering
+\caption{Systematic-uncertainty assignment and auxiliary validation policy.}
+\small
+\input{tables/systematics_policy_table.tex}
+\label{tab:systematics-policy}
+\end{table}
+
+\subsection{Correlation and Covariance Model}
+
+The final result table prints one systematic uncertainty per bin, but combinations and internal reviews also need a correlation model.  The covariance sidecar supplied with this note is therefore an approximate systematic covariance for the printed final systematic field.  It does not change any central value or uncertainty printed in Table~\ref{tab:final-cross-sections}; it only assigns correlations to the already adopted uncertainty components.
+
+The diagonal of the relative covariance matrix is forced to match the printed final systematic field in every bin.  The source-AN component rows provide the component-level covariance terms, using the correlation assumptions listed in Appendix~\ref{sec:app-systematics}.  Any remaining diagonal variance needed to reach the printed final systematic field is treated as a guard residual and assigned to the dominant auxiliary guard in that bin: raw-yield model, MC-efficiency closure, or HF-threshold response.  The DLS3D prompt-profile interval remains a separate asymmetric stress/profile uncertainty and is not folded into this covariance matrix.
+
+\begin{table}[htbp]
+\centering
+\caption{Systematic covariance sidecar summary.}
+\small
+\input{tables/systematics_covariance_summary_table.tex}
+\label{tab:systematics-covariance-summary}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_16_systematics_correlation_matrix.pdf}
+\caption{Approximate systematic correlation matrix corresponding to the printed final systematic field.  The matrix is provided for review and future combinations; the prompt-profile envelope is tabulated separately and is not included in this covariance.}
+\label{fig:systematics-correlation-matrix}
+\end{figure}
+
+\subsection{Prompt-Fraction Uncertainty Accounting}
+
+The prompt-fraction uncertainty convention is separated explicitly because some DLS3D final-bin profiles are highly asymmetric.  The source-AN component matrix contains a \(5\%\) Prompt entry in every final bin; that entry is part of the accepted AN-total systematic override printed in Table~\ref{tab:final-cross-sections}.  The rebuilt DLS3D fit package also provides physical lower and upper prompt-fraction envelope endpoints.  Those endpoints are propagated to lower and upper cross-section values with the same denominator as Eq.~\ref{eq:xsec}, and are reported as a separate profile/stress uncertainty rather than hidden inside the printed AN-total systematic column.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{figure_14_prompt_uncertainty_accounting.pdf}
+\caption{Prompt-fraction uncertainty accounting.  The top panel separates the printed accepted AN-total systematic from the same field with the source-AN Prompt component removed in quadrature.  The bottom panel shows the DLS3D physical profile envelope as an asymmetric shift of the prompt-corrected cross section.}
+\label{fig:prompt-uncertainty-accounting}
+\end{figure}
+
+\input{tables/prompt_uncertainty_boundary_table.tex}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figure_07_systematics_breakdown.pdf}
+\caption{Total and grouped systematic uncertainties by final bin.  Component groups are shown in quadrature; the final assigned field keeps the accepted AN-total baseline and includes upward assignments where required by the auxiliary checks.}
+\label{fig:systematics-breakdown}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figure_08_hf_threshold_response.pdf}
+\caption{HF-threshold response propagated to corrected yields.  The top panel gives the largest threshold-induced shift per final bin.}
+\label{fig:hf-threshold-response}
+\end{figure}
+
+The accepted source-AN total systematic baselines range from \(26.05\%\) to \(47.95\%\) for \xngamman{} and from \(26.1\%\) to \(37.68\%\) for \ngammagamma{}.  After the final auxiliary-check policy is applied, the result rows carry assigned systematic fields from \(26.21\%\) to \(55.62\%\) for \xngamman{} and from \(26.37\%\) to \(60.40\%\) for \ngammagamma{}.  The largest final value occurs in the sparse \ngammagamma{}, \(8<\pt<12~\mathrm{GeV}\), \(-2<y<-1\) bin, where the MC-efficiency closure envelope is larger than the source-AN baseline.
+
+Uncertainties that are common normalization factors, such as luminosity and branching fraction, are still listed in the total systematic convention used by the table.  They are not folded into the statistical uncertainties shown on the result plot.
+
+\begin{table}[htbp]
+\centering
+\caption{AN-total systematic mapping by topology.}
+\resizebox{\linewidth}{!}{\input{tables/systematics_table.tex}}
+\label{tab:systematics}
+\end{table}

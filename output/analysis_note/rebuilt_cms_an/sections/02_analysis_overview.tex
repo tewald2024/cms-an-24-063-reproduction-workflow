@@ -1,0 +1,77 @@
+\section{Analysis Overview}
+\label{sec:overview}
+
+This section is the map for the rest of the note.  The measured object is the 18-bin prompt-corrected \(\Dzero+\Dzerobar\) differential cross section for the \xngamman{} and \ngammagamma{} single-neutron-tag topologies.  The analysis starts from Good-ZDC certified 2023 PbPb UPC data, assigns each event to a topology using the ZDC neutron tag and the opposite-side HF rapidity-gap requirement, reconstructs \(\Dzero\to K\pi\) and charge-conjugate candidates in the final \(\pt\)-rapidity bins, and extracts the signal yields from invariant-mass fits.  The final calculation then applies the per-bin luminosity, trigger, event-efficiency, \(\Dzero\)-efficiency, prompt-fraction, branching-fraction, particle-antiparticle, and EMD pileup terms in Eq.~\ref{eq:xsec}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\linewidth]{figure_01_measurement_flow.pdf}
+\caption{Compact view of the analysis chain.}
+\label{fig:analysis-flow}
+\end{figure}
+\FloatBarrier
+
+Table~\ref{tab:source-an-delta} gives the explicit bridge from the June 7 source AN to this rebuilt note.  It separates changes that affect the reported central values from changes that are validation or uncertainty-policy choices.  Final theory interpretation is outside the present measurement scope: the note keeps historical and digitized theory material only as diagnostics, and no final theory-agreement claim is made.
+
+\input{tables/source_an_delta_table.tex}
+\FloatBarrier
+
+The central numerical objects are the 18-row correction-input table and the final prompt-corrected cross-section table.  The correction-input table records the quantities entering Eq.~\ref{eq:xsec}; the final result table is the only place where those inputs are combined into \(\dy\).  Main-body figures and tables are generated from the same input artifacts used in the calculation.  Validation products are kept visible in the appendices, but they do not change the result unless they are explicitly assigned as nominal corrections or systematic-uncertainty inputs.
+
+\begin{table}[!htbp]
+\centering
+\caption{Reader's roadmap from analysis step to nominal input and review location.}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
+\toprule
+Analysis step & Nominal input or decision & Where it is reviewed \\
+\midrule
+Data and certification & Good-ZDC JSON and Twiki-primary data-skim convention. & Sections 3--4; Appendices~\ref{sec:app-trigger-zdc-hf}, \ref{sec:app-provenance} \\
+Topology and trigger & ZDC tag, opposite HF gap, HLT family, prescale, and luminosity. & Section 4; Tables~\ref{tab:event-selection}, \ref{tab:normalization} \\
+\(\Dzero\) reconstruction & Track/candidate selections and final \(\pt,y\) binning. & Section 5; Appendix~\ref{sec:app-d0-selection} \\
+MC efficiencies & Official 2024 signal-MC event and \(\Dzero\)-efficiency inputs. & Section 6; Appendices~\ref{sec:app-event-mc}, \ref{sec:app-pthat} \\
+Raw yields & Frozen Twiki-primary RooFit policy and model envelope. & Section 7; Appendix~\ref{sec:app-raw-yields} \\
+Prompt fraction & DLS3D correction with final-bin and merged-bin validation policy. & Section 8; Appendix~\ref{sec:app-dls3d} \\
+Corrections and systematics & EMD, HYDJET, branching, HF-threshold, normalization, and total uncertainty model. & Sections 9--10; Appendix~\ref{sec:app-systematics} \\
+Result and diagnostics & Final \(\dy\) table is the measurement; ratios are diagnostic. & Sections 11--12; Appendix~\ref{sec:app-theory} \\
+\bottomrule
+\end{tabular}
+\label{tab:analysis-roadmap}
+\end{table}
+\FloatBarrier
+
+The nominal-versus-validation boundary is used throughout the note.  Nominal inputs are the values that enter Eq.~\ref{eq:xsec} and the correction-input table.  Validation inputs demonstrate branch provenance, closure, stability, or coverage of original-AN checks.  This distinction is especially important for local \(p_{\mathrm{That}}=0\) validation studies, sideband-history studies, DLS3D merged-bin validation, reflected-topology ratios, and theory comparison slots: these products support the analysis choices, but they are not additional correction factors.
+
+\begin{table}[htbp]
+\centering
+\caption{Input-completeness summary for the final-result calculation.}
+\resizebox{\linewidth}{!}{\input{tables/readiness_table.tex}}
+\label{tab:readiness}
+\end{table}
+\FloatBarrier
+
+Table~\ref{tab:readiness} gives the compact completeness check for the inputs entering the cross-section calculation.  All correction, raw-yield, prompt-fraction, MC-efficiency, normalization, systematic, and result rows are populated in the 18-bin measurement space.  File-level provenance for these inputs is tracked in the companion source map used to build the note; the main text keeps the physics-level provenance in the relevant sections and appendices.
+
+\begin{table}[htbp]
+\centering
+\caption{Analysis conventions kept explicit for review.}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Convention & Nominal treatment & Review location \\
+\midrule
+Direct/resolved photoproduction & Direct and resolved process categories are used for MC validation, reweighting checks, and systematic studies; no separated direct/resolved cross sections are reported. & Sections 1 and 6; Appendix~\ref{sec:app-topology}; Appendix~\ref{sec:app-pthat} \\
+Prompt/nonprompt composition & A DLS3D prompt-fraction factor corrects the reported \(\Dzero+\Dzerobar\) cross section; no independent prompt/nonprompt cross section is claimed. & Section 8; Appendix~\ref{sec:app-dls3d} \\
+Raw-yield policy & All 18 final bins use the Twiki-primary frozen constrained-shape RooFit policy.  Sparse sideband-counting rows do not enter the nominal correction table, and large edge-bin model envelopes remain assigned uncertainties. & Section 7; Appendix~\ref{sec:app-raw-yields} \\
+DLS3D prompt-fraction policy & AN-style topology-combined validation bins demonstrate available DLS3D statistics.  The 18 final-bin inputs use constraining direct fits where available and boundary/profile or \(\pt\)-merged uncertainties otherwise. & Section 8; Appendix~\ref{sec:app-dls3d} \\
+HYDJET contamination & Hadronic contamination is treated as zero central subtraction with an upper-bound nuisance rather than a bin-by-bin central correction. & Section 9; Appendix~\ref{sec:app-event-mc} \\
+Theory and reflected-topology comparisons & Theory ratios and reflected-topology ratios are retained as diagnostics.  They do not alter the correction table or define additional measured observables. & Section~\ref{sec:results}; Appendix~\ref{sec:app-theory} \\
+\bottomrule
+\end{tabular}
+\label{tab:policy-signoff}
+\end{table}
+\FloatBarrier
+
+With these conventions fixed, the rest of the main body follows the calculation order: data and topology definitions, reconstruction and binning, MC efficiencies, raw-yield extraction, prompt fraction, small corrections, systematics, cross-section construction, and final results.  Appendix~A provides the original-AN figure coverage map, while the later appendices keep the detailed validation dashboards and full fit panels available for review.

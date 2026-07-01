@@ -1,0 +1,74 @@
+\section{Raw-Yield Extraction}
+\label{sec:raw-yields}
+
+Raw \(\Dzero+\Dzerobar\) yields are extracted from the official Twiki-primary full \(\Dzero\) skim mass histograms in the final topology and \(\pt\)-rapidity bins.  The central extraction uses the \(1.70<m_{K\pi}<2.00~\mathrm{GeV}\) mass range and the frozen constrained-shape RooFit policy \texttt{full\_primary\_global\_shape\_fixed\_no\_swap\_v1}.  All 18 final bins converge with covariance quality 3, using 55036 selected candidates in total.  No signal-window or sideband-counting rows enter the nominal correction table; sparse-sideband studies are retained only as validation history.
+
+The final raw-yield source supersedes the reduced-skim validation route in which sparse bins were handled by sideband counting.  That validation route remains useful for checking the sparse-bin pathology, but it is not the central result used here.  The adopted raw-yield table comes from the full Twiki-primary \(\Dzero\) skim, with 18 RooFit workspaces and one fitted yield per final bin.
+
+The mass model in each final bin is
+\[
+  F(m) = N_{\mathrm{raw}} S(m) + N_{\mathrm{bkg}} B(m),
+\]
+where \(S(m)\) is a fixed double-Gaussian signal shape and \(B(m)\) is an exponential combinatorial background.  The signal shape is taken from the combined full-primary histogram and fixed in every bin: \(\mu=1.864570~\mathrm{GeV}\), \(\sigma_{1}=10.828~\mathrm{MeV}\), \(\sigma_{2}=20.691~\mathrm{MeV}\), and narrow-Gaussian fraction \(f_{1}=0.590\).  The background normalization and slope float independently in each bin.  The central policy does not include an explicit swapped-component template; swapped-component sensitivity is included as a systematic variation.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Frozen raw-yield extraction policy used for the nominal correction inputs.}
+\label{tab:raw-yield-policy}
+\begin{tabular}{@{}p{0.28\linewidth}p{0.62\linewidth}@{}}
+\toprule
+Item & Nominal treatment \\
+\midrule
+Input source & Official Twiki-primary full \(\Dzero\) skim merged mass histograms. \\
+Final coverage & 18 topology and \(\pt,y\) bins; all bins use converged RooFit rows with covariance quality 3. \\
+Mass window & \(1.70<m_{K\pi}<2.00~\mathrm{GeV}\). \\
+Signal shape & Fixed global double Gaussian from the full-primary combined histogram. \\
+Background model & Per-bin exponential combinatorial background with floating normalization and slope. \\
+Swapped component & Not a separate central template; included through the model-envelope variations. \\
+Central values & 18/18 rows assigned from the full-primary frozen policy. \\
+Systematic envelope & 198 usable variation fits; zero failed or excluded variation fits. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Differences between the nominal extraction and variations of the mass range, binning, background model, mass-scale treatment, signal-shape source, and swapped-component treatment are carried in the raw-yield envelope.  A capped-\(p_{\mathrm{That}}=0\) swapped-template cross-check gives a maximum alternate-template shift/statistical-uncertainty ratio of 0.111; this cross-check supports the decision to treat swapped-component effects as an uncertainty variation rather than as a separate central template in the nominal extraction.
+
+The raw-yield table therefore has a single central value per final bin and a corresponding model-envelope uncertainty.  Large envelopes in the edge bins are not hidden or replaced by counting estimates; they remain attached to the fitted yield and enter the final systematic budget.
+
+The raw-yield systematic envelope has 198 usable variation fits and no failed or excluded variation fits.  The constrained-shape policy gives 17 of 18 bins within \(1.5\times\) the original-AN total statistical target and all 18 bins within \(2\times\); the median relative fit uncertainty is \(5.82\%\).  The median model envelope is \(4.30\%\), the largest edge-bin envelope is \(49.5\%\), and the maximum envelope/statistical-uncertainty ratio is 6.18.
+
+The reviewer-facing model proof is now carried at the bin level rather than only as a policy statement.  Appendix~\ref{sec:app-raw-yields} gives a full QA table with the fit-window entries, validation signal-window and sideband counts from the frozen merged mass histograms, covariance quality, \(\chi^2/\mathrm{ndf}\), approximate binned-fit \(p\)-values, source-AN statistical-target ratios, dominant variation family, and model-envelope size.  Five bins have a model envelope above \(25\%\); they are listed in Table~\ref{tab:raw-yield-edge-audit}.  In all five cases the central RooFit yield is retained and the full variation envelope is propagated.  The largest shifts are driven by the broad swapped-component variation, which is why the no-central-swap choice is not hidden: it is a named envelope source attached to the affected bins.
+
+The available swapped-template validation is a local capped-\(p_{\mathrm{That}}=0\) proxy with a maximum alternate-template shift of \(0.111\) statistical standard deviations.  It supports the envelope policy but is not claimed as a full-statistics official-MC swapped-template campaign.  Such a campaign can be repeated if reviewers request it; it is not a prerequisite for the present strict raw-yield table because the full Twiki-primary data fits are converged in all 18 bins and the swapped-template sensitivity is explicitly propagated.
+
+\input{tables/raw_yield_edge_audit_table.tex}
+
+\FloatBarrier
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figure_09_mass_fit_examples.pdf}
+\caption{Representative invariant-mass fits from the final raw-yield extraction.}
+\label{fig:mass-fit-examples}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figure_04_raw_yield_summary.pdf}
+\caption{Central raw-yield extraction summary.  The upper panel shows fit-window entries and raw yields; the lower panel shows the relative raw-yield model envelope.}
+\label{fig:raw-yield-summary}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figure_05_raw_yield_variations.pdf}
+\caption{Raw-yield systematic variation envelope by final bin and variation family.}
+\label{fig:raw-yield-variations}
+\end{figure}
+
+\FloatBarrier
+
+{\scriptsize
+\input{tables/raw_yield_table.tex}
+}

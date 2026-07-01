@@ -1,0 +1,138 @@
+% !TEX root = cmsan_24_063_rebuilt.tex
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[section]{placeins}
+
+\graphicspath{{../../../plots/final_an_paper/}}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!45!black,
+  citecolor=blue!45!black,
+  urlcolor=blue!45!black,
+  pdftitle={Prompt-corrected differential cross section for D0+D0bar production in ultra-peripheral PbPb collisions},
+  pdfauthor={CMS Heavy Ion analysis}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{CMS AN-24-063}
+\chead{CMS analysis note}
+\rhead{\thepage}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.65em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\setlength{\LTpre}{0.4em}
+\setlength{\LTpost}{0.7em}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.82}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.78}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{10pt plus 1fil}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+
+\newcommand{\snn}{\sqrt{s_{\mathrm{NN}}}}
+\newcommand{\Dzero}{D^{0}}
+\newcommand{\Dzerobar}{\overline{D}^{0}}
+\newcommand{\pt}{p_{\mathrm{T}}}
+\newcommand{\dy}{d^{2}\sigma/(d\pt\,dy)}
+\newcommand{\xngamman}{\ensuremath{Xn0n/\gamma N}}
+\newcommand{\ngammagamma}{\ensuremath{0nXn/N\gamma}}
+\newcommand{\artifact}[1]{{\small\path{#1}}}
+\newcommand{\appplot}[4]{%
+  \begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=#1\linewidth]{#2}
+  \caption{#3}
+  \label{#4}
+  \end{figure}
+}
+\newcommand{\apptwoplot}[5]{%
+  \begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.48\linewidth]{#1}\hfill
+  \includegraphics[width=0.48\linewidth]{#2}
+  \caption{#3}
+  \label{#4}
+  #5
+  \end{figure}
+}
+
+\newenvironment{statusbox}{%
+  \begin{center}
+  \begin{minipage}{0.92\linewidth}
+  \hrule
+  \vspace{0.55em}
+}{%
+  \vspace{0.45em}
+  \hrule
+  \end{minipage}
+  \end{center}
+}
+
+\begin{document}
+\pagenumbering{roman}
+
+\begin{titlepage}
+\begin{center}
+{\Large CMS Analysis Note AN-24-063}\\[1.2em]
+{\huge\bfseries Prompt-corrected differential cross section for \(\Dzero+\Dzerobar\) production in ultra-peripheral PbPb collisions}\\[0.5em]
+{\Large \(\snn = 5.36~\mathrm{TeV}\) with a single-sided neutron tag and HF rapidity gap}\\[2.0em]
+{\large CMS Heavy Ion internal analysis note}\\[0.4em]
+{\large June 30, 2026}\\[2.0em]
+\end{center}
+
+\begin{abstract}
+This note presents a prompt-corrected differential cross-section measurement of \(\Dzero+\Dzerobar\) production in ultra-peripheral PbPb collisions at \(\snn=5.36~\mathrm{TeV}\).  The result is reported in 18 final \(\pt\)-rapidity bins for the \xngamman{} and \ngammagamma{} topologies, where each event is defined by a single-sided ZDC neutron tag and an opposite-side HF rapidity gap.  The nominal calculation uses the Twiki-primary data sample, official 2024 signal-MC efficiency inputs, the frozen Twiki-primary raw-yield extraction, DLS3D prompt-fraction corrections, trigger and luminosity inputs, EMD pileup, branching-fraction factors, and the assigned systematic-uncertainty model.  The reported central values include a DLS3D prompt-fraction correction; a companion inclusive-equivalent table with \(f_{\mathrm{prompt}}=1\) is provided for comparison with the original AN convention.  The note does not claim separate prompt/nonprompt, direct/resolved, or theory-constrained final observables.  Theory comparisons and reflected-topology ratios are retained as diagnostic reference material.
+\end{abstract}
+
+\begin{statusbox}
+\textbf{Scope and nominal inputs.}
+The reported measurement is the 18-bin prompt-corrected \(\Dzero+\Dzerobar\) differential cross section defined by the topology, binning, and correction conventions in Section~\ref{sec:overview}.
+The nominal inputs are the Twiki-primary raw yields, Twiki-primary DLS3D prompt fractions, official 2024 signal-MC efficiency corrections, trigger and luminosity fields, EMD pileup correction, HYDJET upper-bound nuisance, branching fractions, and systematic-uncertainty assignments documented in the main text and appendices.
+The analysis choices made explicit for review are the frozen constrained-shape raw-yield policy, AN-style merged DLS3D validation with final-bin boundary/profile prompt-fraction uncertainties, HYDJET as a zero-central upper-bound nuisance, and the decision not to report separated prompt/nonprompt or direct/resolved final cross sections.
+All such choices are treated as scope or uncertainty policies and are propagated through the correction-input table rather than applied as ad hoc result edits.
+\end{statusbox}
+
+\tableofcontents
+\end{titlepage}
+\clearpage
+\pagenumbering{arabic}
+
+\input{sections/01_introduction}
+\input{sections/02_analysis_overview}
+\input{sections/03_data_certification}
+\input{sections/04_event_selection}
+\input{sections/05_d0_reconstruction}
+\input{sections/06_mc_efficiency}
+\input{sections/07_raw_yields}
+\input{sections/08_prompt_fraction}
+\input{sections/09_other_corrections}
+\input{sections/10_systematics}
+\input{sections/11_cross_section}
+\input{sections/12_results}
+\input{sections/13_appendix_plan}
+
+\end{document}

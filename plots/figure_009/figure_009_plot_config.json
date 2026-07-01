@@ -1,0 +1,29 @@
+{
+  "figure": "figure_009",
+  "histogram": {
+    "bin_width_GeV": 0.5,
+    "x_max_GeV": 40.0,
+    "x_min_GeV": 0.0
+  },
+  "input": {
+    "branches": [
+      "HFEMaxPlus",
+      "HFEMaxMinus"
+    ],
+    "sample": {
+      "key": "emptybx",
+      "label": "HIEmptyBX PromptReco-v2 control skim",
+      "root_url": "root://eoscms.cern.ch//eos/cms/store/group/phys_heavyions/wangj/Forest2023PbPb/Dzero_260212-hfle_HiForest_260218_HIEmptyBX_HIRun2023A_PromptReco_v2.root"
+    },
+    "tree": "Tree"
+  },
+  "intent": "EmptyBX HF Emax noise distribution and cumulative tail",
+  "outputs": {
+    "pdf": "plots/figure_009/figure_009_emptybx_hf_emax_noise.pdf",
+    "png": "plots/figure_009/figure_009_emptybx_hf_emax_noise.png"
+  },
+  "thresholds_from_contract": {
+    "nominal_HF_minus_threshold_GeV": 8.6,
+    "nominal_HF_plus_threshold_GeV": 9.2
+  }
+}

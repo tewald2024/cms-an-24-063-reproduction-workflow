@@ -1,0 +1,462 @@
+\appendix
+\clearpage
+
+\section{Original AN Figure Coverage}
+
+The original AN contains Figures 1--75.  The main body keeps the physics narrative compact and uses paper-style figures for the central result.  This appendix provides the supporting validation material: trigger/ZDC/HF checks, event-selection studies, \(\Dzero\) reconstruction checks, MC-efficiency and pThat studies, raw-yield mass fits, DLS3D prompt-fraction validation, systematic cross-checks, and theory/provenance material.
+
+The detailed line-by-line coverage matrix is kept as a companion file.  Table~\ref{tab:original-an-figure-coverage} gives the appendix map used by this note.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Original AN figure coverage map used by the appendix.}
+\label{tab:original-an-figure-coverage}
+\begin{tabular}{p{0.18\linewidth}p{0.34\linewidth}p{0.38\linewidth}}
+\toprule
+Original figures & Content class & Placement in this note \\
+\midrule
+1--2 & Direct/resolved process diagrams & Main topology schematic plus Appendix~\ref{sec:app-topology}. \\
+3--10, 70--72 & ZDC, HF, gap, and EmptyBX checks & Appendix~\ref{sec:app-trigger-zdc-hf}. \\
+11--18, 21 & HF-threshold and event-shape variations & Main HF-threshold plot plus Appendix~\ref{sec:app-trigger-zdc-hf}. \\
+19--22, 37--46, 67--69 & HYDJET, MC efficiency, pThat, and reweighting & Main correction maps plus Appendices~\ref{sec:app-event-mc}--\ref{sec:app-pthat}. \\
+23--32 & D0 reconstruction and selection variables & Appendix~\ref{sec:app-d0-selection}. \\
+33--36, 47--48 & Raw-yield model and mass fits & Main examples plus Appendix~\ref{sec:app-raw-yields}. \\
+50--52 & DLS3D and prompt fractions & Main examples plus Appendix~\ref{sec:app-dls3d}. \\
+53--57 & Systematic breakdown and final cross sections & Main result plots plus Appendix~\ref{sec:app-systematics}. \\
+58--64, 73--75 & Theory/reference and kinematic interpretation & Main diagnostic ratio plus Appendix~\ref{sec:app-theory}. \\
+65--66 & Run-period and monitoring provenance & Appendix~\ref{sec:app-provenance}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+
+\section{Topology and Process References}
+\label{sec:app-topology}
+
+The main note uses a compact topology schematic.  The original AN also kept separate direct and resolved process references; the supporting figures are retained here as context for the physics picture used throughout the note.
+
+\apptwoplot
+{../../../plots/figure_001/figure_001_direct_photoproduction_process_id.png}
+{../../../plots/figure_002/figure_002_resolved_photoproduction.png}
+{Direct and resolved photoproduction reference figures corresponding to the original topology material.}
+{fig:app-topology-process}
+{}
+
+\FloatBarrier
+\clearpage
+
+\section{Trigger, ZDC, HF, and Rapidity-Gap Validation}
+\label{sec:app-trigger-zdc-hf}
+
+The selection uses a single-sided neutron tag and an opposite-side HF rapidity gap.  The main note contains the final normalization and HF-threshold response summaries; this appendix keeps the supporting trigger, ZDC, HF, EmptyBX, and event-shape validation plots visible.
+
+The final trigger and luminosity inputs are the rows summarized in Section~\ref{sec:trigger-zdc-hf}, Table~\ref{tab:normalization}, and the high-\(\pt\) denominator figures below.  The appendix focuses on the final denominator stability, trigger-correction matrix, ZDC thresholds, HF-gap response, and EmptyBX validation used by the measurement.
+
+\appplot{1.00}{../../../plots/figure_005/figure005_highpt_trigger_sidecar_provenance.png}{High-\(\pt\) trigger-denominator provenance for the trigger-correction rows.  The panels show the six-source denominator stability, high-\(\pt\) numerator rate, recorded target HLT path accepts, and the final-bin efficiency rows used by the correction table.}{fig:app-trigger-sidecar-provenance}
+
+\clearpage
+
+\appplot{1.00}{../../../plots/figure_005/figure005_highpt_trigger_correction_matrix.png}{High-\(\pt\) trigger-correction inputs by final analysis bin.  The left panel gives the correction and efficiency values; the right panel gives the matched ZDCOR denominator population and statistical precision.}{fig:app-trigger-correction-matrix}
+
+\FloatBarrier
+\clearpage
+
+\apptwoplot
+{../../../plots/figure_006/figure_006_zdc_offline_energy_sums.png}
+{../../../plots/figure_007/figure_007_emptybx_zdc_noise.png}
+{Offline ZDC signal and EmptyBX ZDC noise validation plots.}
+{fig:app-zdc-offline-emptybx}
+{}
+
+\apptwoplot
+{../../../plots/figure_008/figure_008_gap_pass_fail_event_shape.png}
+{../../../plots/figure_009/figure_009_emptybx_hf_emax_noise.png}
+{Event-shape and HF-noise validation plots for the rapidity-gap selection.}
+{fig:app-gap-hf-noise}
+{}
+
+The process-label convention used for the final result is the official-MC denominator and systematic policy described in Sections~\ref{sec:mc-efficiency} and~\ref{sec:systematics}.
+
+\appplot{1.00}{../../../plots/figure_011_012/final_hf_threshold_systematic_dashboard.png}{HF-threshold systematic validation.  The main text shows the propagated yield response; this figure keeps the scan components together.}{fig:app-hf-threshold-dashboard}
+
+\appplot{1.00}{../../../plots/figure_011_012/hf_threshold_fixed_correction_propagation_dashboard.png}{HF-threshold fixed-correction propagation check.}{fig:app-hf-threshold-propagation}
+
+\appplot{1.00}{../../../plots/figure_011_012/hf_threshold_scan_coverage_dashboard.png}{HF-threshold scan coverage summary.}{fig:app-hf-threshold-coverage}
+
+\appplot{1.00}{../../../plots/figure_070_072/zdc_unnormalized_spectra_5bins.png}{ZDC unnormalized spectra in five luminosity bins, retained for source-AN ZDC coverage.}{fig:app-zdc-spectra-5bins}
+
+\appplot{1.00}{../../../plots/figure_070_072/zdc_cut_lumi_stability_dashboard.png}{ZDC-cut luminosity-stability summary for the run-period and ZDC validation checks.}{fig:app-zdc-lumi-stability}
+
+\FloatBarrier
+\clearpage
+
+\section{Event Selection, HYDJET, and MC Efficiency}
+\label{sec:app-event-mc}
+
+This section collects the supporting event-selection and efficiency checks behind the correction-factor maps in the main note.  HYDJET is treated as a zero-central upper-bound nuisance rather than as a central subtraction.
+
+The final HYDJET treatment is the zero-central upper-bound nuisance in Section~\ref{sec:other-corrections}; the final official-MC efficiency treatment is summarized in Section~\ref{sec:mc-efficiency} and in the closure summary below.  The supporting plots in this appendix emphasize the official generated-\(\Dzero\) denominator, the selected-event numerator, and the efficiency-closure envelope used in the uncertainty assignment.
+
+\appplot{1.00}{../../../plots/figure_020/final_mc_efficiency_systematic_sidecar_dashboard.png}{MC-efficiency systematic summary.}{fig:app-mc-efficiency-summary}
+
+\appplot{1.00}{../../../plots/figure_020/figure020_022_official_event_efficiency_stage_matrix.png}{Official 2024 prompt-MC generated-\(\Dzero\) event-efficiency stage matrix for the full HF-gap efficiency table.  The columns are ordered by topology, generated-\(\Dzero\) \(\pt\), and generated-\(\Dzero\) \(|y|\); the lower strip shows the generated-leading-\(\Dzero\) denominator population.}{fig:app-official-event-efficiency-stage-matrix}
+
+\appplot{1.00}{../../../plots/figure_020/figure020_022_official_event_efficiency_projections.png}{Official 2024 prompt-MC event-efficiency projections and closure handles.  The \(\pt\) and \(|y|\) projections are computed by summing selected and generated counts across the relevant official-MC rows; the lower-right panel shows the contract-cut alternate shift used as a closure handle.}{fig:app-official-event-efficiency-projections}
+
+\apptwoplot
+{../../../plots/figure_020/local_pthat0_event_efficiency_diagnostic.png}
+{../../../plots/figure_020/local_pthat0_d0_reco_efficiency_diagnostic.png}
+{Local \(p_{\mathrm{That}}=0\) event-selection and \(\Dzero\)-reconstruction efficiency checks used in the official-MC validation.}
+{fig:app-local-pthat0-efficiency}
+{}
+
+\appplot{0.92}{../../../plots/figure_020/local_pthat0_final_stack_efficiency_proxy_map.png}{Local \(p_{\mathrm{That}}=0\) final-stack efficiency proxy map used as a cross-check.}{fig:app-local-pthat0-stack-map}
+
+\FloatBarrier
+\clearpage
+
+\section{D0 Reconstruction and Selection Checks}
+\label{sec:app-d0-selection}
+
+The original AN included many \(\Dzero\)-selection and data/MC shape checks.  The main note keeps only the final binning and representative mass fits; this appendix retains the \(\Dzero\)-cut, \(\Dzero\)-peak, and track-shape validation material.
+
+The cut-quality pages below compare the paper-style rectangular selections with independent diagnostic alternatives using sideband-subtracted signal-window metrics and simple mass-fit stability checks.  They are used here as validation/provenance evidence for the nominal selection, not as a replacement final cut optimization.
+
+\appplot{1.00}{../../../plots/figure_023_031/figure023_031_d0_cut_quality_metrics.png}{\(\Dzero\)-cut quality metrics used to review the topological selection variables.  The sideband-subtracted score shown here is a screening diagnostic, not a standard CMS significance.}{fig:app-d0-cut-quality-metrics}
+
+\appplot{1.00}{../../../plots/figure_023_031/figure023_031_d0_selection_quality_ranking.png}{Selection-quality ranking for the paper-style and independent diagnostic \(\Dzero\)-cut candidates.  The ranking checks signal-window yield, sideband behavior, purity proxy, and candidate counts before any final efficiency or systematic propagation.}{fig:app-d0-selection-quality-ranking}
+
+\appplot{1.00}{../../../plots/figure_023_031/figure023_031_d0_cut_robust_mass_panels.png}{Robust-window invariant-mass panels comparing the paper-style selection and independent diagnostic cuts in representative \(\Dzero\) validation regions.}{fig:app-d0-cut-robust-mass-panels}
+
+\appplot{1.00}{../../../plots/figure_023_031/figure023_031_d0_cut_score_mass_panels.png}{Score-only diagnostic invariant-mass panels retained as a cross-check of the topological selection review.  These panels are not used as final cut replacements.}{fig:app-d0-cut-score-mass-panels}
+
+\apptwoplot
+{../../../plots/data_plot_001/data_plot_001_inclusive_d0_mass.png}
+{../../../plots/d0_peak_plots/d0_peak_data_nominal_inclusive.png}
+{Inclusive \(\Dzero\) mass-peak checks from the nominal data selection.}
+{fig:app-d0-inclusive-mass}
+{}
+
+\apptwoplot
+{../../../plots/d0_peak_plots/d0_peak_data_nominal_analysis_bins.png}
+{../../../plots/d0_peak_plots/d0_peak_data_mc_nominal_overlay.png}
+{\(\Dzero\) mass-peak checks by analysis bin and the nominal data/MC overlay.}
+{fig:app-d0-binned-overlay}
+{}
+
+\appplot{0.86}{../../../plots/d0_peak_plots/d0_peak_upc_highpt_combined.png}{High-\(\pt\) UPC \(\Dzero\) peak check for selection stability.}{fig:app-d0-highpt}
+
+\apptwoplot
+{../../../plots/figure_017_018/figure_017_018_reforest_track_diagnostic_rescue_exact39.png}
+{../../../plots/figure_017_018/figure_017_018_reforest_track_diagnostic_rescue_exact55.png}
+{Track and charged-hadron validation checks corresponding to the original high-purity-track figures.}
+{fig:app-track-diagnostics}
+{}
+
+\appplot{1.00}{../../../plots/figure_017_018/figure017_018_d0_skim_ntrack_sidecar_dashboard.png}{\(\Dzero\)-skim track-multiplicity validation summary.}{fig:app-d0-ntrack-sidecar}
+
+\FloatBarrier
+\clearpage
+
+\section{MC pThat, Sample Identity, and Reweighting Validation}
+\label{sec:app-pthat}
+
+The final denominator uses the official 2024 MC samples from the Twiki.  These pages retain the stitching, sample-identity, and reweighting checks that support the efficiency correction.
+
+\appplot{1.00}{../../../plots/figure_067_069/twiki_2024_official_mc_manifest_dashboard.png}{Twiki 2024 official-MC sample summary.}{fig:app-twiki-mc-manifest}
+
+\appplot{1.00}{../../../plots/figure_067_069/signal_mc_manifest_decision_dashboard.png}{Signal-MC sample-decision summary.}{fig:app-signal-mc-decision}
+
+The accepted denominator is the Twiki official 2024 MC denominator described in Section~\ref{sec:mc-efficiency}; local \(p_{\mathrm{That}}=0\) products remain validation-only.
+
+\apptwoplot
+{../../../plots/figure_037_043/local_pthat0_d0_pt_y_reweighting_diagnostic.png}
+{../../../plots/figure_037_043/local_pthat0_track_multiplicity_reweighting_diagnostic.png}
+{\(\Dzero\) \(\pt\)-rapidity and track-multiplicity reweighting checks corresponding to the original MC-reweighting figures.}
+{fig:app-reweighting-diagnostics}
+{}
+
+\FloatBarrier
+\clearpage
+
+\section{Raw-Yield Validation and Full Mass-Fit Pages}
+\label{sec:app-raw-yields}
+
+The main note shows representative mass fits and the raw-yield envelope.  The full 18-bin Twiki-primary frozen-policy mass-fit set is included here so that the original mass-fit figure coverage remains visible.  All final rows use converged covariance-quality-3 RooFit fits; the large edge-bin model sensitivity is propagated through the raw-yield envelope rather than replaced by sparse sideband counting.
+
+Table~\ref{tab:raw-yield-proof-qa} is the full raw-yield proof table requested for review.  It uses the full Twiki-primary frozen policy, not the superseded sparse-sideband validation route.  The signal-window and sideband counts are computed from the frozen merged mass histograms as validation observables only; the nominal raw yields remain the RooFit yields in Section~\ref{sec:raw-yields}.  The source-AN comparison column uses the extracted source-AN total-statistical targets because a machine-readable source-AN raw-yield table is not present in the local package.
+
+\input{tables/raw_yield_qa_table.tex}
+
+\appplot{1.00}{../../../plots/figure_032_036/twiki_primary_raw_yield_fit_evidence_dashboard.png}{Final Twiki-primary raw-yield evidence dashboard.  The panel records the 18 constrained-shape RooFit rows, selected-candidate counts, statistical-precision comparison to the original-AN targets, variation-fit coverage, and largest model-envelope bins.}{fig:app-raw-yield-validation-dashboard}
+
+\appplot{0.90}{../../../plots/figure_032_036/twiki_primary_raw_yield_envelope_matrix.png}{Final raw-yield model-envelope matrix by topology, \(\pt\), and rapidity interval.  Empty cells correspond to bins outside the final measurement definition.}{fig:app-raw-yield-envelope-matrix}
+
+\begin{figure}[p]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{cc}
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt2_5_yneg1_pos1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_yneg2_neg1.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_yneg1_0.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_y0_pos1.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt5_8_ypos1_pos2.frozen_policy_nominal.png} & \\
+\end{tabular}
+\caption{Twiki-primary frozen constrained-shape nominal raw-yield mass-fit panels for the \(Xn0n/\gamma N\) topology, \(2<\pt<8~\mathrm{GeV}\).}
+\label{fig:app-mass-fits-gamman-lowmid}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{cc}
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_yneg2_neg1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_yneg1_0.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_y0_pos1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/gammaN_pt8_12_ypos1_pos2.frozen_policy_nominal.png}
+\end{tabular}
+\caption{Twiki-primary frozen constrained-shape nominal raw-yield mass-fit panels for the \(Xn0n/\gamma N\) topology, \(8<\pt<12~\mathrm{GeV}\).}
+\label{fig:app-mass-fits-gamman-high}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{cc}
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt2_5_yneg1_pos1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_yneg2_neg1.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_yneg1_0.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_y0_pos1.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt5_8_ypos1_pos2.frozen_policy_nominal.png} & \\
+\end{tabular}
+\caption{Twiki-primary frozen constrained-shape nominal raw-yield mass-fit panels for the \(0nXn/N\gamma\) topology, \(2<\pt<8~\mathrm{GeV}\).}
+\label{fig:app-mass-fits-ngamma-lowmid}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{cc}
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_yneg2_neg1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_yneg1_0.frozen_policy_nominal.png} \\
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_y0_pos1.frozen_policy_nominal.png} &
+\includegraphics[width=0.46\textwidth]{../twiki_primary_raw_yield_systematic_envelope/plots/Ngamma_pt8_12_ypos1_pos2.frozen_policy_nominal.png}
+\end{tabular}
+\caption{Twiki-primary frozen constrained-shape nominal raw-yield mass-fit panels for the \(0nXn/N\gamma\) topology, \(8<\pt<12~\mathrm{GeV}\).}
+\label{fig:app-mass-fits-ngamma-high}
+\end{figure}
+
+\FloatBarrier
+\clearpage
+
+\section{DLS3D Prompt-Fraction Validation}
+\label{sec:app-dls3d}
+
+The final prompt-fraction input uses the Twiki-primary DLS3D fits, the AN-style merged-bin validation policy, and final-bin boundary/profile uncertainties where individual topology-split bins are not independently constraining.  The main body shows the merged validation statistics, the propagated prompt fractions, and representative DLS3D overlays; the appendix retains the template and validation checks.
+
+\appplot{1.00}{../../../plots/figure_050_052/twiki_primary_dls3d_prompt_fraction_fit_dashboard.png}{Twiki-primary DLS3D prompt-fraction fit summary.}{fig:app-twiki-dls3d-fit}
+
+\appplot{1.00}{../../../plots/figure_050_052/final_dls3d_prompt_fraction_validation_dashboard.png}{DLS3D prompt-fraction validation summary.}{fig:app-final-dls3d-validation}
+
+The appendix keeps the final-source fit and validation summaries used for the correction inputs.  The local \(p_{\mathrm{That}}=0\) plots that follow are retained only as template-shape and prompt-composition cross-checks.
+
+\apptwoplot
+{../../../plots/figure_050_052/local_pthat0_dca_template_readiness_dashboard.png}
+{../../../plots/figure_050_052/local_pthat0_prompt_fraction_diagnostic.png}
+{Local \(p_{\mathrm{That}}=0\) DCA-template and prompt-fraction cross-checks.}
+{fig:app-local-dca-prompt}
+{}
+
+\apptwoplot
+{../../../plots/figure_050_052/final_dls3d_prompt_fraction_fit_dashboard.png}
+{../../../plots/figure_050_052/final_dls3d_prompt_fraction_validation_dashboard.png}
+{DLS3D fit and validation summaries corresponding to the original DCA figure coverage.}
+{fig:app-final-dls3d-fit-validation}
+{}
+
+\FloatBarrier
+
+The all-bin stress-test table below is the reviewer-facing trace for the boundary-sensitive prompt-fraction inputs.  It exposes the final-bin DLS3D statistics, sideband statistics, MC template support, direct profile interval, \(\pt\)-merged value, reflected-topology value, source-AN/DCA expectation, adopted value, and adoption reason before the values enter the cross-section calculator.
+
+\input{tables/prompt_fraction_stress_test_table.tex}
+
+\FloatBarrier
+
+The all-bin uncertainty-accounting table below answers the complementary question of how the DLS3D profile interval would move the cross section if promoted as a separate prompt-profile uncertainty.  The printed final-result systematic column remains the accepted AN-total systematic field; the profile interval is computed with the physical lower and upper \(f_{\mathrm{prompt}}\) envelope endpoints.
+
+\input{tables/prompt_uncertainty_accounting_table.tex}
+
+\FloatBarrier
+
+The reported central values in this rebuilt note are prompt-corrected.  To expose the difference from the source-AN central-value convention, Table~\ref{tab:inclusive-equivalent-xsec} recomputes the same 18 bins with \(f_{\mathrm{prompt}}=1\), using the same denominator fields as Eq.~\ref{eq:xsec}.  Table~\ref{tab:source-an-prompt-convention-bridge} gives the bin-by-bin bridge: the raw yield, adopted prompt fraction, prompt-corrected central value, inclusive-equivalent value, source-AN convention, relative central-value shift, and prompt-fraction adoption reason.
+
+{\scriptsize
+\input{tables/inclusive_equivalent_cross_section_table.tex}
+}
+
+{\scriptsize
+\input{tables/source_an_prompt_convention_comparison_table.tex}
+}
+
+\FloatBarrier
+\clearpage
+
+\section{Systematics Validation}
+\label{sec:app-systematics}
+
+The cross-section calculation uses the AN-total systematic baseline, while the component-level checks validate the mapping to the final bins.  These plots provide the trace from component studies to the assigned totals.
+
+\appplot{1.00}{../../../plots/figure_053_055/final_systematics_validation_dashboard.png}{Systematics validation summary.}{fig:app-systematics-dashboard}
+
+\apptwoplot
+{../../../plots/figure_053_055/final_systematics_validation_component_heatmap.png}
+{../../../plots/figure_053_055/final_systematics_validation_totals.png}
+{Component heatmap and total-systematic validation plots.}
+{fig:app-systematics-components}
+{}
+
+\appplot{1.00}{../../../plots/figure_053_055/paper_systematic_uncertainty_targets_dashboard.png}{Source-AN systematic-uncertainty target summary used by the accepted AN-total systematic mapping.}{fig:app-systematics-targets}
+
+The final EMD and systematic assignments are stated in Sections~\ref{sec:other-corrections}--\ref{sec:systematics}.  The appendix keeps the final component matrix, total-systematic validation, and source-AN target summary used by the assigned uncertainty model.
+
+The covariance model sidecars are the reconciliation table, correlation policy, relative covariance matrix, absolute covariance matrix, and correlation matrix written under \artifact{output/analysis_note/}.  The frozen paths are recorded in \artifact{final_systematics_covariance_model_summary.json} and in the final manifest.  They are approximate review/combination aids: the diagonal matches the printed final systematic uncertainty in every bin, while the DLS3D prompt-profile interval remains a separate asymmetric stress/profile uncertainty.
+
+\clearpage
+
+\input{tables/systematics_correlation_model_table.tex}
+
+\input{tables/systematics_reconciliation_table.tex}
+
+\FloatBarrier
+\clearpage
+
+\section{Historical and Diagnostic Theory Comparison}
+\label{sec:app-theory}
+
+Theory comparisons are treated as diagnostic in this note because fresh final theory tables are outside the present measurement scope.  The appendix keeps the digitized comparison slots, EMD no-breakup reference, and kinematic-theory checks visible without using them as final theory curves.
+
+\appplot{1.00}{../../../plots/figure_058_064/final_theory_comparison_data_ready_dashboard.png}{Theory-comparison data summary.}{fig:app-theory-data-ready}
+
+\apptwoplot
+{../../../plots/figure_058_064/final_theory_comparison_ratio_slots.png}
+{../../../plots/figure_058_064/theory_prediction_digitized_fig64_dashboard.png}
+{Digitized theory-ratio slots and theory comparison summary.}
+{fig:app-theory-ratio-slots}
+{}
+
+\appplot{1.00}{../../../plots/figure_058_064/theory_emd_no_breakup_source_fig63_dashboard.png}{Digitized source-AN EMD no-breakup reference used only for diagnostic theory-comparison material.}{fig:app-theory-emd-reference}
+
+The note keeps the theory material historical and diagnostic only, as stated in Section~\ref{sec:results}; no theory curve is used as a correction input, as part of the reported measurement, or as the basis for a final theory-agreement claim.
+
+\FloatBarrier
+\clearpage
+
+\section{Run-Period and Monitoring Provenance}
+\label{sec:app-provenance}
+
+The original AN contained monitoring screenshots and run-period operational references.  This note does not treat screenshots as numerical inputs, but it keeps the operational validation material in the appendix so that the provenance chain is explicit.
+
+The final certification, trigger, luminosity, and ZDC conventions are the nominal inputs in Sections~\ref{sec:data-certification}--\ref{sec:trigger-zdc-hf}.  The monitoring material below records the ZDC/L1 seed-event values used to verify that the branch conventions match the event-selection definition.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Trigger and luminosity provenance handles for the final normalization convention.}
+\label{tab:app-trigger-lumi-provenance}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}}
+\toprule
+Item & Provenance handle \\
+\midrule
+Run/LS filter & Good-ZDC JSON \artifact{output/analysis_note/certification_jsons/Cert\_Collisions2023HI\_374288\_375823\_Good\_ZDC\_Golden.json}; 62 runs, 25748 certified lumisections, run range 374804--375746. \\
+Promoted luminosity/prescale policy & \artifact{master\_agent/real\_cern\_derivation\_run\_2026-06-15/derived\_datasets/lumi\_prescale\_promotion/lumi\_prescale\_official\_convention\_20260623\_summary.json}; low-\(\pt\) effective luminosity \(0.00780289~\mathrm{nb}^{-1}\), high-\(\pt\) final luminosity \(1.34~\mathrm{nb}^{-1}\), explicit prescale 1. \\
+BRIL cross-check command log & Exact remote BRIL commands are frozen in \artifact{master\_agent/real\_cern\_derivation\_run\_2026-06-15/parallel\_agents/remote\_bril\_good\_zdc\_lumi/remote\_bril\_good\_zdc\_lumi\_commands.txt}.  They run \texttt{brilws.cli.brilcalc\_main lumi} on lxplus with the Good-ZDC JSON for \texttt{hfoc}, \texttt{hfet}, and \texttt{pltzero}, with raw, by-LS, and normtag variants. \\
+BRIL promotion status & The BRIL products are cross-checks only: the promoted final luminosity convention follows the user-approved Twiki/contract inputs, while the Good-ZDC/BRIL missing-LS diagnostic remains documented. \\
+HLT path families & \begin{tabular}[t]{@{}l@{}}
+Low-\(\pt\): \texttt{HLT\_HIUPC\_ZDC1nOR\_SinglePixelTrackLowPt\_}\\
+\texttt{MaxPixelCluster400\_v8}; \texttt{HLT\_HIUPC\_ZDC1nOR\_MinPixelCluster400\_}\\
+\texttt{MaxPixelCluster10000\_v8}.\\
+High-\(\pt\): \texttt{HLT\_HIUPC\_SingleJet8\_ZDC1nXOR\_}\\
+\texttt{MaxPixelCluster50000\_v2}; \texttt{HLT\_HIUPC\_SingleJet8\_ZDC1nAsymXOR\_}\\
+\texttt{MaxPixelCluster50000\_v1}.
+\end{tabular} \\
+High-\(\pt\) trigger denominator & Accepted denominator family: HIPhysicsRawPrime0--5 PromptReco MINIAOD.  D0-binned trigger corrections use the promoted denominator sidecar aggregate and recorded high-\(\pt\) HLT numerator convention. \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\appplot{1.00}{../../../plots/figure_070_072/figure070_072_reforest_zdc_l1_seed_event_values_dashboard.png}{ZDC/L1 seed-event value summary.}{fig:app-zdc-l1-seed-values}
+
+\FloatBarrier
+
+\clearpage
+\section{Rebuilt-Core Audit Trail and Artifact Manifest}
+\label{sec:app-rebuild-audit}
+
+The main-note Sections~\ref{sec:mc-efficiency}--\ref{sec:results} follow the correction-table narrative used for the final calculation.  Table~\ref{tab:rebuilt-core-audit} records the corresponding audit trail so that the final PDF, generated tables, and auxiliary products can be checked against the specific pass that introduced them.
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}}
+\caption{Rebuilt-core audit trail for the final analysis-note sections.}
+\label{tab:rebuilt-core-audit}\\
+\toprule
+Core section & Audit record & Closure state in this note \\
+\midrule
+\endfirsthead
+\toprule
+Core section & Audit record & Closure state in this note \\
+\midrule
+\endhead
+MC efficiency, Section~\ref{sec:mc-efficiency} & \artifact{step08_signal_mc_efficiency.md} & Official Twiki 2024 signal-MC samples define the nominal denominator and selected-event numerator.  Private capped-pThat products are retained only as validation and closure diagnostics. \\
+Raw yields, Section~\ref{sec:raw-yields} & \artifact{step09_raw_yield_extraction.md} & The Twiki-primary frozen constrained-shape package supplies 18/18 final raw-yield rows, all with converged covariance-quality-3 RooFit fits; model variations set the raw-yield envelope. \\
+Prompt fraction, Section~\ref{sec:prompt-fraction} & \artifact{step10_prompt_fraction_dls3d.md} & The DLS3D prompt-fraction inputs cover all 18 final rows.  Sparse, boundary, and \(\pt\)-merged cases remain central-result bins with explicit prompt-fraction uncertainty policies. \\
+Other corrections, Section~\ref{sec:other-corrections} & \artifact{step11_other_corrections.md} & Trigger, luminosity, EMD, HYDJET, branching fraction, and particle-antiparticle fields form a complete 18-bin correction table. \\
+Systematics, Section~\ref{sec:systematics} & \artifact{step12_systematic_uncertainties.md} & The accepted AN-total systematic override is applied to all final rows, with raw-yield, MC-efficiency, HF-threshold, DLS3D, EMD, and HYDJET auxiliary checks documented to avoid double counting. \\
+Cross-section calculation, Section~\ref{sec:xsec-calculation} & \artifact{step13_cross_section_calculation.md} & The calculator input table has 18/18 complete rows; the equation, denominator convention, bin-width handling, units, and uncertainty propagation are explicit. \\
+Final results, Section~\ref{sec:results} & \artifact{step14_final_results_diagnostics.md} & The final measured result is the 18-row prompt-corrected cross-section table.  Reflected-topology, source-AN convention bridge, and theory-ratio figures are retained as diagnostics only and do not modify the reported observable. \\
+\bottomrule
+\end{longtable}
+}
+
+The frozen result package for this rebuilt note is the rebuilt TeX source, the generated tables under \artifact{output/analysis_note/rebuilt_cms_an/tables/}, the final calculator outputs, the input-completeness reports recorded in the freeze manifest, and the rendered PDF produced from \artifact{cmsan_24_063_rebuilt.tex}.  Historical construction files that preserve earlier intermediate states are provenance only; the final statements in this note follow the adopted correction-input package.
+
+\FloatBarrier
+
+\clearpage
+\section{Review Checklist Summary}
+\label{sec:app-reviewer-pass}
+
+This appendix summarizes the non-theory review checklist used to compare the note against the original AN material.  Its purpose is to keep the analysis choices visible inside the note, separate nominal inputs from ordinary provenance, and identify which items are final measurement inputs rather than diagnostic material.
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}}
+\caption{Review-checklist summary for the analysis note.}
+\label{tab:reviewer-pass-status}\\
+\toprule
+Checklist area & State & Evidence and final-note location \\
+\midrule
+\endfirsthead
+\toprule
+Checklist area & State & Evidence and final-note location \\
+\midrule
+\endhead
+Scope, topology, and binning & Documented & The title, abstract, Sections 1--2, and Table~\ref{tab:binning} define the prompt-corrected \(\Dzero+\Dzerobar\) observable, \(\snn=5.36~\mathrm{TeV}\), \(2<\pt<12~\mathrm{GeV}\), the low-\(\pt\) \(|y|<1\) bin, and the two single-sided neutron-tag topologies. \\
+Dataset, certification, and luminosity & Documented & Section 3 records Fall 2023 PbPb, Good-ZDC JSON, CMSSW\_13\_2\_4 reconstruction, CMSSW\_13\_2\_6\_patch2 foresting, \texttt{132X\_dataRun3\_Prompt\_v3}, run range 374804--375746, the Twiki-primary HiForward/HIPhysicsRawPrime skim, low-\(\pt\) effective luminosity \(0.00780289~\mathrm{nb}^{-1}\), high-\(\pt\) \(L=1.34~\mathrm{nb}^{-1}\), and the \(6.4\%\) luminosity normalization convention. \\
+Trigger, online/offline ZDC, and HF gap & Documented & Section 4 states the ZDCOR low-\(\pt\) and ZDCXOR+Jet8 high-\(\pt\) strategy, HLT path families, 800/1400 GeV online thresholds, 1100/1000 GeV offline thresholds, online \(\mathrm{TS2}-0.4\mathrm{TS1}\), offline \(\mathrm{TS2}-\mathrm{TS1}\), HF \(9.2/8.6~\mathrm{GeV}\) nominal thresholds, and \(5.5/15~\mathrm{GeV}\) variations.  Appendix~\ref{sec:app-trigger-zdc-hf} carries the validation plots. \\
+Official MC, generator settings, and pThat & Documented & Section~\ref{sec:mc-efficiency} records PYTHIA8 \texttt{main70}, \texttt{PhotonParton:all = on}, \texttt{HardQCD:all = on}, EvtGen 2.0.0 forced decays, direct process IDs 281--284 and 271--274, resolved proxy ID 113, and the Twiki official pThat samples.  It also defines the official generated-\(\Dzero\) denominator, selected-event numerator, PhotonBeamA/B topology mapping, 12-row prompt-efficiency source table, 18-bin reflection policy, and MC-closure systematic envelope.  Appendix~\ref{sec:app-event-mc} carries official generated-\(\Dzero\) event-efficiency stage matrices and projections; local capped-\(p_{\mathrm{That}}\) files are labeled as cross-checks only. \\
+\(\Dzero\) selection and mass fits & Documented policy & Section~\ref{sec:d0-reconstruction} defines the \(\Dzero+\Dzerobar\) candidate, \texttt{DpassCutNominal} branch, mass window, daughter-track and topological requirements, all-selected-candidate histogram policy, and final binning.  Appendix~\ref{sec:app-d0-selection} carries cut-quality metrics, selection-ranking diagnostics, and representative mass-stability panels for the topological selection review without adopting alternate diagnostic cuts.  Section~\ref{sec:raw-yields} and Appendix~\ref{sec:app-raw-yields} document the Twiki-primary full-skim frozen constrained-shape raw-yield package: 18/18 converged covariance-quality-3 RooFit rows, zero final sparse-sideband rows, fixed global double-Gaussian signal-shape parameters, 198 usable systematic variation fits, and the large edge-bin model envelopes carried as raw-yield model uncertainty. \\
+Prompt fraction / DCA validation & Documented policy & Section~\ref{sec:prompt-fraction} defines the DLS3D implementation of the DCA requirement, sideband subtraction, prompt/feeddown template normalization, AN-style merged-bin validation, and canonical 18-bin prompt-fraction assignment policy.  The final inputs cover all 18 rows, with direct, boundary/profile, and \(\pt\)-merged-envelope cases separated explicitly.  Section~\ref{sec:systematics} and Appendix~\ref{sec:app-dls3d} carry the separate prompt-profile uncertainty accounting, including physical lower/upper cross-section envelope values. \\
+Other correction inputs & Documented policy & Section~\ref{sec:other-corrections} records the correction-table status and the denominator or nuisance inputs: low- and high-\(\pt\) luminosity/trigger fields, \(f_{\mathrm{EMDPU}}=0.96\) with the 0.92 variation, HYDJET zero-central upper-bound treatment, \(\mathcal{B}(\Dzero\to K\pi)=0.03947\), and \(C_{\Dzero+\Dzerobar}=2\).  The final correction table has 18/18 complete input rows. \\
+Systematic uncertainties & Documented policy & Section~\ref{sec:systematics} defines the accepted AN-total override policy, 18/18 assigned final rows, complete systematic fields, component-quadrature closure within 0.0077 percentage points, and the auxiliary checks for raw-yield model, MC-efficiency closure, HF-threshold propagation, DLS3D prompt fraction, EMD pileup, and HYDJET.  The printed \texttt{Syst. [\%]} column includes the source-AN Prompt component and keeps the DLS3D profile envelope as a separate asymmetric stress/profile uncertainty unless reviewers choose a different promotion policy.  Appendix~\ref{sec:app-systematics} carries component checks. \\
+Final cross sections and topology reflection & Documented policy & Section~\ref{sec:xsec-calculation} defines the prompt-corrected calculator input table, 18/18 complete rows, denominator convention, units, bin-width handling, statistical/systematic uncertainty propagation, and final output range.  Section~\ref{sec:results} gives the result-status table, final prompt-corrected cross-section figure, final 18-row numerical table, and reflected-topology diagnostic ratio.  Appendix~\ref{sec:app-dls3d} gives the \(f_{\mathrm{prompt}}=1\) source-AN convention bridge and the prompt-profile lower/upper cross-section envelope table.  The reflected ratios are shown only as review diagnostics and do not introduce a correction factor. \\
+Theory comparison and interpretation & Diagnostic only & Section~\ref{sec:results} and Appendix~\ref{sec:app-theory} keep the FONLL/EPPS21/CT18/CGC comparison slots visible using the digitized source-AN reference.  Fresh final theory tables, HERA/pp validation remakes, and final EMD maps remain outside the present measurement scope. \\
+Original figure coverage and artifact trail & Satisfied functionally & Table~\ref{tab:original-an-figure-coverage} maps original Figures 1--75 to main figures and validation appendices.  Table~\ref{tab:rebuilt-core-audit} records the rebuilt-core audit trail and the final correction-input package.  The figure coverage is functional rather than one-to-one where validation summaries replace source-note screenshots. \\
+\bottomrule
+\end{longtable}
+}
+
+The explicit analysis choices carried by this note are: no direct/resolved final separation, no independent prompt/nonprompt final measurement, frozen constrained-shape raw-yield policy with large edge-bin model envelopes, AN-style merged DLS3D validation with final-bin boundary/profile prompt-fraction uncertainties, HYDJET treated as a zero-central upper-bound nuisance, reflected-topology ratios treated as diagnostics, and theory comparison treated as diagnostic material outside the present measurement scope.  These choices are visible in the main text and propagated consistently through the selection and correction chain.
+
+\FloatBarrier

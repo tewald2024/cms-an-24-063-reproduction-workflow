@@ -1,0 +1,14 @@
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}}
+\toprule
+Check & Evidence & Treatment in final inputs \\
+\midrule
+AN-total override & 18/18 final rows populated; all required systematic fields present & Calculator stores a single per-bin systematic field with marker \texttt{policy:an\_total\_systematic\_override}; separately studied components are not added again. \\
+Source-table validation & 396 source rows, 18 total-systematic rows, and 360 component rows parsed & Adopted values match source totals to numerical precision; component quadrature closes within 0.007676\%. \\
+Dominant components & Trig: 13, HFEMinForGap: 2, D0SelDsvpv: 1, D0YieldKKpipi: 1, D0YieldPoly: 1 & Source totals span 26.05--47.95\%; final assigned fields span 26.214--60.401\%. \\
+Raw-yield model & 198 variation fits, 0 failed or excluded & Median model envelope 4.3\%; max envelope 49.529\%. \\
+MC efficiency closure & 18 final bins; 16 covered by baseline and 2 closure-envelope bins & Max assigned systematic 60.401\%; closure accepted in the final inputs. \\
+HF threshold scan & 162 scan rows and 18 HFEMinForGap component rows & Max propagated envelope 30.646\%; no extra calculator term under the AN-total override. \\
+Prompt fraction & 18 DLS3D rows; 7 direct interior fits and 3 boundary-caution fits & Printed \texttt{Syst.} uses the accepted AN-total override, including the source-AN Prompt component (5--5\%).  The DLS3D profile envelope is tabulated separately, with maximum \(+540.845\%\) and \(-100\%\). \\
+EMD and HYDJET & EMD \(f_{\mathrm{EMDPU}}=0.96\), variation 0.92; HYDJET 161/161 chunks & EMD shift 4.348\%; HYDJET has zero central subtraction and max upper bound 5.021\% of raw-yield statistical uncertainty. \\
+\bottomrule
+\end{tabular}

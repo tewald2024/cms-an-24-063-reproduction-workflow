@@ -1,0 +1,26 @@
+{
+  "accepted_scope_requested": "Complete data-side diagnostic plot only; not final Figure 017/018.",
+  "counts": {
+    "event_map_rows": 55,
+    "figure_017_events": 53,
+    "figure_018_events": 55,
+    "histogram_rows": 66,
+    "processed_events": 55,
+    "seed_events_without_unique_exact_match": 0,
+    "source_files_failed": 0,
+    "source_files_opened": 55,
+    "source_files_requested": 55,
+    "unique_exact_seed_events_used": 55
+  },
+  "input_histograms": "master_agent/real_cern_derivation_run_2026-06-15/derived_datasets/figure017_018_reforest_track_histograms_rescue_exact55.csv",
+  "input_histograms_sha256": "3082eb1d4098bda43d402303896c48ba06cbd42876d5291fd75d47a1c5f4e6b5",
+  "input_summary": "master_agent/real_cern_derivation_run_2026-06-15/derived_datasets/figure017_018_reforest_track_histograms_summary_rescue_exact55.json",
+  "input_summary_sha256": "440bc856b1dacfadfb288e893499cab51557c401ffad721a1612522da4e38c2b",
+  "limitations": [
+    "Data-side selected high-purity track sidecar only.",
+    "Uses ReForest track branches, not packedPFCandidates.",
+    "Not a data/MC comparison and not plot-ready Figure 017/018.",
+    "MC histograms, pThat stitching, D0 pT/y reweighting, normalization, ratio uncertainties, and systematic uncertainties remain missing."
+  ],
+  "png": "plots/figure_017_018/figure_017_018_reforest_track_diagnostic_rescue_exact55.png"
+}

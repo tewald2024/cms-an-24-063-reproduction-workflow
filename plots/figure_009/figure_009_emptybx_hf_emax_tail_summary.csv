@@ -1,0 +1,3 @@
+branch,threshold_GeV,entries,draw_return,entries_in_plot_range,underflow,overflow,minimum_GeV,maximum_GeV,mean_in_plot_range_GeV,rms_in_plot_range_GeV,above_threshold,above_threshold_fraction,binned_above_threshold,binned_above_threshold_fraction
+HFEMaxPlus,9.2,16407534,16407534,16407174,0,360,0.0,704.5928955078125,3.693670379522807,1.5870017311642997,184679,0.011255743855231383,153744,0.00937032950838316
+HFEMaxMinus,8.6,16407534,16407534,16407186,0,348,0.0,717.2071533203125,3.486798814157609,1.4743042506046438,177461,0.010815823998901969,132233,0.008059285447770518

@@ -1,0 +1,36 @@
+\begingroup
+\fontsize{6.2}{7.2}\selectfont
+\setlength{\tabcolsep}{1.2pt}
+\renewcommand{\arraystretch}{0.98}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.145\linewidth}>{\raggedright\arraybackslash}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.10\linewidth}>{\raggedright\arraybackslash}p{0.115\linewidth}rrrr>{\raggedright\arraybackslash}p{0.18\linewidth}@{}}
+\caption{Prompt-fraction stress-test table for all final bins.  Data/SB gives DLS3D signal-window entries over unscaled sideband entries; MC P/F gives prompt over feeddown template entries.}\label{tab:prompt-fraction-stress-test}\\
+\toprule
+Bin & Data/SB & MC P/F & Direct [profile] & Merged & Refl. & Source & Adopted & Reason \\
+\midrule
+\endfirsthead
+\caption[]{Prompt-fraction stress-test table for all final bins, continued.}\\
+\toprule
+Bin & Data/SB & MC P/F & Direct [profile] & Merged & Refl. & Source & Adopted & Reason \\
+\midrule
+\endhead
+\xngamman{}, 2-5, [-1,1] & 771/1191 & 236k/747k & 0 [0, 0.063] & 0 & 0.135 & 1 & 1 & unity/full-profile \\
+\xngamman{}, 5-8, [-2,-1] & 1378/2068 & 27.0k/96.9k & 0 [0, 0.014] & 0.7925 & 0.7925 & 0.922 & 0.7925 & \(\pt\)-merged envelope \\
+\xngamman{}, 5-8, [-1,0] & 1964/2296 & 26.6k/131k & 1 [0.985, 1] & 0.7925 & 0.9845 & 0.922 & 0.7925 & \(\pt\)-merged envelope \\
+\xngamman{}, 5-8, [0,1] & 1151/1239 & 18.5k/78.5k & 1 [0.9845, 1] & 0.7925 & 0.948 & 0.922 & 0.7925 & \(\pt\)-merged envelope \\
+\xngamman{}, 5-8, [1,2] & 245/248 & 7115/16.3k & 0.0355 [0, 0.2275] & 0.7925 & 0.7925 & 0.922 & 0.0355 & boundary-caution direct \\
+\xngamman{}, 8-12, [-2,-1] & 875/1070 & 5458/29.1k & 1 [0.975, 1] & 0.965 & 0.853 & 1 & 0.965 & \(\pt\)-merged envelope \\
+\xngamman{}, 8-12, [-1,0] & 1204/1196 & 7893/38.5k & 0.9525 [0.9105, 0.993] & 0.965 & 0.9355 & 1 & 0.9525 & direct fit \\
+\xngamman{}, 8-12, [0,1] & 636/603 & 4763/19.9k & 0.931 [0.8845, 0.9685] & 0.965 & 0.9455 & 1 & 0.931 & direct fit \\
+\xngamman{}, 8-12, [1,2] & 105/115 & 945/3162 & 0.8575 [0.741, 0.941] & 0.965 & 0.965 & 1 & 0.8575 & direct fit \\
+\ngammagamma{}, 2-5, [-1,1] & 783/1183 & 252k/812k & 0.135 [0, 0.302] & 0 & 1 & 1 & 0.135 & boundary-caution direct \\
+\ngammagamma{}, 5-8, [-2,-1] & 222/264 & 7331/17.1k & 0 [0, 0.11] & 0.7925 & 0.0355 & 0.922 & 0.7925 & \(\pt\)-merged envelope \\
+\ngammagamma{}, 5-8, [-1,0] & 1164/1267 & 19.0k/84.4k & 0.948 [0.912, 0.9775] & 0.7925 & 0.7925 & 0.922 & 0.948 & direct fit \\
+\ngammagamma{}, 5-8, [0,1] & 2101/2369 & 28.4k/145k & 0.9845 [0.9505, 1] & 0.7925 & 0.7925 & 0.922 & 0.9845 & boundary-caution direct \\
+\ngammagamma{}, 5-8, [1,2] & 1426/2163 & 29.1k/108k & 0 [0, 0.017] & 0.7925 & 0.7925 & 0.922 & 0.7925 & \(\pt\)-merged envelope \\
+\ngammagamma{}, 8-12, [-2,-1] & 85/77 & 1030/3287 & 1 [0.901, 1] & 0.965 & 0.8575 & 1 & 0.965 & \(\pt\)-merged envelope \\
+\ngammagamma{}, 8-12, [-1,0] & 577/548 & 4898/21.4k & 0.9455 [0.888, 0.9975] & 0.965 & 0.931 & 1 & 0.9455 & direct fit \\
+\ngammagamma{}, 8-12, [0,1] & 1269/1206 & 8510/42.6k & 0.9355 [0.897, 0.972] & 0.965 & 0.9525 & 1 & 0.9355 & direct fit \\
+\ngammagamma{}, 8-12, [1,2] & 909/1142 & 6088/32.5k & 0.853 [0.7955, 0.9075] & 0.965 & 0.965 & 1 & 0.853 & direct fit \\
+\bottomrule
+\end{longtable}
+\endgroup
